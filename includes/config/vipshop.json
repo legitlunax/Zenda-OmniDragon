@@ -1,0 +1,191 @@
+{
+  "active": true,
+  "shop_title": "VIP Store",
+  "currency": "USD",
+  "site_base_url": "",
+  "paypal_webhook_url": "",
+  "paypal_return_url": "",
+  "paypal_cancel_url": "",
+  "mercadopago_webhook_url": "",
+  "coins_max_multiplier": 10,
+  "cashshop_table": "CashShopData",
+  "cashshop_id_col": "AccountID",
+  "cashshop_coin_col_wcoinc": "WCoinC",
+  "cashshop_coin_col_wcoinp": "WCoinP",
+  "cashshop_coin_col_goblinpoint": "GoblinPoint",
+  "cashshop_coin_col_ruud": "Ruud",
+  "vip_table": "MEMB_INFO",
+  "vip_id_col": "memb___id",
+  "vip_level_col": "AccountLevel",
+  "vip_expire_col": "AccountExpireDate",
+  "stripe_test_mode": true,
+  "stripe_secret_key": "",
+  "stripe_webhook_secret": "",
+  "paypal_enable_sandbox": false,
+  "paypal_email": "",
+  "paypal_client_id": "",
+  "paypal_client_secret": "",
+  "mercadopago_access_token": "",
+  "mercadopago_public_key": "",
+  "mercadopago_sandbox": false,
+  "gateways": {
+    "stripe": false,
+    "paypal": false,
+    "mercadopago": false,
+    "test": false,
+    "tebex": false,
+    "paymentwall": false
+  },
+  "vip_durations": [
+    30,
+    60,
+    90
+  ],
+  "vip_discounts": [
+    {
+      "days_from": 60,
+      "discount": 10
+    },
+    {
+      "days_from": 90,
+      "discount": 20
+    }
+  ],
+  "coins_discounts": [
+    {
+      "multiplier_from": 3,
+      "discount": 5
+    },
+    {
+      "multiplier_from": 5,
+      "discount": 10
+    },
+    {
+      "multiplier_from": 7,
+      "discount": 15
+    },
+    {
+      "multiplier_from": 10,
+      "discount": 20
+    }
+  ],
+  "vips": [
+    {
+      "active": true,
+      "code": "vip_bronze",
+      "name": "VIP Bronze",
+      "days": 30,
+      "level": 1,
+      "price": 1,
+      "order": 1,
+      "description": "",
+      "perks": [
+        "DailyVIP",
+        "+20% EXP",
+        "+10% DROP",
+        "+10% ChaosMix Rate",
+        "Access to ArenaVIP",
+        "Access to BossVIP"
+      ]
+    },
+    {
+      "active": true,
+      "code": "vip_silver",
+      "name": "VIP Silver",
+      "days": 30,
+      "level": 2,
+      "price": 2,
+      "order": 2,
+      "description": "",
+      "perks": [
+        "DailyVIP",
+        "+30% EXP",
+        "+20% DROP",
+        "+15% ChaosMix Rate",
+        "Access to ArenaVIP",
+        "Access to BossVIP"
+      ]
+    },
+    {
+      "active": true,
+      "code": "vip_gold",
+      "name": "VIP Gold",
+      "days": 30,
+      "level": 3,
+      "price": 3,
+      "order": 3,
+      "description": "",
+      "perks": [
+        "DailyVIP",
+        "BattlePass",
+        "+50% EXP",
+        "+30% DROP",
+        "+20% ChaosMix Rate",
+        "Access to ArenaVIP",
+        "Access to BossVIP"
+      ]
+    }
+  ],
+  "coins": [
+    {
+      "active": false,
+      "code": "wcoinc_1000",
+      "name": "WCoins",
+      "credit_type": "credit:2",
+      "amount": 300,
+      "price": 1,
+      "order": 1,
+      "description": "Use them in the in-game XShop to buy exclusive items."
+    },
+    {
+      "active": false,
+      "code": "wcoinp_1000",
+      "name": "HuntPoints",
+      "credit_type": "credit:3",
+      "amount": 3000,
+      "price": 1,
+      "order": 2,
+      "description": "Use them in the in-game XShop to buy exclusive items."
+    },
+    {
+      "active": false,
+      "code": "goblin_1000",
+      "name": "GoblinPoints",
+      "credit_type": "credit:1",
+      "amount": 3000,
+      "price": 1,
+      "order": 3,
+      "description": "Use them in the in-game XShop to buy exclusive items."
+    },
+    {
+      "active": false,
+      "code": "ruud_1000",
+      "name": "Ruud",
+      "credit_type": "credit:4",
+      "amount": 3000,
+      "price": 1,
+      "order": 4,
+      "description": "Use in in shop to buy items with Ruud"
+    }
+  ],
+  "paypal_webhook_id": "",
+  "tebex_public_token": "",
+  "tebex_webhook_secret": "",
+  "tebex_packages": {},
+  "tebex_project_id": "",
+  "tebex_private_key": "",
+  "credit_currencies_version": 1,
+  "paymentwall_project_key": "",
+  "paymentwall_widget": "p1_1",
+  "paymentwall_test_mode": true,
+  "paymentwall_secret_key": "",
+  "mercadopago_return_url": "",
+  "mercadopago_pending_url": "",
+  "mercadopago_cancel_url": "",
+  "tebex_return_url": "",
+  "tebex_cancel_url": "",
+  "tebex_webhook_url": "",
+  "paymentwall_return_url": "",
+  "paymentwall_cancel_url": "",
+  "paymentwall_webhook_url": ""
+}

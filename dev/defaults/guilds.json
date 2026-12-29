@@ -1,0 +1,14 @@
+{
+  "active": true,
+  "native_writes_enabled": true,
+  "dataserver_restart_required": true,
+  "creation_enabled": false,
+  "recruitment_enabled": false,
+  "min_create_level": 100,
+  "max_members": 40,
+  "min_join_level": 1,
+  "max_battle_masters": 3,
+  "request_days": 7,
+  "chat_cooldown_seconds": 10,
+  "show_in_rankings": true
+}

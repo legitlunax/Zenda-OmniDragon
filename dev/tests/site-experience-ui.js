@@ -1,0 +1,56 @@
+'use strict';
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const source=fs.readFileSync(require('path').join(__dirname,'../../templates/default/js/site-experience.js'),'utf8');
+let checks=0;
+function check(ok,label){assert(ok,label);checks++;}
+function fixture(reduced=false, configured=true){
+    const handlers={},frames=[],timers=[],scripts=[],scrolls=[];
+    const top={hidden:true,classList:{toggle(key,value){this[key]=value;}},addEventListener(name,fn){handlers['top-'+name]=fn;}};
+    const label={textContent:'Community chat'},status={textContent:''},skip={focus(options){this.focused=options;}};
+    const launch={dataset:{loadingLabel:'Connecting',errorLabel:'Try again'},querySelector(){return label;},addEventListener(name,fn){handlers['chat-'+name]=fn;},setAttribute(name,value){this[name]=value;},removeAttribute(name){delete this[name];},focus(options){this.focused=options;}};
+    const chat={dataset:configured?{chatServer:'1511111111111111111',chatChannel:'1522222222222222222'}:{},querySelector(selector){return selector==='[data-chat-launch]'?launch:status;}};
+    const document={getElementById(){return top;},querySelector(selector){return selector==='.mu-skip-link'?skip:chat;},createElement(){return {remove(){this.removed=true;}};},head:{appendChild(script){scripts.push(script);}}};
+    const window={scrollY:0,addEventListener(name,fn,options){handlers[name]=fn;handlers[name+'-options']=options;},requestAnimationFrame(fn){frames.push(fn);},scrollTo(options){scrolls.push(options);},matchMedia(){return {matches:reduced};},setTimeout(fn){timers.push(fn);return timers.length;},clearTimeout(){}};
+    vm.runInNewContext(source,{window,document});
+    return {window,handlers,frames,timers,scripts,scrolls,top,label,status,skip,launch,chat};
+}
+const f=fixture();
+check(f.scripts.length===0,'Third-party chat makes no request before interaction');
+check(f.top.hidden&&!f.top.classList.visible,'Top button is hidden and not keyboard focusable at page start');
+f.window.scrollY=500;f.handlers.scroll();f.handlers.scroll();
+check(f.frames.length===1&&f.handlers['scroll-options'].passive,'Scroll work is passive and batched per frame');
+f.frames.shift()();check(!f.top.hidden&&f.top.classList.visible,'Top button becomes available after scrolling');
+f.handlers['top-click']();check(f.scrolls[0].behavior==='smooth'&&f.skip.focused.preventScroll,'Top button returns keyboard focus to page start');
+const reduced=fixture(true);reduced.handlers['top-click']();check(reduced.scrolls[0].behavior==='auto','Reduced motion disables animated scrolling');
+f.handlers['chat-click']();f.handlers['chat-click']();
+check(f.scripts.length===1&&f.launch.disabled&&f.launch['aria-busy']==='true','Repeated chat clicks cannot create duplicate requests');
+check(f.label.textContent==='Connecting','Loading state is visible');
+f.scripts[0].onerror();check(!f.launch.disabled&&f.status.textContent==='Try again'&&f.label.textContent==='Community chat','Network failure restores retry and keeps direct Discord link');
+f.handlers['chat-click']();f.timers.at(-1)();check(!f.launch.disabled&&f.scripts[1].removed,'Slow chat requests time out and can be retried');
+let instances=0,open=false,widget,subscriptions=0,crateOptions;
+f.window.Crate=function(options){
+    instances++;crateOptions=options;widget=this;this.node={hidden:false};
+    const listeners=[];
+    this.store={getState(){return {open};},subscribe(fn){subscriptions++;listeners.push(fn);return ()=>listeners.splice(listeners.indexOf(fn),1);}};
+    const dispatch=()=>listeners.slice().forEach(fn=>fn());
+    this.toggle=value=>{open=value;dispatch();};
+    this.show=()=>{this.visible=true;dispatch();};
+    this.hide=()=>{this.visible=false;dispatch();};
+    this.nativeClose=()=>{open=false;dispatch();};
+};
+f.scripts[1].onload();check(instances===0,'Late response after timeout cannot unexpectedly open chat');
+f.handlers['chat-click']();f.scripts[2].onload();check(instances===1&&open&&f.chat.hidden&&widget.visible,'Successful retry opens one widget and hides custom launcher while open');
+check(crateOptions.server===f.chat.dataset.chatServer&&crateOptions.channel===f.chat.dataset.chatChannel,'Chat uses only the server-provided IDs');
+check(!f.launch.disabled&&!f.launch['aria-busy']&&f.label.textContent==='Community chat','Successful loading restores original button label and ready state');
+widget.nativeClose();
+check(!f.chat.hidden&&!widget.visible&&widget.node.hidden&&f.launch['aria-expanded']==='false','Closing Discord restores Community chat and hides the native launcher');
+check(f.launch.focused.preventScroll,'Closing the widget restores keyboard focus to Community chat');
+f.handlers['chat-click']();
+check(instances===1&&f.scripts.length===3&&subscriptions===1&&open&&!widget.node.hidden&&f.chat.hidden,'Community chat reopens the existing widget without reloading scripts or handlers');
+widget.nativeClose();f.handlers['chat-click']();widget.nativeClose();
+check(!f.chat.hidden&&f.label.textContent==='Community chat'&&!f.launch.disabled&&instances===1,'Repeated open/close cycles preserve the same custom launcher');
+vm.runInNewContext(source,{window:{},document:{getElementById(){return null;},querySelector(){return null;}}});
+check(true,'Pages without shared controls remain safe');
+const unconfigured=fixture(false,false);
+check(!unconfigured.handlers['chat-click']&&unconfigured.scripts.length===0,'Unconfigured chat never offers a launcher or loads third-party code');
+console.log(`PASS: ${checks} shared controls checks, including reduced motion, request deduplication and chat recovery.`);

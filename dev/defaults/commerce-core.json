@@ -1,0 +1,16 @@
+{
+    "profile": "kayito97k",
+    "enabled": false,
+    "format_verified": false,
+    "format_evidence": "",
+    "item_bytes": 10,
+    "codec": "kayito97k-10",
+    "disconnect_grace_seconds": 60,
+    "mappings": {},
+    "currencies": {},
+    "serial": {},
+    "disconnect_procedure": {},
+    "offline_activity": {},
+    "subsystems": {"storage": false, "economy": false, "recipes": false},
+    "codec_layout": {}
+}

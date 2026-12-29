@@ -1,0 +1,40 @@
+'use strict';
+const fs = require('fs'), path = require('path'), vm = require('vm'), assert = require('assert');
+const source = fs.readFileSync(path.join(__dirname, '../../templates/default/js/social-shares.js'), 'utf8');
+let checks = 0;
+function check(value, label) { assert(value, label); checks++; }
+const handlers = {}, windowHandlers = {};
+const feedback = {textContent:''}, caption = {value:'Join ZendaMU!\nhttps://www.zendamu.com/',focused:false,selected:false,focus(){this.focused=true;},select(){this.selected=true;}};
+const submit = {attrs:{},setAttribute(k,v){this.attrs[k]=v;},removeAttribute(k){delete this.attrs[k];}};
+const form = {dataset:{},matches(selector){return selector==='[data-social-claim]';},querySelector(){return submit;}};
+const card = {querySelector(selector){return selector==='[data-social-caption]'?caption:feedback;}};
+const copy = {closest(){return card;}};
+const root = {dataset:{copyOk:'Copied',copyError:'Copy manually'},addEventListener(name,fn){handlers[name]=fn;},contains(node){return node===copy;},querySelectorAll(){return [form];}};
+let copiedValue = '', execResult = true, nativeCopies = 0;
+const navigator = {clipboard:{writeText(value){copiedValue=value;return Promise.resolve();}}};
+const document = {querySelector(){return root;},execCommand(command){check(command==='copy','Fallback uses copy');nativeCopies++;return execResult;}};
+vm.runInNewContext(source,{document,navigator,window:{addEventListener(name,fn){windowHandlers[name]=fn;}}});
+async function run(){
+    handlers.click({target:{closest(){return copy;}}});await Promise.resolve();await Promise.resolve();
+    check(copiedValue===caption.value&&feedback.textContent==='Copied','The whole prepared post is copied with confirmation.');
+    navigator.clipboard.writeText=function(){return Promise.reject(new Error('Permission denied'));};
+    handlers.click({target:{closest(){return copy;}}});await Promise.resolve();await Promise.resolve();await Promise.resolve();
+    check(nativeCopies===1&&caption.focused&&caption.selected&&feedback.textContent==='Copied','Denied clipboard permission uses the selectable-text fallback.');
+    navigator.clipboard=null;execResult=false;
+    handlers.click({target:{closest(){return copy;}}});
+    check(feedback.textContent==='Copy manually'&&caption.selected,'Unavailable clipboard explains manual copying.');
+    let prevented=0;
+    handlers.submit({target:form,preventDefault(){prevented++;}});
+    check(prevented===0&&form.dataset.submitting==='true','First claim retains native form submission.');
+    check(submit.attrs['aria-disabled']==='true'&&!submit.disabled,'Named submit button stays in the POST payload.');
+    handlers.submit({target:form,preventDefault(){prevented++;}});
+    check(prevented===1,'Duplicate UI submissions are stopped.');
+    windowHandlers.pageshow();
+    check(!form.dataset.submitting&&!submit.attrs['aria-disabled'],'Returning through browser history restores the claim form.');
+    handlers.submit({target:{matches(){return false;}},preventDefault(){throw new Error('Other form blocked');}});
+    check(true,'Other Vote Exchange forms remain usable.');
+    vm.runInNewContext(source,{document:{querySelector(){return null;}}});
+    check(true,'Other website pages have no social handler.');
+    console.log(checks+' social sharing interaction checks passed.');
+}
+run().catch(error=>{console.error(error);process.exitCode=1;});

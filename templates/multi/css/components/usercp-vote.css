@@ -1,0 +1,31 @@
+/* Template-owned styles extracted from usercp-vote. */
+.muex-vote-wrapper { background: var(--theme-color-121214ff,#121214); border: 1px solid var(--theme-color-2a2a2cff,#2a2a2c); border-radius: 8px; padding: 25px; margin-bottom: 20px; box-shadow: 0 4px 15px var(--theme-color-00000080,rgba(0,0,0,0.5)); font-family: Tahoma, Arial, sans-serif; }
+    .muex-header { text-align: center; margin-bottom: 25px; }
+    .muex-title { color: #d4af37; font-size: 26px; text-transform: uppercase; letter-spacing: 1px; font-weight: bold; margin-bottom: 5px; text-shadow: 0px 2px 4px var(--theme-color-000000cc,rgba(0,0,0,0.8)); }
+    .muex-subtitle { color: var(--theme-color-888888ff,#888); font-size: 14px; }
+    
+    .muex-vip-panel { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 30px; }
+    .muex-vip-card { flex: 1; background: var(--theme-color-1a1a1dff,#1a1a1d); border: 1px solid var(--theme-color-333333ff,#333); padding: 15px 10px; text-align: center; border-radius: 6px; position: relative; overflow: hidden; }
+    .muex-vip-card::before { content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 3px; }
+    .vip-bronze::before { background: #cd7f32; box-shadow: 0 0 10px #cd7f32; }
+    .vip-silver::before { background: var(--theme-color-c0c0c0ff,#c0c0c0); box-shadow: 0 0 10px var(--theme-color-c0c0c0ff,#c0c0c0); }
+    .vip-gold::before { background: #ffd700; box-shadow: 0 0 10px #ffd700; }
+    
+    .muex-vip-name { font-size: 18px; font-weight: bold; margin-bottom: 8px; text-transform: uppercase; }
+    .txt-bronze { color: #cd7f32; }
+    .txt-silver { color: var(--theme-color-c0c0c0ff,#c0c0c0); }
+    .txt-gold { color: #ffd700; }
+    .muex-vip-req { color: var(--theme-color-ccccccff,#ccc); font-size: 13px; background: var(--theme-color-ffffffd,rgba(255,255,255,0.05)); padding: 5px; border-radius: 4px; display: inline-block; }
+    
+    .muex-progress { text-align: center; font-size: 16px; margin-bottom: 25px; color: var(--theme-color-ffffffff,#fff); background: var(--theme-color-1f1f23ff,#1f1f23); padding: 10px; border-left: 4px solid #4CAF50; border-radius: 4px; }
+    .muex-progress strong { color: #4CAF50; font-size: 18px; }
+    
+    .muex-table { width: 100%; border-collapse: collapse; background: var(--theme-color-161618ff,#161618); border-radius: 6px; overflow: hidden; }
+    .muex-table th { background: var(--theme-color-222225ff,#222225); color: #d4af37; padding: 15px; text-align: left; font-size: 14px; text-transform: uppercase; border-bottom: 2px solid var(--theme-color-333333ff,#333); }
+    .muex-table td { padding: 15px; border-bottom: 1px solid var(--theme-color-2a2a2cff,#2a2a2c); color: var(--theme-color-ddddddff,#ddd); vertical-align: middle; }
+    .muex-table tr:last-child td { border-bottom: none; }
+    .muex-table tr:hover { background: var(--theme-color-1a1a1dff,#1a1a1d); }
+    
+    .muex-btn { background: linear-gradient(180deg, #d4af37 0%, #aa8c2c 100%); color: var(--theme-color-000000ff,#000); border: 1px solid #e5c158; padding: 8px 25px; font-weight: bold; font-size: 13px; text-transform: uppercase; border-radius: 3px; cursor: pointer; transition: all 0.2s ease; box-shadow: inset 0 1px 0 var(--theme-color-ffffff66,rgba(255,255,255,0.4)); }
+    .muex-btn:hover { background: linear-gradient(180deg, #e5c158 0%, #c4a132 100%); transform: translateY(-1px); box-shadow: 0 4px 8px rgba(212, 175, 55, 0.3), inset 0 1px 0 var(--theme-color-ffffff80,rgba(255,255,255,0.5)); }
+.mu-usercp-vote-style-001:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { text-align:right; }

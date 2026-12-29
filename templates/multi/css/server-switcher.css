@@ -1,0 +1,154 @@
+/* Always-visible sticky website server switcher bar for the multi template. */
+:root {
+    --multi-switcher-height: 42px;
+}
+
+.multi-server-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10001;
+    height: var(--multi-switcher-height);
+    background: linear-gradient(180deg, color-mix(in srgb, var(--gb-bg) 96%, var(--gb-panel)), color-mix(in srgb, var(--gb-panel) 95%, transparent));
+    border-bottom: 1px solid color-mix(in srgb, var(--gb-cyan) 28%, var(--gb-line));
+    box-shadow: inset 0 -1px 0 color-mix(in srgb, var(--gb-cyan) 12%, transparent), 0 6px 20px var(--theme-color-0000004d, rgba(0, 0, 0, .3));
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.multi-server-bar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    width: min(var(--gb-shell), calc(100% - 36px));
+    max-width: var(--gb-shell);
+    height: 100%;
+    margin: 0 auto;
+}
+
+.multi-server-bar-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--gb-muted);
+    font-family: var(--font-display);
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.multi-server-bar-label > i {
+    color: var(--gb-cyan);
+    font-size: 11px;
+}
+
+.multi-server-switcher {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px;
+    border: 1px solid color-mix(in srgb, var(--gb-cyan) 22%, var(--gb-line));
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--gb-bg) 88%, transparent);
+    box-shadow: inset 0 1px 2px var(--theme-color-0000004d, rgba(0, 0, 0, .3));
+}
+
+.multi-server-option {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 28px;
+    padding: 0 13px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    color: var(--gb-muted) !important;
+    font-family: var(--font-display);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-decoration: none !important;
+    text-transform: uppercase;
+    white-space: nowrap;
+    transition: color .18s ease, background .18s ease, border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+
+.multi-server-option:hover {
+    color: var(--gb-text) !important;
+    border-color: color-mix(in srgb, var(--gb-cyan) 32%, transparent);
+    background: color-mix(in srgb, var(--gb-blue) 14%, var(--gb-panel-2));
+    transform: translateY(-1px);
+}
+
+.multi-server-option:focus-visible {
+    outline: 2px solid var(--gb-cyan);
+    outline-offset: 2px;
+}
+
+.multi-server-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--gb-muted) 55%, transparent);
+    flex-shrink: 0;
+    transition: background .18s ease, box-shadow .18s ease;
+}
+
+.multi-server-option.is-active,
+.multi-server-option[aria-current="true"] {
+    border-color: color-mix(in srgb, var(--gb-cyan) 56%, var(--gb-blue));
+    background: linear-gradient(135deg, var(--gb-blue) 0%, color-mix(in srgb, var(--gb-blue) 58%, var(--gb-cyan)) 100%);
+    color: var(--theme-button-text, var(--theme-color-ffffffff, #fff)) !important;
+    box-shadow: inset 0 1px 0 color-mix(in srgb, var(--theme-color-ffffffff, #fff) 22%, transparent), 0 4px 14px color-mix(in srgb, var(--gb-blue) 36%, transparent);
+}
+
+.multi-server-option.is-active .multi-server-dot,
+.multi-server-option[aria-current="true"] .multi-server-dot {
+    background: var(--gb-green, #22c55e);
+    box-shadow: 0 0 8px var(--gb-green, #22c55e);
+}
+
+/* Keep sticky navbar and section tabs docked cleanly underneath the server bar. */
+#muex-navbar {
+    top: var(--multi-switcher-height, 42px);
+}
+
+.zi-tabs {
+    top: calc(var(--multi-switcher-height, 42px) + 72px);
+}
+
+@media (max-width: 650px) {
+    :root {
+        --multi-switcher-height: 40px;
+    }
+
+    .multi-server-option {
+        min-height: 26px;
+        padding: 0 11px;
+        font-size: 9.5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .multi-server-bar-inner {
+        justify-content: center;
+        width: calc(100% - 24px);
+    }
+
+    .multi-server-bar-label {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .multi-server-option,
+    .multi-server-dot {
+        transition: none;
+    }
+
+    .multi-server-option:hover {
+        transform: none;
+    }
+}

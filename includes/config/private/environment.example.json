@@ -1,0 +1,6 @@
+﻿{
+    "SQL_DB_USER":  "",
+    "SQL_DB_PASS":  "",
+    "SQL_SHA256_SALT":  "",
+    "cron_api_key":  "replace-with-a-long-random-value"
+}

@@ -1,0 +1,15 @@
+Options -Indexes -ExecCGI
+<IfModule mod_mime.c>
+    RemoveHandler .png .php .phtml .phar
+    AddType image/png .png
+</IfModule>
+<FilesMatch "^(?![a-f0-9]{64}\.png$).*$">
+    Require all denied
+</FilesMatch>
+<FilesMatch "^[a-f0-9]{64}\.png$">
+    SetHandler none
+</FilesMatch>
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set Cache-Control "public, max-age=31536000, immutable"
+</IfModule>

@@ -1,0 +1,10 @@
+{
+    "active": true,
+    "base_currency": "USD",
+    "currency_rates": {
+        "USD": 1
+    },
+    "cache_seconds": 60,
+    "page_size": 24,
+    "show_in_rankings": true
+}

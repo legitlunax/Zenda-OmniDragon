@@ -1,0 +1,12 @@
+/* Visitor preferences. Color rules belong to the active template. */
+
+
+.mu-saved-accounts[hidden]{display:none}
+.mu-saved-controls{display:flex;gap:8px;align-items:center}
+.mu-saved-controls select{flex:1;min-width:0;min-height:40px;border:1px solid var(--gb-line);border-radius:6px;background:var(--gb-panel);color:var(--gb-text)!important;padding:8px}
+.mu-saved-controls button{min-height:40px;padding:7px 10px;border:1px solid var(--gb-line);border-radius:6px;background:var(--gb-panel-2);color:var(--gb-text);font-size:10px;cursor:pointer}
+.mu-saved-controls button:disabled{opacity:.45;cursor:default}
+.zauth-form .mu-remember-account{display:flex;align-items:center;gap:9px;text-transform:none;font-size:11px;letter-spacing:0;cursor:pointer}
+.mu-remember-account input{width:16px;height:16px;flex:0 0 16px;margin:0;accent-color:var(--gb-blue)}
+.zauth-submit{background:var(--gb-blue)!important;color:var(--theme-button-text,var(--theme-color-ffffffff,#fff))!important;text-shadow:none}
+@media(max-width:600px){.mu-saved-controls{flex-wrap:wrap}}

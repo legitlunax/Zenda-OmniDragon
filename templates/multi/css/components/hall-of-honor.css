@@ -1,0 +1,17 @@
+/* Hall of Honor exposes characters and position only. */
+.nr-honor-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:22px 0}
+.nr-honor-card{min-width:0;overflow:hidden;border:1px solid var(--gb-line);border-radius:12px;background:var(--gb-panel);box-shadow:0 12px 28px var(--theme-color-00000033,rgba(0,0,0,.2))}
+.nr-honor-card>header{display:flex;align-items:center;gap:14px;padding:20px;border-bottom:1px solid var(--gb-line);background:linear-gradient(135deg,var(--gb-panel-2),var(--gb-panel))}
+.nr-honor-position{display:flex;flex-direction:column;align-items:center;gap:5px;min-width:46px;color:var(--gb-cyan);font-family:var(--font-mono);font-size:18px;font-weight:800}
+.nr-honor-position i{font-size:24px}.nr-honor-leading{border-color:var(--gb-cyan)}
+.nr-honor-card h2{margin:0 0 5px;color:var(--gb-text);font-size:15px}.nr-honor-card header>div>span{color:var(--gb-muted);font-size:11px}
+.nr-honor-characters{display:grid;gap:9px;padding:16px}.nr-honor-characters>p{color:var(--gb-muted);margin:0;padding:10px;font-size:12px}
+.nr-honor-character{display:flex;align-items:center;gap:11px;min-width:0;padding:11px;border:1px solid var(--gb-line);border-radius:8px;background:var(--gb-panel-2);text-decoration:none!important}
+.nr-honor-character:hover{border-color:var(--gb-cyan)}.nr-honor-avatar{width:42px;height:42px;object-fit:cover;border-radius:7px}
+.nr-honor-character>span{display:flex;flex:1;min-width:0;flex-direction:column;gap:3px}.nr-honor-character strong{color:var(--gb-text);font-size:13px;overflow-wrap:anywhere}
+.nr-honor-character small{color:var(--gb-muted);font-size:10px}.nr-honor-character>i{color:var(--gb-cyan);font-size:11px}
+.nr-honor-pagination{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:20px;padding:18px;color:var(--gb-muted);font-size:12px}
+.nr-honor-pagination a{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid var(--gb-line);border-radius:6px;background:var(--gb-panel);color:var(--gb-cyan)}
+.nr-honor-character:focus-visible,.nr-honor-pagination a:focus-visible{outline:2px solid var(--gb-cyan);outline-offset:3px}
+@media(max-width:1050px){.nr-honor-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.nr-honor-grid{grid-template-columns:1fr}.nr-honor-card>header{padding:16px}}

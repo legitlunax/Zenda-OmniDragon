@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<settings>
+	<active>1</active>
+	<comission>1</comission>
+	<comission_porc>0</comission_porc>
+	<moneda>Ruud</moneda>
+	<moneda_v>Ruud Coin</moneda_v>
+	<precio_min>1</precio_min>
+<tabla_moneda>CashShopData</tabla_moneda><precio_level>1</precio_level><precio_reset>0</precio_reset><precio_mreset>0</precio_mreset><credit_config>credit:1</credit_config></settings>

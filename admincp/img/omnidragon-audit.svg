@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">OmniDragon circuit dragon</title>
+  <desc id="desc">An angular crimson dragon wrapped around a cyan code core, connected to circuit nodes.</desc>
+  <defs>
+    <linearGradient id="scale" x1="44" y1="26" x2="193" y2="217" gradientUnits="userSpaceOnUse"><stop stop-color="#FF3366"/><stop offset="1" stop-color="#8D2359"/></linearGradient>
+    <linearGradient id="core" x1="89" y1="90" x2="165" y2="170" gradientUnits="userSpaceOnUse"><stop stop-color="#00F0FF"/><stop offset="1" stop-color="#3981FF"/></linearGradient>
+  </defs>
+  <path d="M120 8 217 64v112l-97 56-97-56V64Z" stroke="#00F0FF" stroke-opacity=".2"/>
+  <path d="m120 23 84 49v96l-84 49-84-49V72Z" stroke="#FF3366" stroke-opacity=".3" stroke-dasharray="4 9"/>
+  <path d="m57 49 44 15 34-30-3 26 41-20-16 34 38 22-29 16-25-13-25 8-15 28 15 34 35 10 29-15-14 31-45 16-46-22-24-43 10-40 23-23-27-10Z" fill="url(#scale)"/>
+  <path d="m154 74 37 9 18 28-24 12 14 14-37-7-15-19 21-10-21-9Z" fill="#FF3366"/>
+  <path d="m177 95 10 4-7 7-7-2Z" fill="#0B0F17"/>
+  <path d="m74 112-31 16 3 35 24 27-6-33 12-18m29 44 6 28 30-7-17-11" fill="#FF3366"/>
+  <path d="m115 120-13 13 13 13m35-26 13 13-13 13m-16-30-8 34" stroke="url(#core)" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M41 89H18V65m166 91h35v29m-63 14v20m-67-13v19M48 151H18" stroke="#00F0FF" stroke-width="2"/>
+  <g fill="#0B0F17" stroke="#00F0FF" stroke-width="3"><circle cx="18" cy="61" r="5"/><circle cx="219" cy="190" r="5"/><circle cx="156" cy="223" r="5"/><circle cx="89" cy="228" r="4"/><circle cx="14" cy="151" r="4"/></g>
+  <path d="m83 83 13-9 15 3M74 149l9 17 16 9" stroke="#FF89A6" stroke-width="2"/>
+</svg>

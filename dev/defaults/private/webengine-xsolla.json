@@ -1,0 +1,16 @@
+{
+  "enabled": false,
+  "sandbox": true,
+  "production_enabled": false,
+  "sandbox_verified": false,
+  "security_review_passed": false,
+  "project_id": 0,
+  "merchant_id": 0,
+  "api_key": "",
+  "webhook_secret": "",
+  "webhook_model": "combined",
+  "country": "AR",
+  "return_url": "",
+  "packages": {},
+  "production_owner_approved": false
+}

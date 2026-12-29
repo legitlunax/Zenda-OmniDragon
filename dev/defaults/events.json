@@ -1,0 +1,244 @@
+{
+  "active": true,
+  "timezone": "America/Argentina/Buenos_Aires",
+  "homepage_limit": 12,
+  "events": [
+    {
+      "active": true,
+      "name": "Blood Castle",
+      "category": "event",
+      "icon": "fa-droplet",
+      "art": "blood",
+      "times": [
+        "00:00",
+        "02:00",
+        "04:00",
+        "06:00",
+        "08:00",
+        "10:00",
+        "12:00",
+        "14:00",
+        "16:00",
+        "18:00",
+        "20:00",
+        "22:00"
+      ]
+    },
+    {
+      "active": true,
+      "name": "Devil Square",
+      "category": "event",
+      "icon": "fa-fire",
+      "art": "devil",
+      "times": [
+        "00:30",
+        "03:30",
+        "06:30",
+        "09:30",
+        "12:30",
+        "15:30",
+        "18:30",
+        "21:30"
+      ]
+    },
+    {
+      "active": true,
+      "name": "Chaos Castle",
+      "category": "event",
+      "icon": "fa-chess-rook",
+      "art": "chaos",
+      "times": [
+        "02:15",
+        "06:15",
+        "10:15",
+        "14:15",
+        "18:15",
+        "22:15"
+      ]
+    },
+    {
+      "active": true,
+      "name": "GvG Event",
+      "category": "event",
+      "icon": "fa-people-group",
+      "art": "battle",
+      "times": [
+        "15:20"
+      ]
+    },
+    {
+      "active": true,
+      "name": "TvT Event",
+      "category": "event",
+      "icon": "fa-users-rays",
+      "art": "battle",
+      "times": [
+        "14:30",
+        "22:30"
+      ]
+    },
+    {
+      "active": true,
+      "name": "KingOfMu",
+      "category": "event",
+      "icon": "fa-crown",
+      "art": "king",
+      "times": [
+        "18:30"
+      ]
+    },
+    {
+      "active": true,
+      "name": "PvP Championship",
+      "category": "event",
+      "icon": "fa-trophy",
+      "art": "battle",
+      "times": [
+        "16:05"
+      ]
+    },
+    {
+      "active": true,
+      "name": "Pandora Event",
+      "category": "event",
+      "icon": "fa-box-open",
+      "art": "battle",
+      "times": [
+        "00:50",
+        "14:05"
+      ]
+    },
+    {
+      "active": true,
+      "name": "Skeleton King",
+      "category": "invasion",
+      "icon": "fa-skull",
+      "art": "skeleton",
+      "times": [
+        "00:05",
+        "04:05",
+        "08:05",
+        "12:05",
+        "16:05",
+        "20:05"
+      ]
+    },
+    {
+      "active": true,
+      "name": "Red Dragon",
+      "category": "invasion",
+      "icon": "fa-dragon",
+      "art": "dragon",
+      "times": [
+        "00:15",
+        "04:15",
+        "08:15",
+        "12:15",
+        "16:15",
+        "20:15"
+      ]
+    },
+    {
+      "active": true,
+      "name": "Golden Dragons",
+      "category": "invasion",
+      "icon": "fa-dragon",
+      "art": "golden",
+      "times": [
+        "00:25",
+        "04:25",
+        "08:25",
+        "12:25",
+        "16:25",
+        "17:25",
+        "18:25",
+        "19:25",
+        "20:25",
+        "21:25",
+        "22:25",
+        "23:25"
+      ]
+    },
+    {
+      "active": true,
+      "name": "White Wizard",
+      "category": "invasion",
+      "icon": "fa-hat-wizard",
+      "art": "wizard",
+      "times": [
+        "00:50",
+        "04:50",
+        "08:50",
+        "12:50",
+        "16:50",
+        "20:50"
+      ]
+    },
+    {
+      "active": true,
+      "name": "Rabbits",
+      "category": "invasion",
+      "icon": "fa-paw",
+      "art": "rabbits",
+      "times": [
+        "02:15",
+        "06:15",
+        "10:15",
+        "14:15",
+        "18:15",
+        "22:15"
+      ]
+    },
+    {
+      "active": true,
+      "name": "Kundun",
+      "category": "boss",
+      "icon": "fa-crown",
+      "art": "kundun",
+      "times": [
+        "18:00",
+        "20:00",
+        "22:00"
+      ]
+    },
+    {
+      "active": true,
+      "name": "Hell Maine",
+      "category": "boss",
+      "icon": "fa-fire",
+      "art": "devil",
+      "times": [
+        "00:00",
+        "07:00",
+        "09:00",
+        "13:00"
+      ]
+    },
+    {
+      "active": true,
+      "name": "Nightmare",
+      "category": "boss",
+      "icon": "fa-skull",
+      "art": "chaos",
+      "times": [
+        "02:00",
+        "09:00",
+        "15:00",
+        "21:00"
+      ]
+    },
+    {
+      "active": true,
+      "name": "Chronus",
+      "category": "boss",
+      "icon": "fa-dragon",
+      "art": "kundun",
+      "times": [
+        "04:00",
+        "11:00",
+        "17:00",
+        "23:00"
+      ]
+    }
+  ]
+}

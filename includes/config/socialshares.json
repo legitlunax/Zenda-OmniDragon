@@ -1,0 +1,59 @@
+{
+    "active": false,
+    "reward_points": 1,
+    "campaigns": [
+        {
+            "id": "community",
+            "title": "Join the MU Online community",
+            "url": "https://example.com/",
+            "active": false,
+            "posts": {
+                "facebook": {
+                    "active": false,
+                    "text": {
+                        "en": "Join me on MU Online! Explore MU Online, build your character and find your next guild. See you in the game! #MuOnline",
+                        "es": "\u00a1Te espero en MU Online! Explora MU Online, mejora tu personaje y encuentra tu pr\u00f3xima guild. \u00a1Nos vemos en el juego! #MuOnline",
+                        "pt": "Junte-se a mim no MU Online! Explore MU Online, evolua seu personagem e encontre sua pr\u00f3xima guild. Nos vemos no jogo! #MuOnline"
+                    },
+                    "asset_url": ""
+                },
+                "x": {
+                    "active": false,
+                    "text": {
+                        "en": "Your next MU Online adventure starts at MU Online. Join me in the game! #MuOnline",
+                        "es": "Tu pr\u00f3xima aventura en MU Online empieza en MU Online. \u00a1Te espero en el juego! #MuOnline",
+                        "pt": "Sua pr\u00f3xima aventura em MU Online come\u00e7a no MU Online. Venha jogar comigo! #MuOnline"
+                    },
+                    "asset_url": ""
+                },
+                "whatsapp": {
+                    "active": false,
+                    "text": {
+                        "en": "Want to play MU Online together? I'm playing MU Online. Join me and let's build our characters!",
+                        "es": "\u00bfJugamos MU Online juntos? Estoy jugando en MU Online. \u00a1\u00danete y vamos a mejorar nuestros personajes!",
+                        "pt": "Vamos jogar MU Online juntos? Estou jogando no MU Online. Venha evoluir seu personagem comigo!"
+                    },
+                    "asset_url": ""
+                },
+                "telegram": {
+                    "active": false,
+                    "text": {
+                        "en": "Looking for your next MU Online adventure? Join us on MU Online! Explore the server and meet the community. #MuOnline",
+                        "es": "\u00bfBuscas tu pr\u00f3xima aventura en MU Online? \u00a1\u00danete a MU Online! Explora el servidor y conoce a la comunidad. #MuOnline",
+                        "pt": "Procurando sua pr\u00f3xima aventura em MU Online? Venha para o MU Online! Explore o servidor e conhe\u00e7a a comunidade. #MuOnline"
+                    },
+                    "asset_url": ""
+                },
+                "reddit": {
+                    "active": false,
+                    "text": {
+                        "en": "Join me on MU Online! Explore MU Online, build your character and find your next guild. See you in the game! #MuOnline",
+                        "es": "\u00a1Te espero en MU Online! Explora MU Online, mejora tu personaje y encuentra tu pr\u00f3xima guild. \u00a1Nos vemos en el juego! #MuOnline",
+                        "pt": "Junte-se a mim no MU Online! Explore MU Online, evolua seu personagem e encontre sua pr\u00f3xima guild. Nos vemos no jogo! #MuOnline"
+                    },
+                    "asset_url": ""
+                }
+            }
+        }
+    ]
+}

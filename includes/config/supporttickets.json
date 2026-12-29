@@ -1,0 +1,15 @@
+{
+    "active": true,
+    "module_title": "Support Tickets",
+    "categories": [
+        "General Questions",
+        "Account Issues",
+        "Donations & VIP Store",
+        "Bug Report",
+        "Item Lost",
+        "Complaint / Report a Player"
+    ],
+    "max_open_tickets": 3,
+    "reply_min_length": 4,
+    "reply_max_length": 4000
+}

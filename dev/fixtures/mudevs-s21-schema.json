@@ -1,0 +1,1697 @@
+{
+  "source": {
+    "vendor": "MUDevs Season 21",
+    "schema_file": "MuOnline Create Script.sql",
+    "sha256": "7d6686c49a65d26e53a29d14c167700a22bceda805505aa195c09af0351298a0",
+    "note": "Sanitized schema facts and numeric class stats only. No accounts, stored procedures, credentials or binary seed data."
+  },
+  "tables": {
+    "MEMB_INFO": {
+      "columns": [
+        {
+          "name": "memb_guid",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": null,
+          "identity": {
+            "seed": 1,
+            "increment": 1
+          }
+        },
+        {
+          "name": "memb___id",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "memb__pwd",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "memb_name",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "sno__numb",
+          "type": "char",
+          "size": "(18)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "post_code",
+          "type": "char",
+          "size": "(6)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "addr_info",
+          "type": "varchar",
+          "size": "(50)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "addr_deta",
+          "type": "varchar",
+          "size": "(50)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "tel__numb",
+          "type": "varchar",
+          "size": "(20)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "phon_numb",
+          "type": "varchar",
+          "size": "(15)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "mail_addr",
+          "type": "varchar",
+          "size": "(50)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "fpas_ques",
+          "type": "varchar",
+          "size": "(50)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "fpas_answ",
+          "type": "varchar",
+          "size": "(50)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "job__code",
+          "type": "char",
+          "size": "(2)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "appl_days",
+          "type": "datetime",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "modi_days",
+          "type": "datetime",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "out__days",
+          "type": "datetime",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "true_days",
+          "type": "datetime",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "mail_chek",
+          "type": "char",
+          "size": "(1)",
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "bloc_code",
+          "type": "char",
+          "size": "(1)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "ctl1_code",
+          "type": "char",
+          "size": "(1)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "AccountLevel",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "AccountExpireDate",
+          "type": "smalldatetime",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        }
+      ],
+      "primary_key": [
+        "memb_guid"
+      ]
+    },
+    "MEMB_STAT": {
+      "columns": [
+        {
+          "name": "memb___id",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "ConnectStat",
+          "type": "tinyint",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "ServerName",
+          "type": "varchar",
+          "size": "(50)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "IP",
+          "type": "varchar",
+          "size": "(15)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "ConnectTM",
+          "type": "smalldatetime",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "DisConnectTM",
+          "type": "smalldatetime",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "OnlineHours",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "HWID",
+          "type": "varchar",
+          "size": "(74)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        }
+      ],
+      "primary_key": [
+        "memb___id"
+      ]
+    },
+    "AccountCharacter": {
+      "columns": [
+        {
+          "name": "AccountIndex",
+          "type": "bigint",
+          "size": null,
+          "nullable": false,
+          "default": null,
+          "identity": {
+            "seed": 1,
+            "increment": 1
+          }
+        },
+        {
+          "name": "Id",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "GameID1",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "GameID2",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "GameID3",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "GameID4",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "GameID5",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "GameID6",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "GameID7",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "GameID8",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "GameID9",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "GameID10",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "GameIDC",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MoveCnt",
+          "type": "tinyint",
+          "size": null,
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "ExtClass",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "ExtWarehouse",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "CharacterIndex_1",
+          "type": "bigint",
+          "size": null,
+          "nullable": false,
+          "default": "((-1))",
+          "identity": null
+        },
+        {
+          "name": "CharacterIndex_2",
+          "type": "bigint",
+          "size": null,
+          "nullable": false,
+          "default": "((-1))",
+          "identity": null
+        },
+        {
+          "name": "CharacterIndex_3",
+          "type": "bigint",
+          "size": null,
+          "nullable": false,
+          "default": "((-1))",
+          "identity": null
+        },
+        {
+          "name": "CharacterIndex_4",
+          "type": "bigint",
+          "size": null,
+          "nullable": false,
+          "default": "((-1))",
+          "identity": null
+        },
+        {
+          "name": "CharacterIndex_5",
+          "type": "bigint",
+          "size": null,
+          "nullable": false,
+          "default": "((-1))",
+          "identity": null
+        },
+        {
+          "name": "CharacterIndex_6",
+          "type": "bigint",
+          "size": null,
+          "nullable": false,
+          "default": "((-1))",
+          "identity": null
+        },
+        {
+          "name": "CharacterIndex_7",
+          "type": "bigint",
+          "size": null,
+          "nullable": false,
+          "default": "((-1))",
+          "identity": null
+        },
+        {
+          "name": "CharacterIndex_8",
+          "type": "bigint",
+          "size": null,
+          "nullable": false,
+          "default": "((-1))",
+          "identity": null
+        },
+        {
+          "name": "CharacterIndex_9",
+          "type": "bigint",
+          "size": null,
+          "nullable": false,
+          "default": "((-1))",
+          "identity": null
+        },
+        {
+          "name": "CharacterIndex_10",
+          "type": "bigint",
+          "size": null,
+          "nullable": false,
+          "default": "((-1))",
+          "identity": null
+        }
+      ],
+      "primary_key": [
+        "AccountIndex",
+        "Id"
+      ]
+    },
+    "Character": {
+      "columns": [
+        {
+          "name": "AccountID",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Name",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "cLevel",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": "((1))",
+          "identity": null
+        },
+        {
+          "name": "LevelUpPoint",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "Class",
+          "type": "tinyint",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Experience",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "Strength",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Dexterity",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Vitality",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Energy",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Leadership",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "Inventory",
+          "type": "varbinary",
+          "size": "(5975)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MagicList",
+          "type": "varbinary",
+          "size": "(246)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Money",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "Life",
+          "type": "real",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MaxLife",
+          "type": "real",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Mana",
+          "type": "real",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MaxMana",
+          "type": "real",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "BP",
+          "type": "real",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MaxBP",
+          "type": "real",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Shield",
+          "type": "real",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MaxShield",
+          "type": "real",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MapNumber",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MapPosX",
+          "type": "smallint",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MapPosY",
+          "type": "smallint",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MapDir",
+          "type": "tinyint",
+          "size": null,
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "PkCount",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "PkLevel",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": "((3))",
+          "identity": null
+        },
+        {
+          "name": "PkTime",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "MDate",
+          "type": "smalldatetime",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "LDate",
+          "type": "smalldatetime",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "CtlCode",
+          "type": "tinyint",
+          "size": null,
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "DbVersion",
+          "type": "tinyint",
+          "size": null,
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "Quest",
+          "type": "varbinary",
+          "size": "(50)",
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "ChatLimitTime",
+          "type": "smallint",
+          "size": null,
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "FruitPoint",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "EffectList",
+          "type": "varbinary",
+          "size": "(1008)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "FruitAddPoint",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "FruitSubPoint",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "ResetCount",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "MasterResetCount",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "ExtInventory",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "TotalPKCount",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "RuudMoney",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "GiftNewbiesStatus",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "EnhanceResetCount",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "LastGateIndex",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": "((-1))",
+          "identity": null
+        },
+        {
+          "name": "GiantMountType",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "GiantMountStatus",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "CharacterIndex",
+          "type": "bigint",
+          "size": null,
+          "nullable": false,
+          "default": null,
+          "identity": {
+            "seed": 1,
+            "increment": 1
+          }
+        }
+      ],
+      "primary_key": [
+        "Name",
+        "CharacterIndex"
+      ]
+    },
+    "MasterSkillTree": {
+      "columns": [
+        {
+          "name": "Name",
+          "type": "varchar",
+          "size": "(50)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MasterLevel",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MasterPoint",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MasterExperience",
+          "type": "bigint",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MasterSkill",
+          "type": "varbinary",
+          "size": "(360)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "CharacterIndex",
+          "type": "bigint",
+          "size": null,
+          "nullable": false,
+          "default": "((-1))",
+          "identity": null
+        }
+      ],
+      "primary_key": [
+        "CharacterIndex"
+      ]
+    },
+    "MuCastle_DATA": {
+      "columns": [
+        {
+          "name": "MAP_SVR_GROUP",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "SIEGE_START_DATE",
+          "type": "datetime",
+          "size": null,
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "SIEGE_END_DATE",
+          "type": "datetime",
+          "size": null,
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "SIEGE_GUILDLIST_SETTED",
+          "type": "bit",
+          "size": null,
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "SIEGE_ENDED",
+          "type": "bit",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "CASTLE_OCCUPY",
+          "type": "bit",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "OWNER_GUILD",
+          "type": "varchar",
+          "size": "(8)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MONEY",
+          "type": "money",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "TAX_RATE_CHAOS",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "TAX_RATE_STORE",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "TAX_HUNT_ZONE",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        }
+      ],
+      "primary_key": [
+        "MAP_SVR_GROUP"
+      ]
+    },
+    "Guild": {
+      "columns": [
+        {
+          "name": "G_Name",
+          "type": "varchar",
+          "size": "(8)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "G_Mark",
+          "type": "varbinary",
+          "size": "(32)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "G_Score",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "G_Master",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "G_Count",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "G_Notice",
+          "type": "varchar",
+          "size": "(60)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Number",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": null,
+          "identity": {
+            "seed": 1,
+            "increment": 1
+          }
+        },
+        {
+          "name": "G_Type",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "G_Rival",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "G_Union",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "MemberCount",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        }
+      ],
+      "primary_key": [
+        "G_Name"
+      ]
+    },
+    "GuildMember": {
+      "columns": [
+        {
+          "name": "Name",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "G_Name",
+          "type": "varchar",
+          "size": "(8)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "G_Level",
+          "type": "tinyint",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "G_Status",
+          "type": "tinyint",
+          "size": null,
+          "nullable": false,
+          "default": "((0))",
+          "identity": null
+        }
+      ],
+      "primary_key": [
+        "Name"
+      ]
+    },
+    "MuCastle_REG_SIEGE": {
+      "columns": [
+        {
+          "name": "MAP_SVR_GROUP",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "REG_SIEGE_GUILD",
+          "type": "varchar",
+          "size": "(8)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "REG_MARKS",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "IS_GIVEUP",
+          "type": "tinyint",
+          "size": null,
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "SEQ_NUM",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": null,
+          "identity": null
+        }
+      ],
+      "primary_key": []
+    },
+    "MuCastle_SIEGE_GUILDLIST": {
+      "columns": [
+        {
+          "name": "MAP_SVR_GROUP",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "GUILD_NAME",
+          "type": "varchar",
+          "size": "(8)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "GUILD_ID",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "GUILD_INVOLVED",
+          "type": "bit",
+          "size": null,
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "GUILD_SCORE",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": null,
+          "identity": null
+        }
+      ],
+      "primary_key": []
+    },
+    "Gens_Rank": {
+      "columns": [
+        {
+          "name": "Name",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Family",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Contribution",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "CharacterIndex",
+          "type": "bigint",
+          "size": null,
+          "nullable": false,
+          "default": "((-1))",
+          "identity": null
+        }
+      ],
+      "primary_key": [
+        "CharacterIndex",
+        "Family"
+      ]
+    },
+    "EnhanceSkillTree": {
+      "columns": [
+        {
+          "name": "Name",
+          "type": "varchar",
+          "size": "(50)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "EnhancePoint",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "EnhanceSkill",
+          "type": "varbinary",
+          "size": "(480)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "EnhanceSkillPassive",
+          "type": "varbinary",
+          "size": "(160)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "CharacterIndex",
+          "type": "bigint",
+          "size": null,
+          "nullable": false,
+          "default": "((-1))",
+          "identity": null
+        }
+      ],
+      "primary_key": [
+        "CharacterIndex"
+      ]
+    },
+    "CashShopData": {
+      "columns": [
+        {
+          "name": "AccountID",
+          "type": "varchar",
+          "size": "(10)",
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "WCoinC",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "WCoinP",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "GoblinPoint",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        }
+      ],
+      "primary_key": [
+        "AccountID"
+      ]
+    },
+    "DefaultClassType": {
+      "columns": [
+        {
+          "name": "Class",
+          "type": "tinyint",
+          "size": null,
+          "nullable": false,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Level",
+          "type": "smallint",
+          "size": null,
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "LevelUpPoint",
+          "type": "smallint",
+          "size": null,
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "Strength",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Dexterity",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Vitality",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Energy",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Leadership",
+          "type": "int",
+          "size": null,
+          "nullable": true,
+          "default": "((0))",
+          "identity": null
+        },
+        {
+          "name": "Inventory",
+          "type": "varbinary",
+          "size": "(5975)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MagicList",
+          "type": "varbinary",
+          "size": "(246)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Life",
+          "type": "real",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MaxLife",
+          "type": "real",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Mana",
+          "type": "real",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MaxMana",
+          "type": "real",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MapNumber",
+          "type": "smallint",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MapPosX",
+          "type": "smallint",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "MapPosY",
+          "type": "smallint",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "Quest",
+          "type": "varbinary",
+          "size": "(50)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "DbVersion",
+          "type": "tinyint",
+          "size": null,
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "EffectList",
+          "type": "varbinary",
+          "size": "(576)",
+          "nullable": true,
+          "default": null,
+          "identity": null
+        },
+        {
+          "name": "LastGateIndex",
+          "type": "int",
+          "size": null,
+          "nullable": false,
+          "default": "((-1))",
+          "identity": null
+        }
+      ],
+      "primary_key": [
+        "Class"
+      ]
+    }
+  },
+  "base_stats": {
+    "0": {
+      "str": 18,
+      "agi": 18,
+      "vit": 15,
+      "ene": 30,
+      "cmd": 0
+    },
+    "16": {
+      "str": 28,
+      "agi": 20,
+      "vit": 25,
+      "ene": 10,
+      "cmd": 0
+    },
+    "32": {
+      "str": 22,
+      "agi": 25,
+      "vit": 20,
+      "ene": 15,
+      "cmd": 0
+    },
+    "48": {
+      "str": 26,
+      "agi": 26,
+      "vit": 26,
+      "ene": 26,
+      "cmd": 0
+    },
+    "64": {
+      "str": 26,
+      "agi": 20,
+      "vit": 20,
+      "ene": 15,
+      "cmd": 25
+    },
+    "80": {
+      "str": 21,
+      "agi": 21,
+      "vit": 18,
+      "ene": 23,
+      "cmd": 0
+    },
+    "96": {
+      "str": 32,
+      "agi": 27,
+      "vit": 25,
+      "ene": 20,
+      "cmd": 0
+    },
+    "112": {
+      "str": 30,
+      "agi": 30,
+      "vit": 25,
+      "ene": 24,
+      "cmd": 0
+    },
+    "128": {
+      "str": 13,
+      "agi": 18,
+      "vit": 14,
+      "ene": 40,
+      "cmd": 0
+    },
+    "144": {
+      "str": 28,
+      "agi": 30,
+      "vit": 15,
+      "ene": 10,
+      "cmd": 0
+    },
+    "160": {
+      "str": 20,
+      "agi": 18,
+      "vit": 20,
+      "ene": 25,
+      "cmd": 0
+    },
+    "176": {
+      "str": 19,
+      "agi": 19,
+      "vit": 15,
+      "ene": 30,
+      "cmd": 0
+    },
+    "192": {
+      "str": 18,
+      "agi": 18,
+      "vit": 19,
+      "ene": 30,
+      "cmd": 0
+    },
+    "208": {
+      "str": 25,
+      "agi": 28,
+      "vit": 15,
+      "ene": 10,
+      "cmd": 0
+    },
+    "224": {
+      "str": 15,
+      "agi": 20,
+      "vit": 23,
+      "ene": 25,
+      "cmd": 0
+    },
+    "240": {
+      "str": 26,
+      "agi": 18,
+      "vit": 19,
+      "ene": 20,
+      "cmd": 0
+    }
+  }
+}

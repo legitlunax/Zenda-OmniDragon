@@ -1,0 +1,23 @@
+{
+  "notification_type": "ps_declined",
+  "settings": {
+    "project_id": 18404,
+    "merchant_id": 2340
+  },
+  "user": {
+    "id": "fixtureuser",
+    "country": "US"
+  },
+  "transaction": {
+    "id": 200002,
+    "external_id": "fixture-order-0002",
+    "dry_run": 1,
+    "payment_method": 1
+  },
+  "refund_details": {
+    "code": 8,
+    "reason": "Cancellation by the PS request",
+    "reason_detail": "Insufficient funds"
+  }
+}
+

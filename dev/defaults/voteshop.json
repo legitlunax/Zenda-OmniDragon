@@ -1,0 +1,159 @@
+{
+  "active": false,
+  "shop_title": "Community Rewards",
+  "points_name": "Community Points",
+  "coins_max_multiplier": 10,
+  "vip_durations": [
+    1,
+    3,
+    7,
+    15
+  ],
+  "default_cooldown_hours": 24,
+  "vote_sites": [
+    {
+      "active": false,
+      "title": "TuServerMu",
+      "url": "https://example.com/vote",
+      "points": 1,
+      "cooldown_hours": 12
+    },
+    {
+      "active": false,
+      "title": "GTop100",
+      "url": "https://example.com/vote",
+      "points": 1,
+      "cooldown_hours": 12
+    },
+    {
+      "active": false,
+      "title": "TopG",
+      "url": "https://example.com/vote",
+      "points": 1,
+      "cooldown_hours": 12
+    },
+    {
+      "active": false,
+      "title": "Top100Arena",
+      "url": "https://example.com/vote",
+      "points": 1,
+      "cooldown_hours": 12
+    },
+    {
+      "active": false,
+      "title": "XtremeTop100",
+      "url": "https://example.com/vote",
+      "points": 1,
+      "cooldown_hours": 12
+    },
+    {
+      "active": false,
+      "title": "MuTop100",
+      "url": "https://example.com/vote",
+      "points": 1,
+      "cooldown_hours": 12
+    },
+    {
+      "active": false,
+      "title": "",
+      "url": "",
+      "points": 1,
+      "cooldown_hours": 24
+    },
+    {
+      "active": false,
+      "title": "",
+      "url": "",
+      "points": 1,
+      "cooldown_hours": 24
+    },
+    {
+      "active": false,
+      "title": "",
+      "url": "",
+      "points": 1,
+      "cooldown_hours": 24
+    },
+    {
+      "active": false,
+      "title": "",
+      "url": "",
+      "points": 1,
+      "cooldown_hours": 24
+    },
+    {
+      "active": false,
+      "title": "",
+      "url": "",
+      "points": 1,
+      "cooldown_hours": 24
+    },
+    {
+      "active": false,
+      "title": "",
+      "url": "",
+      "points": 1,
+      "cooldown_hours": 24
+    }
+  ],
+  "vip_rewards": [
+    {
+      "active": true,
+      "code": "vip_bronze",
+      "name": "VIP Bronze",
+      "level": 1,
+      "base_days": 1,
+      "base_cost": 6,
+      "order": 1
+    },
+    {
+      "active": true,
+      "code": "vip_silver",
+      "name": "VIP Silver",
+      "level": 2,
+      "base_days": 1,
+      "base_cost": 12,
+      "order": 2
+    },
+    {
+      "active": false,
+      "code": "vip_gold",
+      "name": "VIP Gold",
+      "level": 3,
+      "base_days": 1,
+      "base_cost": 18,
+      "order": 3
+    }
+  ],
+  "coin_rewards": [
+    {
+      "active": true,
+      "code": "wcoinc_1000",
+      "credit_type": "credit:2",
+      "name": "WCoinC",
+      "amount": 10,
+      "cost": 10,
+      "order": 1
+    },
+    {
+      "active": true,
+      "code": "wcoinp_1000",
+      "credit_type": "credit:3",
+      "name": "HuntPoints",
+      "amount": 100,
+      "cost": 10,
+      "order": 2
+    },
+    {
+      "active": true,
+      "code": "goblin_1000",
+      "credit_type": "credit:1",
+      "name": "GoblinPoints",
+      "amount": 100,
+      "cost": 10,
+      "order": 3
+    }
+  ],
+  "points_credit_config": "credit:4",
+  "credit_currencies_version": 1
+}

@@ -1,0 +1,12 @@
+{
+  "notification_type": "user_validation",
+  "settings": {
+    "project_id": 18404,
+    "merchant_id": 2340
+  },
+  "user": {
+    "id": "fixtureuser",
+    "country": "US"
+  }
+}
+

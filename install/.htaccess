@@ -1,0 +1,6 @@
+RewriteEngine off
+Options -Indexes
+DirectoryIndex index.php
+<FilesMatch "(?i)^(setup\.php|loader\.php|definitions\.php)$|\.(sql|txt|json|lock|tmp|bak|md)$">
+    Require all denied
+</FilesMatch>

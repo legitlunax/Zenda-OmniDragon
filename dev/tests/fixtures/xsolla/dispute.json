@@ -1,0 +1,30 @@
+{
+  "notification_type": "dispute",
+  "action": "adding",
+  "transaction": {
+    "id": 200001,
+    "external_id": "fixture-order-0001",
+    "date_create": "2026-10-08T14:00:00-03:00",
+    "total": {
+      "amount": 10,
+      "currency": "USD"
+    },
+    "payment_method": "credit_debit_card",
+    "country_code": "US"
+  },
+  "settings": {
+    "project_id": 18404,
+    "merchant_id": 2340
+  },
+  "user": {
+    "id": "fixtureuser",
+    "email": "fixture@example.com"
+  },
+  "dispute": {
+    "incoming_date": "2026-10-08T14:30:00-03:00",
+    "reason": "not_as_described",
+    "type": "retrieval",
+    "status": "new"
+  }
+}
+

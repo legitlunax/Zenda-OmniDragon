@@ -1,0 +1,18 @@
+<?php
+if(!defined('access'))exit;
+?>
+  <div class="cp-market-heading"><h4><?php echo $esc($tr('Browse characters')); ?></h4><form method="get" action="<?php echo $esc(__BASE_URL__.'usercp/myaccount/'); ?>"><input type="hidden" name="service" value="market"><input type="hidden" name="market_tab" value="browse"><input type="hidden" name="char" value="<?php echo $esc($current['Name']??''); ?>"><label class="sr-only" for="market-search"><?php echo $esc($tr('Character name')); ?></label><input id="market-search" class="form-control" name="q" value="<?php echo $esc($marketBrowse['query']); ?>" maxlength="10" pattern="[A-Za-z0-9_]*" placeholder="<?php echo $esc($tr('Character name')); ?>"><button class="btn btn-primary" type="submit"><?php echo $esc($tr('Search')); ?></button></form></div>
+  <p class="cp-market-notice"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> <?php echo $esc($tr('The buyer needs an empty character slot. Purchases are final.')); ?></p>
+  <?php if(!$marketBrowse['rows']): ?><p class="cp-market-empty"><?php echo $esc($tr('No characters are listed for sale.')); ?></p><?php endif; ?>
+  <div class="cp-market-grid">
+  <?php foreach($marketBrowse['rows'] as $listing): $mySale=strcasecmp((string)$listing['seller'],(string)$_SESSION['username'])===0;$classLabel=\WebEngine\Backend\Game\CharacterClasses::name((int)$listing['Class'],is_array(custom('character_class'))?custom('character_class'):[]); ?>
+   <article class="cp-market-listing"><header><img src="<?php echo $esc(getPlayerClassAvatar((int)$listing['Class'],false)); ?>" alt=""><div><strong><a href="<?php echo $esc(__BASE_URL__.'profile/player/req/'.urlencode($listing['character_name']).'/'); ?>"><?php echo $esc($listing['character_name']); ?></a></strong><span><?php echo $esc($classLabel); ?></span></div></header><dl>
+    <?php foreach((\WebEngine\Backend\PublicSite\Presentation::instance()->market()['stat_labels']??[]) as $key=>$label): if($key==='Leadership'&&((int)$listing['Class']&240)!==64)continue; ?><div><dt><?php echo $esc($tr($label)); ?></dt><dd><?php echo number_format((int)$listing[$key]); ?></dd></div><?php endforeach; ?>
+   </dl><div class="cp-market-price"><?php echo number_format((int)$listing['price']); ?><small><?php echo $esc($listing['currency_title']); ?></small></div>
+   <?php if($mySale): ?><span class="cp-market-own"><?php echo $esc($tr('Your listing')); ?></span><?php else: ?>
+   <details class="cp-market-purchase"><summary><?php echo $esc($tr('Buy character')); ?> <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><form method="post" action="<?php echo $esc($marketUrl.'&market_tab=browse'); ?>"><?php $marketForm('buy',(int)$listing['id'],'browse'); ?><p><?php echo $esc($tr('The character keeps its name and items. Purchases are final.')); ?></p><label class="cp-confirm"><input type="checkbox" name="confirm_purchase" value="1" required> <?php echo $esc($tr('I confirm this purchase.')); ?></label><button class="btn btn-primary" type="submit"><?php echo $esc($tr('Confirm purchase')); ?></button></form></details>
+   <?php endif; ?>
+   </article>
+  <?php endforeach; ?>
+  </div>
+  <nav class="cp-market-pagination" aria-label="<?php echo $esc($tr('Market pages')); ?>"><span><?php echo $esc($tr('Page')).' '.(int)$marketBrowse['page']; ?></span><?php foreach(['Previous'=>-1,'Next'=>1] as $label=>$delta): if(($delta<0&&$marketBrowse['page']<=1)||($delta>0&&!$marketBrowse['has_more']))continue; ?><a href="<?php echo $esc($marketUrl.'&'.http_build_query(['market_tab'=>'browse','q'=>$marketBrowse['query'],'market_page'=>$marketBrowse['page']+$delta])); ?>"><?php echo $esc($tr($label)); ?></a><?php endforeach; ?></nav>

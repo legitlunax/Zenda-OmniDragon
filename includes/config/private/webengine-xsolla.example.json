@@ -1,0 +1,18 @@
+{
+  "enabled": false,
+  "sandbox": true,
+  "production_enabled": false,
+  "sandbox_verified": false,
+  "security_review_passed": false,
+  "project_id": 0,
+  "merchant_id": 0,
+  "api_key": "",
+  "webhook_secret": "",
+  "webhook_model": "combined",
+  "country": "AR",
+  "return_url": "https://YOUR-SITE.example/usercp/vipshop/?xsolla=return",
+  "packages": {
+    "YOUR_COIN_CODE:1": {"sku": "YOUR_XSOLLA_COIN_SKU", "amount": "10.00", "currency": "USD"},
+    "YOUR_VIP_CODE:30": {"sku": "YOUR_XSOLLA_VIP_SKU", "amount": "10.00", "currency": "USD"}
+  }
+}

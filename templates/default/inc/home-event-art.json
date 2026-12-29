@@ -1,0 +1,16 @@
+{
+  "events": {
+    "blood": "event-blood.webp",
+    "kundun": "event-kundun.webp",
+    "skeleton": "event-skeleton.webp",
+    "dragon": "event-dragon.webp",
+    "golden": "event-golden.webp",
+    "wizard": "event-wizard.webp",
+    "devil": "event-devil.webp",
+    "chaos": "event-chaos.webp",
+    "battle": "event-battle.webp",
+    "king": "event-king.webp",
+    "rabbits": "event-rabbits.webp"
+  },
+  "fallback": "cathedral.webp"
+}

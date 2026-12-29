@@ -1,0 +1,988 @@
+{
+    "profiles": {
+        "xteam": {
+            "last_validation_at": "2026-10-22T20:10:49Z",
+            "last_scan_at": "2026-10-22T20:10:49Z",
+            "last_check_errors": [],
+            "drift_detected": false,
+            "schema_fingerprint": "322157dfde85e68fbc4f0658231454b9441e570cdc3dac31fdd248f46e887535",
+            "scan_summary": {
+                "fingerprint": "322157dfde85e68fbc4f0658231454b9441e570cdc3dac31fdd248f46e887535",
+                "capabilities": {
+                    "flags": {
+                        "resets": true,
+                        "grand_resets": true,
+                        "leadership": true,
+                        "master_progression": true,
+                        "inline_master_level": false,
+                        "master_skill_reset": true,
+                        "enhance_skill_tree": false,
+                        "gens": true,
+                        "gens_stored_rank": false,
+                        "castle_siege": true,
+                        "castle_siege_registration": true,
+                        "castle_siege_guild_list": true,
+                        "guilds": true,
+                        "guild_unions": true,
+                        "guild_ranks": true,
+                        "account_control_code": true,
+                        "connection_history": false,
+                        "vip_system": true,
+                        "cashshop": true,
+                        "legacy_credits": false,
+                        "warehouse": true,
+                        "ext_warehouse": true,
+                        "warehouse_expansion": true,
+                        "indexed_characters": false,
+                        "event_weekly_scores": true,
+                        "modern_event_rankings": true,
+                        "wz_md5_available": false
+                    },
+                    "operations": {
+                        "inventory.read": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Character inventory binary decoding verified."
+                        },
+                        "inventory.write": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                        },
+                        "equipment.read": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Equipped item slots (0..11) decoding verified."
+                        },
+                        "equipment.write": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                        },
+                        "warehouse.read": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Account warehouse binary decoding verified."
+                        },
+                        "warehouse.deposit": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                        },
+                        "warehouse.withdraw": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                        },
+                        "ext_warehouse.read": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Extended warehouse multi-vault decoding verified."
+                        },
+                        "ext_warehouse.write": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                        },
+                        "commerce.serial_allocation": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Item serial allocation available via GameServerInfo.ItemCount (32-bit serial width)."
+                        },
+                        "commerce.reward_delivery": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Reward delivery verified via Account Warehouse."
+                        },
+                        "commerce.webshop": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "WebShop item synthesis and delivery verified."
+                        },
+                        "commerce.market_listing": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Market item escrow withdrawal from player storage verified."
+                        },
+                        "commerce.market_purchase": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Market purchase settlement and buyer storage delivery verified."
+                        },
+                        "commerce.playershop": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "PlayerShop character & item trade settlement verified."
+                        },
+                        "commerce.workshop_craft": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Workshop recipe crafting (ingredient consumption + reward synthesis) verified."
+                        },
+                        "commerce.workshop_upgrade": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Workshop in-place item level, option, and attribute upgrades verified (preserves item serial)."
+                        },
+                        "commerce.workshop_exchange": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Workshop item exchange verified."
+                        },
+                        "commerce.workshop_recycle": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Workshop item recycling / smelting into currency or materials verified."
+                        },
+                        "commerce.workshop_fusion": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Workshop multi-item fusion verified."
+                        },
+                        "commerce.workshop_evolution": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Workshop item evolution verified."
+                        }
+                    },
+                    "storage_readiness": {
+                        "inventory": {
+                            "domain": "inventory",
+                            "label": "Character Inventory (Bag Grid)",
+                            "available": true,
+                            "connection": "MuOnline",
+                            "table": "Character",
+                            "binary_column": "Inventory",
+                            "money_column": "Money",
+                            "codec": "muemu-16",
+                            "layout_id": null,
+                            "item_bytes": 16,
+                            "column_bytes": 3776,
+                            "total_slots": 236,
+                            "bag_slots": 224,
+                            "width": 8,
+                            "height": 28,
+                            "offset": 12,
+                            "read_ready": true,
+                            "write_ready": true,
+                            "status": "verified",
+                            "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                        },
+                        "equipment": {
+                            "domain": "equipment",
+                            "label": "Character Equipped Items",
+                            "available": true,
+                            "connection": "MuOnline",
+                            "table": "Character",
+                            "binary_column": "Inventory",
+                            "codec": "muemu-16",
+                            "layout_id": null,
+                            "item_bytes": 16,
+                            "equipment_slots": 12,
+                            "slot_range": "0..11",
+                            "slot_labels": [
+                                "Left Hand (Weapon)",
+                                "Right Hand (Shield / Weapon)",
+                                "Helm",
+                                "Armor",
+                                "Pants",
+                                "Gloves",
+                                "Boots",
+                                "Wings / Cape",
+                                "Helper / Pet / Guardian",
+                                "Pendant / Necklace",
+                                "Ring (Right)",
+                                "Ring (Left)"
+                            ],
+                            "pentagram_slots": false,
+                            "muun_slots": false,
+                            "read_ready": true,
+                            "write_ready": true,
+                            "status": "verified",
+                            "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                        },
+                        "warehouse": {
+                            "domain": "warehouse",
+                            "label": "Primary Account Warehouse",
+                            "available": true,
+                            "connection": "MuOnline",
+                            "table": "Warehouse",
+                            "binary_column": "Items",
+                            "money_column": "Money",
+                            "lock_column": "pw",
+                            "expansion_column": "ExtWarehouse",
+                            "expansion_supported": true,
+                            "codec": "muemu-16",
+                            "layout_id": null,
+                            "item_bytes": 16,
+                            "column_bytes": 3840,
+                            "slots": 240,
+                            "width": 8,
+                            "height": 30,
+                            "pages": 2,
+                            "read_ready": true,
+                            "write_ready": true,
+                            "status": "verified",
+                            "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                        },
+                        "ext_warehouse": {
+                            "domain": "ext_warehouse",
+                            "label": "Extended Warehouse (Multi-Vault)",
+                            "available": true,
+                            "connection": "MuOnline",
+                            "table": "ExtWarehouse",
+                            "binary_column": "Items",
+                            "vault_column": "Number",
+                            "money_column": "Money",
+                            "codec": "muemu-16",
+                            "layout_id": null,
+                            "item_bytes": 16,
+                            "column_bytes": 3840,
+                            "slots": 240,
+                            "width": 8,
+                            "height": 30,
+                            "read_ready": true,
+                            "write_ready": true,
+                            "status": "verified",
+                            "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                        }
+                    },
+                    "commerce_readiness": {
+                        "overall_status": "verified",
+                        "ready_count": 13,
+                        "total_count": 13,
+                        "currencies": {
+                            "wcoinc": {
+                                "code": "wcoinc",
+                                "label": "WCoinC",
+                                "scope": "account",
+                                "connection": "MuOnline",
+                                "table": "CashShopData",
+                                "identifier_column": "AccountID",
+                                "value_column": "WCoinC"
+                            },
+                            "wcoinp": {
+                                "code": "wcoinp",
+                                "label": "WCoinP",
+                                "scope": "account",
+                                "connection": "MuOnline",
+                                "table": "CashShopData",
+                                "identifier_column": "AccountID",
+                                "value_column": "WCoinP"
+                            },
+                            "goblin": {
+                                "code": "goblin",
+                                "label": "Goblin Points",
+                                "scope": "account",
+                                "connection": "MuOnline",
+                                "table": "CashShopData",
+                                "identifier_column": "AccountID",
+                                "value_column": "GoblinPoint"
+                            },
+                            "character_zen": {
+                                "code": "character_zen",
+                                "label": "Character Zen",
+                                "scope": "character",
+                                "connection": "MuOnline",
+                                "table": "Character",
+                                "identifier_column": "Name",
+                                "value_column": "Money"
+                            },
+                            "warehouse_zen": {
+                                "code": "warehouse_zen",
+                                "label": "Warehouse Zen",
+                                "scope": "account",
+                                "connection": "MuOnline",
+                                "table": "Warehouse",
+                                "identifier_column": "AccountID",
+                                "value_column": "Money"
+                            }
+                        },
+                        "modules": {
+                            "webshop": {
+                                "label": "WebShop (Item Synthesis & Delivery)",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "WebShop item synthesis and delivery verified."
+                            },
+                            "market": {
+                                "label": "Item Market (Escrow Listing & Purchase)",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Market purchase settlement and buyer storage delivery verified."
+                            },
+                            "playershop": {
+                                "label": "PlayerShop (Player-to-Player Trade)",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "PlayerShop character & item trade settlement verified."
+                            },
+                            "workshop": {
+                                "label": "Workshop (Workbench & Item Tooltip Engine)",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Workshop recipe crafting (ingredient consumption + reward synthesis) verified."
+                            },
+                            "crafting": {
+                                "label": "Recipe Crafting",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Workshop recipe crafting (ingredient consumption + reward synthesis) verified."
+                            },
+                            "upgrades": {
+                                "label": "Item Upgrades (Level / Options / Harmony / Sockets)",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Workshop in-place item level, option, and attribute upgrades verified (preserves item serial)."
+                            },
+                            "exchanges": {
+                                "label": "Material & Item Exchanges",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Workshop item exchange verified."
+                            },
+                            "recycling": {
+                                "label": "Item Recycling / Smelting",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Workshop item recycling / smelting into currency or materials verified."
+                            },
+                            "fusion": {
+                                "label": "Item Fusion",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Workshop multi-item fusion verified."
+                            },
+                            "evolution": {
+                                "label": "Item Evolution",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Workshop item evolution verified."
+                            },
+                            "reward_delivery": {
+                                "label": "Reward Delivery Pipeline",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Reward delivery verified via Account Warehouse."
+                            },
+                            "serial_allocator": {
+                                "label": "Item Serial Allocator",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Item serial allocation available via GameServerInfo.ItemCount (32-bit serial width)."
+                            },
+                            "transaction_safety": {
+                                "label": "Transaction & Offline Concurrency Guard",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Online status guard (MEMB_STAT.ConnectStat) + CAS binary locking verified (offline helpers: custom_attack, custom_store)."
+                            }
+                        }
+                    },
+                    "serial_allocator": {
+                        "verified": true,
+                        "status": "verified",
+                        "procedure": "WZ_GetItemSerial",
+                        "fallback_table": "GameServerInfo.ItemCount",
+                        "bits": 32,
+                        "reason": "Item serial allocation available via GameServerInfo.ItemCount (32-bit serial width)."
+                    },
+                    "transaction_safety": {
+                        "online_guard_ready": true,
+                        "cas_optimistic_locking": true,
+                        "vault_lock_guard": true,
+                        "offline_activity_tables": [
+                            "custom_attack",
+                            "custom_store"
+                        ],
+                        "status": "verified",
+                        "reason": "Online status guard (MEMB_STAT.ConnectStat) + CAS binary locking verified (offline helpers: custom_attack, custom_store)."
+                    },
+                    "character_slots_count": 10,
+                    "item_format": {
+                        "item_bytes": 16,
+                        "codec_family": "extended_16byte",
+                        "warehouse_bytes": 3840,
+                        "inventory_bytes": 3776,
+                        "layout_id": null,
+                        "codec": "muemu-16",
+                        "read_ready": true,
+                        "write_ready": true,
+                        "status": "verified",
+                        "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                    },
+                    "currencies": [
+                        "wcoinc",
+                        "wcoinp",
+                        "goblin",
+                        "character_zen",
+                        "warehouse_zen"
+                    ],
+                    "events": [
+                        "illusiontemple",
+                        "duel",
+                        "devilsquare",
+                        "chaoscastle",
+                        "bloodcastle"
+                    ],
+                    "offline_systems": [
+                        "custom_attack",
+                        "custom_store"
+                    ]
+                },
+                "ambiguities": {
+                    "connection_history": {
+                        "domain": "connection_history",
+                        "label": "Connection History",
+                        "alternatives": [
+                            "CustomAttackOffline",
+                            "CustomStoreOffline",
+                            "WEBENGINE_GUILD_REQUESTS"
+                        ]
+                    }
+                },
+                "warnings": [
+                    "Domain \"Connection History\" matched multiple candidate tables (CustomAttackOffline, CustomStoreOffline, WEBENGINE_GUILD_REQUESTS). Review or specify an explicit override."
+                ]
+            },
+            "detection_status": "Ambiguous",
+            "mapping_version": 1,
+            "updated_at": "2026-10-22T20:10:49Z",
+            "revisions": [
+                {
+                    "version": 1,
+                    "timestamp": "2026-10-22T20:10:49Z",
+                    "action": "activated",
+                    "draft": [],
+                    "overrides": [],
+                    "notes": ""
+                }
+            ]
+        },
+        "zenda": {
+            "mapping_version": 8,
+            "updated_at": "2026-10-25T21:25:29Z",
+            "revisions": [
+                {
+                    "version": 1,
+                    "timestamp": "2026-10-22T22:04:01Z",
+                    "action": "draft_saved",
+                    "draft": [],
+                    "overrides": [],
+                    "notes": "Created from database metadata. Review mappings and adapter behavior before activation."
+                },
+                {
+                    "version": 2,
+                    "timestamp": "2026-10-22T22:04:21Z",
+                    "action": "activated",
+                    "draft": [],
+                    "overrides": [],
+                    "notes": "Created from database metadata. Review mappings and adapter behavior before activation."
+                },
+                {
+                    "version": 3,
+                    "timestamp": "2026-10-23T14:36:07Z",
+                    "action": "activated",
+                    "draft": [],
+                    "overrides": [],
+                    "notes": "Created from database metadata. Review mappings and adapter behavior before activation."
+                },
+                {
+                    "version": 4,
+                    "timestamp": "2026-10-24T05:42:36Z",
+                    "action": "activated",
+                    "draft": [],
+                    "overrides": [],
+                    "notes": "Created from database metadata. Review mappings and adapter behavior before activation."
+                },
+                {
+                    "version": 5,
+                    "timestamp": "2026-10-24T20:48:35Z",
+                    "action": "activated",
+                    "draft": [],
+                    "overrides": [],
+                    "notes": "Created from database metadata. Review mappings and adapter behavior before activation."
+                },
+                {
+                    "version": 6,
+                    "timestamp": "2026-10-24T23:25:08Z",
+                    "action": "activated",
+                    "draft": [],
+                    "overrides": [],
+                    "notes": "Created from database metadata. Review mappings and adapter behavior before activation."
+                },
+                {
+                    "version": 7,
+                    "timestamp": "2026-10-25T14:45:36Z",
+                    "action": "activated",
+                    "draft": [],
+                    "overrides": [],
+                    "notes": "Created from database metadata. Review mappings and adapter behavior before activation."
+                },
+                {
+                    "version": 8,
+                    "timestamp": "2026-10-25T21:25:29Z",
+                    "action": "activated",
+                    "draft": [],
+                    "overrides": [],
+                    "notes": "Created from database metadata. Review mappings and adapter behavior before activation."
+                }
+            ],
+            "last_validation_at": "2026-10-25T21:25:29Z",
+            "last_scan_at": "2026-10-25T21:25:29Z",
+            "last_check_errors": [],
+            "drift_detected": false,
+            "schema_fingerprint": "f8c5491f5a6e9a98c3236bb0c89c125ca2bb467645945830ea1aa5e5a58e117f",
+            "scan_summary": {
+                "fingerprint": "f8c5491f5a6e9a98c3236bb0c89c125ca2bb467645945830ea1aa5e5a58e117f",
+                "capabilities": {
+                    "flags": {
+                        "resets": true,
+                        "grand_resets": true,
+                        "leadership": true,
+                        "master_progression": true,
+                        "inline_master_level": false,
+                        "master_skill_reset": true,
+                        "enhance_skill_tree": false,
+                        "gens": true,
+                        "gens_stored_rank": false,
+                        "castle_siege": true,
+                        "castle_siege_registration": true,
+                        "castle_siege_guild_list": true,
+                        "guilds": true,
+                        "guild_unions": true,
+                        "guild_ranks": true,
+                        "account_control_code": true,
+                        "account_guid": true,
+                        "connection_history": true,
+                        "vip_system": true,
+                        "cashshop": true,
+                        "legacy_credits": false,
+                        "warehouse": true,
+                        "ext_warehouse": true,
+                        "vault_count_source": false,
+                        "warehouse_extension_source": false,
+                        "active_vault_source": false,
+                        "indexed_characters": false,
+                        "event_weekly_scores": true,
+                        "modern_event_rankings": true,
+                        "wz_md5_available": false
+                    },
+                    "operations": {
+                        "inventory.read": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Character inventory binary decoding verified."
+                        },
+                        "inventory.write": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                        },
+                        "equipment.read": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Equipped item slots (0..11) decoding verified."
+                        },
+                        "equipment.write": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                        },
+                        "warehouse.read": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Account warehouse binary decoding verified."
+                        },
+                        "warehouse.deposit": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                        },
+                        "warehouse.withdraw": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                        },
+                        "ext_warehouse.read": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Additional vault decoding verified."
+                        },
+                        "ext_warehouse.write": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                        },
+                        "commerce.serial_allocation": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Item serial allocation available via GameServerInfo.ItemCount (32-bit serial width)."
+                        },
+                        "commerce.reward_delivery": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Reward delivery verified via Account Warehouse."
+                        },
+                        "commerce.webshop": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "WebShop item synthesis and delivery verified."
+                        },
+                        "commerce.market_listing": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Market item escrow withdrawal from player storage verified."
+                        },
+                        "commerce.market_purchase": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Market purchase settlement and buyer storage delivery verified."
+                        },
+                        "commerce.playershop": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "PlayerShop character & item trade settlement verified."
+                        },
+                        "commerce.workshop_craft": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Workshop recipe crafting (ingredient consumption + reward synthesis) verified."
+                        },
+                        "commerce.workshop_upgrade": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Workshop in-place item level, option, and attribute upgrades verified (preserves item serial)."
+                        },
+                        "commerce.workshop_exchange": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Workshop item exchange verified."
+                        },
+                        "commerce.workshop_recycle": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Workshop item recycling / smelting into currency or materials verified."
+                        },
+                        "commerce.workshop_fusion": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Workshop multi-item fusion verified."
+                        },
+                        "commerce.workshop_evolution": {
+                            "supported": true,
+                            "status": "verified",
+                            "reason": "Workshop item evolution verified."
+                        }
+                    },
+                    "storage_readiness": {
+                        "inventory": {
+                            "domain": "inventory",
+                            "label": "Character Inventory (Bag Grid)",
+                            "available": true,
+                            "connection": "MuOnline",
+                            "table": "Character",
+                            "binary_column": "Inventory",
+                            "money_column": "Money",
+                            "codec": "muemu-16",
+                            "layout_id": null,
+                            "item_bytes": 16,
+                            "column_bytes": 3776,
+                            "total_slots": 236,
+                            "bag_slots": 224,
+                            "width": 8,
+                            "height": 28,
+                            "offset": 12,
+                            "read_ready": true,
+                            "write_ready": true,
+                            "status": "verified",
+                            "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                        },
+                        "equipment": {
+                            "domain": "equipment",
+                            "label": "Character Equipped Items",
+                            "available": true,
+                            "connection": "MuOnline",
+                            "table": "Character",
+                            "binary_column": "Inventory",
+                            "codec": "muemu-16",
+                            "layout_id": null,
+                            "item_bytes": 16,
+                            "equipment_slots": 12,
+                            "slot_range": "0..11",
+                            "slot_labels": [
+                                "Left Hand (Weapon)",
+                                "Right Hand (Shield / Weapon)",
+                                "Helm",
+                                "Armor",
+                                "Pants",
+                                "Gloves",
+                                "Boots",
+                                "Wings / Cape",
+                                "Helper / Pet / Guardian",
+                                "Pendant / Necklace",
+                                "Ring (Right)",
+                                "Ring (Left)"
+                            ],
+                            "pentagram_slots": false,
+                            "muun_slots": false,
+                            "read_ready": true,
+                            "write_ready": true,
+                            "status": "verified",
+                            "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                        },
+                        "warehouse": {
+                            "domain": "warehouse",
+                            "label": "Primary Account Warehouse",
+                            "available": true,
+                            "connection": "MuOnline",
+                            "table": "Warehouse",
+                            "binary_column": "Items",
+                            "money_column": "Money",
+                            "lock_column": "pw",
+                            "vault_count_column": null,
+                            "active_vault_column": null,
+                            "extension_entitlement_column": null,
+                            "extension_source_present": false,
+                            "normal_slots": 120,
+                            "normal_pages": 1,
+                            "codec": "muemu-16",
+                            "layout_id": null,
+                            "item_bytes": 16,
+                            "column_bytes": 3840,
+                            "slots": 240,
+                            "width": 8,
+                            "height": 30,
+                            "pages": 2,
+                            "read_ready": true,
+                            "write_ready": true,
+                            "status": "verified",
+                            "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                        },
+                        "ext_warehouse": {
+                            "domain": "ext_warehouse",
+                            "label": "Additional Vaults (Multi-Vault)",
+                            "available": true,
+                            "connection": "MuOnline",
+                            "table": "ExtWarehouse",
+                            "binary_column": "Items",
+                            "vault_column": "Number",
+                            "money_column": "Money",
+                            "codec": "muemu-16",
+                            "layout_id": null,
+                            "item_bytes": 16,
+                            "column_bytes": 3840,
+                            "slots": 240,
+                            "normal_slots": 120,
+                            "width": 8,
+                            "height": 30,
+                            "read_ready": true,
+                            "write_ready": true,
+                            "status": "verified",
+                            "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                        }
+                    },
+                    "commerce_readiness": {
+                        "overall_status": "verified",
+                        "ready_count": 13,
+                        "total_count": 13,
+                        "currencies": {
+                            "wcoinc": {
+                                "code": "wcoinc",
+                                "label": "WCoinC",
+                                "scope": "account",
+                                "connection": "MuOnline",
+                                "table": "CashShopData",
+                                "identifier_column": "AccountID",
+                                "value_column": "WCoinC"
+                            },
+                            "wcoinp": {
+                                "code": "wcoinp",
+                                "label": "WCoinP",
+                                "scope": "account",
+                                "connection": "MuOnline",
+                                "table": "CashShopData",
+                                "identifier_column": "AccountID",
+                                "value_column": "WCoinP"
+                            },
+                            "goblin": {
+                                "code": "goblin",
+                                "label": "Goblin Points",
+                                "scope": "account",
+                                "connection": "MuOnline",
+                                "table": "CashShopData",
+                                "identifier_column": "AccountID",
+                                "value_column": "GoblinPoint"
+                            },
+                            "ruud": {
+                                "code": "ruud",
+                                "label": "Ruud",
+                                "scope": "account",
+                                "connection": "MuOnline",
+                                "table": "CashShopData",
+                                "identifier_column": "AccountID",
+                                "value_column": "Ruud"
+                            },
+                            "character_zen": {
+                                "code": "character_zen",
+                                "label": "Character Zen",
+                                "scope": "character",
+                                "connection": "MuOnline",
+                                "table": "Character",
+                                "identifier_column": "Name",
+                                "value_column": "Money"
+                            },
+                            "warehouse_zen": {
+                                "code": "warehouse_zen",
+                                "label": "Warehouse Zen",
+                                "scope": "account",
+                                "connection": "MuOnline",
+                                "table": "Warehouse",
+                                "identifier_column": "AccountID",
+                                "value_column": "Money"
+                            }
+                        },
+                        "modules": {
+                            "webshop": {
+                                "label": "WebShop (Item Synthesis & Delivery)",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "WebShop item synthesis and delivery verified."
+                            },
+                            "market": {
+                                "label": "Item Market (Escrow Listing & Purchase)",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Market purchase settlement and buyer storage delivery verified."
+                            },
+                            "playershop": {
+                                "label": "PlayerShop (Player-to-Player Trade)",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "PlayerShop character & item trade settlement verified."
+                            },
+                            "workshop": {
+                                "label": "Workshop (Workbench & Item Tooltip Engine)",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Workshop recipe crafting (ingredient consumption + reward synthesis) verified."
+                            },
+                            "crafting": {
+                                "label": "Recipe Crafting",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Workshop recipe crafting (ingredient consumption + reward synthesis) verified."
+                            },
+                            "upgrades": {
+                                "label": "Item Upgrades (Level / Options / Harmony / Sockets)",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Workshop in-place item level, option, and attribute upgrades verified (preserves item serial)."
+                            },
+                            "exchanges": {
+                                "label": "Material & Item Exchanges",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Workshop item exchange verified."
+                            },
+                            "recycling": {
+                                "label": "Item Recycling / Smelting",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Workshop item recycling / smelting into currency or materials verified."
+                            },
+                            "fusion": {
+                                "label": "Item Fusion",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Workshop multi-item fusion verified."
+                            },
+                            "evolution": {
+                                "label": "Item Evolution",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Workshop item evolution verified."
+                            },
+                            "reward_delivery": {
+                                "label": "Reward Delivery Pipeline",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Reward delivery verified via Account Warehouse."
+                            },
+                            "serial_allocator": {
+                                "label": "Item Serial Allocator",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Item serial allocation available via GameServerInfo.ItemCount (32-bit serial width)."
+                            },
+                            "transaction_safety": {
+                                "label": "Transaction & Offline Concurrency Guard",
+                                "ready": true,
+                                "status": "verified",
+                                "reason": "Online status guard (MEMB_STAT.ConnectStat) + CAS binary locking verified (offline helpers: custom_attack, custom_store)."
+                            }
+                        }
+                    },
+                    "serial_allocator": {
+                        "verified": true,
+                        "status": "verified",
+                        "procedure": "WZ_GetItemSerial",
+                        "fallback_table": "GameServerInfo.ItemCount",
+                        "bits": 32,
+                        "reason": "Item serial allocation available via GameServerInfo.ItemCount (32-bit serial width)."
+                    },
+                    "transaction_safety": {
+                        "online_guard_ready": true,
+                        "cas_optimistic_locking": true,
+                        "vault_lock_guard": true,
+                        "offline_activity_tables": [
+                            "custom_attack",
+                            "custom_store"
+                        ],
+                        "status": "verified",
+                        "reason": "Online status guard (MEMB_STAT.ConnectStat) + CAS binary locking verified (offline helpers: custom_attack, custom_store)."
+                    },
+                    "character_slots_count": 10,
+                    "item_format": {
+                        "item_bytes": 16,
+                        "codec_family": "extended_16byte",
+                        "warehouse_bytes": 3840,
+                        "inventory_bytes": 3776,
+                        "layout_id": null,
+                        "codec": "muemu-16",
+                        "read_ready": true,
+                        "write_ready": true,
+                        "status": "verified",
+                        "reason": "Lossless 16-byte codec (muemu-16) round-trip verified across 2 test vectors."
+                    },
+                    "currencies": [
+                        "wcoinc",
+                        "wcoinp",
+                        "goblin",
+                        "ruud",
+                        "character_zen",
+                        "warehouse_zen"
+                    ],
+                    "events": [
+                        "illusiontemple",
+                        "duel",
+                        "devilsquare",
+                        "chaoscastle",
+                        "bloodcastle",
+                        "tvt",
+                        "gvg",
+                        "battleroyale",
+                        "pvpchampionship"
+                    ],
+                    "offline_systems": [
+                        "custom_attack",
+                        "custom_store"
+                    ]
+                },
+                "ambiguities": [],
+                "warnings": []
+            },
+            "detection_status": "Verified"
+        }
+    }
+}

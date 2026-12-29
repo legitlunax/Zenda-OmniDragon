@@ -1,0 +1,60 @@
+[
+  {
+    "name": "The preview applies the level limit of the item catalogue",
+    "file": "includes/commerce-core/Domain/Catalog/CatalogDraftPreview.php",
+    "search": [
+      "            ItemValidator::validateProductItem($item, $this->capabilitySet(), $this->definition($item));"
+    ],
+    "replace": [
+      "            ItemValidator::validate($item, $this->capabilitySet());"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "A draft above the level limit of the item it points at is not a valid draft"
+  },
+  {
+    "name": "The delivery refuses it for the same reason the preview gives",
+    "file": "includes/commerce-core/Domain/Catalog/ItemRewardService.php",
+    "search": [
+      "            // The level limit of the item's own catalogue entry gates the item,",
+      "            // so a product may not promise a level the game would strip on the",
+      "            // next save. The rule lives in the validator, so the catalogue",
+      "            // preview and this delivery cannot disagree about it.",
+      "            $normalised = ItemValidator::validateProductItem($request, $capabilities, $definition);"
+    ],
+    "replace": [
+      "            $normalised = ItemValidator::validate($request, $capabilities, null);",
+      "            if ((int)$normalised['level'] > (int)($definition['max_level'] ?? 15)) {",
+      "                throw new \\DomainException('That item level exceeds the game catalog limit.');",
+      "            }"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "The delivery refuses the draft with the same reason the preview gives"
+  },
+  {
+    "name": "The delivery reads the catalogue socket list",
+    "file": "includes/commerce-core/Domain/Catalog/ItemRewardService.php",
+    "search": [
+      "                'sockets' => ItemFields::socketBytes($item['sockets'] ?? $item['item_sockets'] ?? ''),"
+    ],
+    "replace": [
+      "                'sockets' => $item['sockets'] ?? $item['item_sockets'] ?? '',"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "The delivery refuses the draft with the same reason the preview gives"
+  },
+  {
+    "name": "The socket list is read the same way everywhere",
+    "file": "includes/commerce-core/Domain/Items/ItemFields.php",
+    "search": [
+      "        if ($bytes === []) return [];",
+      "        if (count($bytes) > 5) $bytes = array_slice($bytes, 0, 5);",
+      "        while (count($bytes) < 5) $bytes[] = 255;",
+      "        return array_values($bytes);"
+    ],
+    "replace": [
+      "        return $bytes;"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "A catalogue socket list is read as the five bytes the codec speaks"
+  }
+]

@@ -1,0 +1,5 @@
+/* Template-owned styles extracted from changelogs. */
+
+.mu-changelogs-style-001:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { text-align:center; width:20%; }
+.mu-changelogs-style-002:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { width:15%; text-align:center; }
+.mu-changelogs-style-003:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { text-align:center; }

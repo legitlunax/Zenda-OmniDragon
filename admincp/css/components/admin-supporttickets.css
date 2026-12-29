@@ -1,0 +1,26 @@
+/* The staff inbox shares the UserCP conversation layout with AdminCP colors. */
+body.admincp-compact .page-wrapper:has(#supporttickets-panel.admin-supporttickets){overflow-x:clip}
+#supporttickets-panel.admin-supporttickets{
+    --gb-text:#f5f8fc;--gb-muted:#b9c9dc;--gb-line:#536c8b;
+    --gb-panel:#152131;--gb-panel-2:#1b2b40;--gb-bg:#101b2a;
+    --gb-cyan:#6ef0df;--gb-blue:#1d4ed8;--font-display:inherit;
+    --font-mono:Consolas,monospace;
+}
+#supporttickets-panel.admin-supporttickets .st-heading{padding-top:12px}
+#supporttickets-panel.admin-supporttickets .st-navigation>span{white-space:normal}
+#supporttickets-panel.admin-supporttickets .st-panel-top{flex-wrap:wrap}
+#supporttickets-panel.admin-supporttickets .st-manage{padding:20px}
+#supporttickets-panel.admin-supporttickets .st-manage h2{margin-bottom:18px}
+#supporttickets-panel.admin-supporttickets .st-settings{margin-top:22px}
+#supporttickets-panel.admin-supporttickets .st-settings>summary{display:flex;align-items:center;gap:10px;padding:18px 20px;cursor:pointer;font-weight:700;list-style:none}
+#supporttickets-panel.admin-supporttickets .st-settings>summary::-webkit-details-marker{display:none}
+#supporttickets-panel.admin-supporttickets .st-settings>summary i{color:var(--gb-cyan)}
+#supporttickets-panel.admin-supporttickets .st-settings>form{padding:20px;border-top:1px solid var(--gb-line)}
+#supporttickets-panel.admin-supporttickets .st-settings-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 22px}
+#supporttickets-panel.admin-supporttickets .st-settings-wide{grid-column:1/-1}
+#supporttickets-panel.admin-supporttickets .st-settings .st-textarea{min-height:95px}
+#supporttickets-panel.admin-supporttickets .st-settings .st-form-actions{margin-top:12px}
+#supporttickets-panel.admin-supporttickets .st-settings label{color:var(--gb-text)}
+#supporttickets-panel.admin-supporttickets .st-settings label>small{color:var(--gb-muted)}
+#supporttickets-panel.admin-supporttickets .st-settings .radio-inline{margin-right:14px}
+@media(max-width:760px){#supporttickets-panel.admin-supporttickets .st-settings-grid{grid-template-columns:minmax(0,1fr)}}

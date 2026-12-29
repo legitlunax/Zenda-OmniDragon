@@ -1,0 +1,40 @@
+<?php
+declare(strict_types=1);
+use WebEngine\Backend\Omniversal\VipSettings;
+use WebEngine\Backend\Omniversal\VipSettingsInterface;
+use WebEngine\Backend\Omniversal\OmniversalSdk;
+use WebEngine\Backend\Config\Repository;
+use WebEngine\Backend\Commerce\VipConfiguration;
+use WebEngine\Backend\Database\ConnectionProvider;
+use WebEngine\Backend\Kernel;
+
+return static function(callable $check,callable $throws):void {
+    $directory=sys_get_temp_dir().'/omniversal-vip-'.bin2hex(random_bytes(6));mkdir($directory,0700,true);
+    try{
+        $config=new Repository($directory);$calls=[];
+        $db=new class {public array $queries=[];public $result=[];public bool $fail=false;public function fetchAllOrFail($sql,array $params=[]){$this->queries[]=[$sql,$params];if($this->fail)throw new RuntimeException('private driver detail');return $this->result;}};
+        $reader=static function($alias)use(&$calls,$db){$calls[]=$alias;return $db;};$settings=new VipSettings($config,$reader);
+        $initial=$settings->snapshot();$check($calls===[]&&$initial['mapping']===VipConfiguration::resolve([],[])&&$initial['revision']===hash('sha256',json_encode($initial['mapping'])),'Snapshot preserves effective mapping revision without database resolution.');
+        $mapping=['vip_database'=>'Me_MuOnline','vip_table'=>'rewards.Members','vip_id_col'=>'Owner','vip_level_col'=>'Rank','vip_expire_col'=>'Until','vip_user_id'=>'userid'];
+        $db->result=[['COLUMN_NAME'=>'Owner','DATA_TYPE'=>'int'],['COLUMN_NAME'=>'Rank','DATA_TYPE'=>'smallint'],['COLUMN_NAME'=>'Until','DATA_TYPE'=>'datetime2']];
+        $saved=$settings->replace($mapping,$initial['revision']);$check($saved['mapping']===$mapping&&$config->json('vip',[])===$mapping,'Canonical writer stores the shared mapping.');
+        $check($calls===['Me_MuOnline']&&$db->queries[0][1]===['rewards','Members']&&strpos($db->queries[0][0],'WHERE TABLE_SCHEMA=? AND TABLE_NAME=?')!==false,'Inspection parameterizes schema/table on selected account role.');
+        $before=file_get_contents($directory.'/vip.json');$throws(static function()use($settings,$mapping,$initial){$settings->replace($mapping,$initial['revision']);},'Stale effective mapping refuses under configuration lock.',DomainException::class);$check(file_get_contents($directory.'/vip.json')===$before,'Stale revision leaves bytes unchanged.');
+        foreach([['vip_table','x;DROP'],['vip_level_col','Owner'],['vip_database','Other'],['vip_user_id','character']] as [$key,$value]){$bad=$mapping;$bad[$key]=$value;$count=count($calls);$throws(static function()use($settings,$bad,$saved){$settings->replace($bad,$saved['revision']);},'Invalid mapping refuses.',DomainException::class);$check(count($calls)===$count,'Invalid mapping never resolves schema connection.');}
+        $good=$db->result;
+        foreach([[],[['COLUMN_NAME'=>'Owner','DATA_TYPE'=>'varchar'],['COLUMN_NAME'=>'Rank','DATA_TYPE'=>'smallint'],['COLUMN_NAME'=>'Until','DATA_TYPE'=>'datetime2']],[['COLUMN_NAME'=>'Owner','DATA_TYPE'=>'int'],['COLUMN_NAME'=>'Rank','DATA_TYPE'=>'decimal'],['COLUMN_NAME'=>'Until','DATA_TYPE'=>'datetime2']],[['COLUMN_NAME'=>'Owner','DATA_TYPE'=>'int'],['COLUMN_NAME'=>'Rank','DATA_TYPE'=>'smallint'],['COLUMN_NAME'=>'Until','DATA_TYPE'=>'varchar']]] as $metadata){$db->result=$metadata;$throws(static function()use($settings,$mapping,$saved){$settings->replace($mapping,$saved['revision']);},'Missing or incompatible physical columns refuse.',DomainException::class);$check(file_get_contents($directory.'/vip.json')===$before,'Invalid physical schema cannot change mapping.');}
+        foreach([false,null,[null],[['COLUMN_NAME'=>'Owner']]] as $metadata){$db->result=$metadata;$throws(static function()use($settings,$mapping,$saved){$settings->replace($mapping,$saved['revision']);},'Malformed schema results fail closed.',RuntimeException::class);}
+        $db->result=$good;$db->fail=true;try{$settings->replace($mapping,$saved['revision']);throw new LogicException('Expected read refusal');}catch(RuntimeException $error){$check($error->getMessage()==='VIP schema is unavailable. Please try again.'&&$error->getPrevious()!==null,'Schema error exposes safe text and private cause.');}$db->fail=false;
+        $config->save('vip',[]);$config->save('vipshop',['vip_table'=>'LegacyMembers']);$legacy=$settings->snapshot();$check($legacy['mapping']['vip_table']==='LegacyMembers','Existing store mapping remains effective until explicitly saved.');
+        $config->save('vipshop',['vip_table'=>'ChangedLegacy']);$throws(static function()use($settings,$mapping,$legacy){$settings->replace($mapping,$legacy['revision']);},'Changed effective legacy mapping invalidates revision.',DomainException::class);
+        $unused=static function(){throw new LogicException('Unrelated gateway resolved');};$sdk=new OmniversalSdk($unused,$unused);$check(!$sdk->architecture()['gateways']['vip_settings']['configured'],'Missing factory is unconfigured.');$throws(static function()use($sdk){$sdk->vipSettings();},'Missing VIP factory refuses.',LogicException::class);
+        $count=0;$factory=static function()use(&$count,$settings){return ++$count===1?new stdClass():$settings;};$args=[$unused,$unused];for($i=0;$i<21;$i++)$args[]=null;$args[]=$factory;$sdk=new OmniversalSdk(...$args);
+        $check($count===0&&!$sdk->architecture()['gateways']['vip_settings']['resolved'],'SDK inspection does not resolve VIP settings.');$throws(static function()use($sdk){$sdk->vipSettings();},'Invalid VIP type refuses.',LogicException::class);$check(!$sdk->architecture()['gateways']['vip_settings']['resolved'],'Invalid type never claims readiness.');$check($sdk->vipSettings()===$settings&&$sdk->vipSettings()===$settings&&$count===2,'Typed retry caches canonical VIP service.');
+        foreach(['single','account','website'] as $mode){
+            $config->save('webengine',['SQL_DB_HOST'=>'synthetic','SQL_DB_PORT'=>1433,'SQL_DB_NAME'=>'GameFixture','SQL_USE_2_DB'=>$mode!=='single','SQL_DB_2_NAME'=>'AccountFixture','SQL_USE_3_DB'=>$mode==='website','SQL_DB_3_NAME'=>'WebFixture','SQL_DB_USER'=>'','SQL_DB_PASS'=>'','SQL_PDO_DRIVER'=>3]);
+            $database=new class extends dB {public function __construct(){}public function fetchAllOrFail($sql,array $params=[]):array{return [['COLUMN_NAME'=>'Owner','DATA_TYPE'=>'int'],['COLUMN_NAME'=>'Rank','DATA_TYPE'=>'int'],['COLUMN_NAME'=>'Until','DATA_TYPE'=>'datetime']];}};
+            $opened=[];$provider=new ConnectionProvider($config,false,static function($logical)use(&$opened,$database){$opened[]=$logical;return $database;});$kernel=new Kernel($directory,$config);$kernel->services()->replace('connections',static function()use($provider){return $provider;});$sdk=$kernel->omniversalSdk();$canonical=$sdk->vipSettings();$snapshot=$canonical->snapshot();$check($canonical instanceof VipSettingsInterface&&$opened===[],'Kernel VIP resolution/snapshot is database-free: '.$mode);$canonical->replace($mapping,$snapshot['revision']);$check($opened===[$mode==='single'?'MuOnline':'Me_MuOnline'],'VIP inspection follows configured account role without website connection: '.$mode);
+        }
+        $source=file_get_contents(dirname(__DIR__,3).'/admincp/modules/vipconfigs.php');$check(strpos($source,'->vipSettings()')!==false&&strpos($source,'INFORMATION_SCHEMA')===false&&strpos($source,'Connection::Database')===false&&strpos($source,"->update('vip'")===false,'Administration relinquishes schema SQL and mapping persistence to SDK.');$check(strpos($source,'admincp_require_post();')<strpos($source,'$vipSettings->replace(')&&strpos($source,'$vipSettings->replace(')<strpos($source,"->audit('vip.mapping'"),'CSRF precedes replacement and host audit follows save.');
+    }finally{foreach(glob($directory.'/*')?:[] as $path)unlink($path);rmdir($directory);}
+};

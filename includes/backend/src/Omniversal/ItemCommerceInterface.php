@@ -1,0 +1,90 @@
+<?php
+declare(strict_types=1);
+namespace WebEngine\Backend\Omniversal;
+
+use WebEngine\Backend\Commerce\Contracts;
+use WebEngine\Backend\Commerce\Domain;
+use WebEngine\Backend\Commerce\Application;
+use WebEngine\Backend\Commerce\Api;
+use WebEngine\Backend\Commerce\Admin;
+use WebEngine\Backend\Database\Universal\Commerce as Adapters;
+use WebEngine\Backend\Database\Universal\Commerce\Persistence;
+
+use WebEngine\Backend\Config\Repository;
+use WebEngine\Backend\Kernel;
+use WebEngine\Backend\Database\Universal\Commerce\CommerceGatewayFactory;
+use WebEngine\Backend\Database\Universal\Commerce\PdoMssqlConnection;
+use WebEngine\Backend\Database\Universal\Commerce\Diagnostics\DatabaseCompatibilityValidator;
+use WebEngine\Backend\Database\Universal\Commerce\Diagnostics\SchemaAutoDetector;
+use WebEngine\Backend\Database\Universal\Commerce\Diagnostics\ApprovalReview;
+use WebEngine\Backend\Commerce\Config\Settings;
+use WebEngine\Backend\Database\Universal\Commerce\Contracts\DatabaseAdapterInterface;
+use WebEngine\Backend\Omniversal\Items\ItemCodecInterface;
+use WebEngine\Backend\Database\Universal\Commerce\Contracts\SqlConnectionInterface;
+use WebEngine\Backend\Commerce\Domain\Economy\CurrencyCatalog;
+use WebEngine\Backend\Commerce\Domain\Economy\TransactionCoordinator;
+use WebEngine\Backend\Omniversal\Items\Hex10ByteCodec;
+use WebEngine\Backend\Omniversal\Items\Hex16ByteCodec;
+use WebEngine\Backend\Omniversal\Items\Hex32ByteCodec;
+use WebEngine\Backend\Commerce\Domain\Items\ItemCatalogService;
+use WebEngine\Backend\Commerce\Domain\Items\ItemImageNormalizer;
+use WebEngine\Backend\Commerce\Domain\Storage\StorageService;
+use WebEngine\Backend\Database\Universal\Commerce\Migrations\Migrator;
+use WebEngine\Backend\Database\Universal\Commerce\Persistence\Audit;
+use WebEngine\Backend\Database\Universal\Commerce\Persistence\CatalogRepository;
+use WebEngine\Backend\Commerce\Recipes\RecipeRepository;
+use WebEngine\Backend\Database\Universal\Commerce\Persistence\Sql;
+use WebEngine\Backend\Database\Universal\Commerce\Persistence\SettingsRepository;
+
+/** SDK item-commerce operations. Callers retain channel authorization; domain services retain transaction gates. */
+interface ItemCommerceInterface
+{
+    public function vaults(): ItemVaultsInterface;
+    public function connection(): SqlConnectionInterface;
+    public function settings(): array;
+    public function adapter(): DatabaseAdapterInterface;
+    public function diagnose(): array;
+    public function migrations(): Migrator;
+    public function codec(): ItemCodecInterface;
+    public function catalog(): ItemCatalogService;
+    public function recipes(): RecipeRepository;
+    public function storage(): StorageService;
+    public function economy(): TransactionCoordinator;
+    public function currencyCatalog(): CurrencyCatalog;
+    public function workshop(): Domain\Recipes\WorkshopService;
+    public function workshopApplication(): Contracts\WorkshopApplicationInterface;
+    public function market(?array $config = null): Domain\Market\MarketService;
+    public function vocabulary(): Contracts\ItemVocabularyInterface;
+    public function multiWarehouse(): Domain\Storage\MultiWarehouseService;
+    public function marketApplication(): Contracts\MarketApplicationInterface;
+    public function webshopApplication(): Contracts\WebshopApplicationInterface;
+    public function battlepass(): Domain\BattlePass\BattlePassService;
+    public function battlepassApplication(): Contracts\BattlePassApplicationInterface;
+    public function tooltip(): Domain\Items\ItemTooltipService;
+    public function api(): Api\CommerceCoreAPI;
+    public function itemImageResolver(): Domain\Items\ItemImageResolver;
+    public function compatibilityValidator(): Domain\Items\ItemCompatibilityValidator;
+    public function webshopCatalog(): Domain\Webshop\WebshopCatalogService;
+    public function itemPackages(): Domain\Webshop\ItemPackageService;
+    public function webshop(): Domain\Webshop\WebshopService;
+    public function validator(): DatabaseCompatibilityValidator;
+    public function validateCompatibility(?array $candidateSettings = null): array;
+    public function serialContractReview(?array $candidateSettings = null): array;
+    public function approvalReview(?array $settings = null): array;
+    public function autoDetector(): SchemaAutoDetector;
+    public function discoverDatabases(): array;
+    public function autoDetect(?array $baseSettings = null): array;
+    public function autoConfigure(string $actor, string $ip, bool $applyMigrations = false, ?array $baseSettings = null): array;
+    public function saveSettings(array $input,string $actor,string $ip): void;
+    public function root(): string;
+    public function schema(): string;
+    public function mediaDirectory(): string;
+    public function galleryReferenceDirectory(): string;
+    public function galleryAssets(): \WebEngine\Backend\Commerce\Media\GalleryAssetService;
+    public function itemImageNormalizer(): ItemImageNormalizer;
+    public function itemImagePublisher(): \WebEngine\Backend\Commerce\Media\ItemImagePublisher;
+    public function itemImageMaintenance(): \WebEngine\Backend\Commerce\Media\ItemImageMaintenance;
+    public function publishItemImage(int $group,int $index): ?array;
+    public function uploadImage(array $upload,int $group,int $index,string $actor,string $ip): array;
+    public function uploadImageBytes(string $bytes,string $extension,int $group,int $index,string $actor,string $ip): array;
+}

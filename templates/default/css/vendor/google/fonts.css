@@ -1,0 +1,119 @@
+@font-face {
+  font-family: 'Lexend';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(Lexend-Regular.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Lexend';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(Lexend-Regular.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Lexend';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(Lexend-SemiBold.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Lexend';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(Lexend-SemiBold.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Lexend';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(Lexend-Bold.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Lexend';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(Lexend-Bold.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Lexend';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(Lexend-Bold.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCs16Ew-.woff2?v=1792703109) format('woff2'), url(JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCs16Ew-.ttf?v=1792703109) format('truetype');
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Ew-.woff2?v=1792703109) format('woff2'), url(JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Ew-.ttf?v=1792703109) format('truetype');
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu170w-.woff2?v=1792703110) format('woff2'), url(JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCu170w-.ttf?v=1792703110) format('truetype');
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM70w-.woff2?v=1792703110) format('woff2'), url(JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCuM70w-.ttf?v=1792703110) format('truetype');
+}
+@font-face {
+  font-family: 'Sora';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(xMQOuFFYT72X5wkB_18qmnndmSdSnn-K.woff2?v=1792703111) format('woff2'), url(xMQOuFFYT72X5wkB_18qmnndmSdSnn-K.ttf?v=1792703111) format('truetype');
+}
+@font-face {
+  font-family: 'Sora';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(xMQOuFFYT72X5wkB_18qmnndmSeMmX-K.woff2?v=1792703111) format('woff2'), url(xMQOuFFYT72X5wkB_18qmnndmSeMmX-K.ttf?v=1792703111) format('truetype');
+}
+@font-face {
+  font-family: 'Sora';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(xMQOuFFYT72X5wkB_18qmnndmSe1mX-K.woff2?v=1792703111) format('woff2'), url(xMQOuFFYT72X5wkB_18qmnndmSe1mX-K.ttf?v=1792703111) format('truetype');
+}
+@font-face {
+  font-family: 'Sora';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(xMQOuFFYT72X5wkB_18qmnndmSfSmX-K.woff2?v=1792703111) format('woff2'), url(xMQOuFFYT72X5wkB_18qmnndmSfSmX-K.ttf?v=1792703111) format('truetype');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(V8mQoQDjQSkFtoMM3T6r8E7mF71Q-gOoraIAEj7aUUsj.woff2?v=1792703111) format('woff2'), url(V8mQoQDjQSkFtoMM3T6r8E7mF71Q-gOoraIAEj7aUUsj.ttf?v=1792703111) format('truetype');
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(V8mQoQDjQSkFtoMM3T6r8E7mF71Q-gOoraIAEj4PVksj.woff2?v=1792703111) format('woff2'), url(V8mQoQDjQSkFtoMM3T6r8E7mF71Q-gOoraIAEj4PVksj.ttf?v=1792703111) format('truetype');
+}

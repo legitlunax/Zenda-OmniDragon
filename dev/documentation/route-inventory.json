@@ -1,0 +1,2421 @@
+{
+    "date": "2026-10-13",
+    "legacy_query_compatible": true,
+    "routes": [
+        {
+            "surface": "public",
+            "path": "castlesiege/view/",
+            "source": "modules/castlesiege/view.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "castlesiege/",
+            "source": "modules/castlesiege.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "contact/",
+            "source": "modules/contact.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "downloads/",
+            "source": "modules/downloads.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "events/",
+            "source": "modules/events.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "forgotpassword/",
+            "source": "modules/forgotpassword.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "info/",
+            "source": "modules/info.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "language/switch/",
+            "source": "modules/language/switch.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "login/",
+            "source": "modules/login.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "logout/",
+            "source": "modules/logout.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "myaccount/",
+            "source": "modules/myaccount.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "newrankings/",
+            "source": "modules/newrankings.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "news/",
+            "source": "modules/news.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "privacy/",
+            "source": "modules/privacy.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "profile/guild/",
+            "source": "modules/profile/guild.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "profile/player/",
+            "source": "modules/profile/player.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "rankings/",
+            "source": "modules/rankings.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "refunds/",
+            "source": "modules/refunds.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "register/",
+            "source": "modules/register.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "rules/",
+            "source": "modules/rules.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "tos/",
+            "source": "modules/tos.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/addstats/",
+            "source": "modules/usercp/addstats.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/buychar/",
+            "source": "modules/usercp/buychar.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/buyzen/",
+            "source": "modules/usercp/buyzen.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/changeclass/",
+            "source": "modules/usercp/changeclass.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/character/",
+            "source": "modules/usercp/character.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/characters/",
+            "source": "modules/usercp/characters.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/clearpk/",
+            "source": "modules/usercp/clearpk.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/clearskilltree/",
+            "source": "modules/usercp/clearskilltree.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/dies/",
+            "source": "modules/usercp/dies.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/giftcode/",
+            "source": "modules/usercp/giftcode.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/gmission/",
+            "source": "modules/usercp/gmission.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/guilds/castlesiege/",
+            "source": "modules/usercp/guilds/castlesiege.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/guilds/chat/",
+            "source": "modules/usercp/guilds/chat.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/guilds/home/",
+            "source": "modules/usercp/guilds/home.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/guilds/manage/",
+            "source": "modules/usercp/guilds/manage.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/guilds/",
+            "source": "modules/usercp/guilds.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/lottery/",
+            "source": "modules/usercp/lottery.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/marketpj/",
+            "source": "modules/usercp/marketpj.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/myaccount/",
+            "source": "modules/usercp/myaccount.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/myemail/",
+            "source": "modules/usercp/myemail.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/mypassword/",
+            "source": "modules/usercp/mypassword.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/renamecharacter/",
+            "source": "modules/usercp/renamecharacter.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/reset/",
+            "source": "modules/usercp/reset.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/resetstats/",
+            "source": "modules/usercp/resetstats.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/sellchar/",
+            "source": "modules/usercp/sellchar.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/supporttickets/",
+            "source": "modules/usercp/supporttickets.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/unstick/",
+            "source": "modules/usercp/unstick.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/venderpj/",
+            "source": "modules/usercp/venderpj.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/vipshop/",
+            "source": "modules/usercp/vipshop.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/vote/",
+            "source": "modules/usercp/vote.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/voteshop/",
+            "source": "modules/usercp/voteshop.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Session / CSRF / ownership",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "usercp/",
+            "source": "modules/usercp.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "public",
+            "path": "verifyemail/",
+            "source": "modules/verifyemail.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "page",
+                "subpage",
+                "request"
+            ],
+            "permissions": "Existing per-module guards",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=accountinfo",
+            "source": "admincp/modules/accountinfo.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=accountservices",
+            "source": "admincp/modules/accountservices.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=accountsfromip",
+            "source": "admincp/modules/accountsfromip.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=addnews",
+            "source": "admincp/modules/addnews.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=addnewstranslation",
+            "source": "admincp/modules/addnewstranslation.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=admincp_access",
+            "source": "admincp/modules/admincp_access.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=backend",
+            "source": "admincp/modules/backend.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=banaccount",
+            "source": "admincp/modules/banaccount.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=blockedips",
+            "source": "admincp/modules/blockedips.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=cachemanager",
+            "source": "admincp/modules/cachemanager.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=character",
+            "source": "admincp/modules/character.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=connection_settings",
+            "source": "admincp/modules/connection_settings.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=creditsconfigs",
+            "source": "admincp/modules/creditsconfigs.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=creditsmanager",
+            "source": "admincp/modules/creditsmanager.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=cronmanager",
+            "source": "admincp/modules/cronmanager.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=discordlink",
+            "source": "admincp/modules/discordlink.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=editcharacter",
+            "source": "admincp/modules/editcharacter.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=editnews",
+            "source": "admincp/modules/editnews.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=editnewstranslation",
+            "source": "admincp/modules/editnewstranslation.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=emaildelivery",
+            "source": "admincp/modules/emaildelivery.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=events",
+            "source": "admincp/modules/events.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=giftcodes",
+            "source": "admincp/modules/giftcodes.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=gmmanager",
+            "source": "admincp/modules/gmmanager.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=gmsettings",
+            "source": "admincp/modules/gmsettings.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=grandreset",
+            "source": "admincp/modules/grandreset.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=guilds",
+            "source": "admincp/modules/guilds.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=home",
+            "source": "admincp/modules/home.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=lottery",
+            "source": "admincp/modules/lottery.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=managenews",
+            "source": "admincp/modules/managenews.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=marketchar",
+            "source": "admincp/modules/marketchar.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/addstats",
+            "source": "admincp/modules/mconfig/addstats.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/buyzen",
+            "source": "admincp/modules/mconfig/buyzen.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/castlesiege",
+            "source": "admincp/modules/mconfig/castlesiege.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/clearpk",
+            "source": "admincp/modules/mconfig/clearpk.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/clearskilltree",
+            "source": "admincp/modules/mconfig/clearskilltree.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/contact",
+            "source": "admincp/modules/mconfig/contact.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/downloads",
+            "source": "admincp/modules/mconfig/downloads.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/email",
+            "source": "admincp/modules/mconfig/email.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/forgotpassword",
+            "source": "admincp/modules/mconfig/forgotpassword.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/halloffame",
+            "source": "admincp/modules/mconfig/halloffame.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/hallofhonor",
+            "source": "admincp/modules/mconfig/hallofhonor.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/login",
+            "source": "admincp/modules/mconfig/login.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/myaccount",
+            "source": "admincp/modules/mconfig/myaccount.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/myemail",
+            "source": "admincp/modules/mconfig/myemail.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/mypassword",
+            "source": "admincp/modules/mconfig/mypassword.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/newrankings",
+            "source": "admincp/modules/mconfig/newrankings.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/news",
+            "source": "admincp/modules/mconfig/news.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/profiles",
+            "source": "admincp/modules/mconfig/profiles.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/rankings",
+            "source": "admincp/modules/mconfig/rankings.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/register",
+            "source": "admincp/modules/mconfig/register.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/reset",
+            "source": "admincp/modules/mconfig/reset.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/resetstats",
+            "source": "admincp/modules/mconfig/resetstats.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/unstick",
+            "source": "admincp/modules/mconfig/unstick.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=mconfig/vote",
+            "source": "admincp/modules/mconfig/vote.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=modules_manager",
+            "source": "admincp/modules/modules_manager.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=navbar",
+            "source": "admincp/modules/navbar.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=newrankings_manager",
+            "source": "admincp/modules/newrankings_manager.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=newregistrations",
+            "source": "admincp/modules/newregistrations.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=newssettings",
+            "source": "admincp/modules/newssettings.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=onlineaccounts",
+            "source": "admincp/modules/onlineaccounts.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=phrases",
+            "source": "admincp/modules/phrases.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=players",
+            "source": "admincp/modules/players.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=plugins",
+            "source": "admincp/modules/plugins.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=plugin_install",
+            "source": "admincp/modules/plugin_install.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=rankings_manager",
+            "source": "admincp/modules/rankings_manager.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=searchaccount",
+            "source": "admincp/modules/searchaccount.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=searchban",
+            "source": "admincp/modules/searchban.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=searchcharacter",
+            "source": "admincp/modules/searchcharacter.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=socialshares",
+            "source": "admincp/modules/socialshares.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=supporttickets",
+            "source": "admincp/modules/supporttickets.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=topvotes",
+            "source": "admincp/modules/topvotes.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=usercp",
+            "source": "admincp/modules/usercp.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=vipconfigs",
+            "source": "admincp/modules/vipconfigs.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=vipshop",
+            "source": "admincp/modules/vipshop.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=voteshop",
+            "source": "admincp/modules/voteshop.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "admin",
+            "path": "admincp/?module=website_settings",
+            "source": "admincp/modules/website_settings.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [
+                "module",
+                "config"
+            ],
+            "permissions": "AdminPolicy / CSRF / elevation",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/bootstrap.php",
+            "source": "api/bootstrap.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/castlesiege.php",
+            "source": "api/castlesiege.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/cron.php",
+            "source": "api/cron.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/discord/callback.php",
+            "source": "api/discord/callback.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/guildmark.php",
+            "source": "api/guildmark.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/index.php",
+            "source": "api/index.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/online.php",
+            "source": "api/online.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/payments/mercadopago.php",
+            "source": "api/payments/mercadopago.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/payments/paymentwall-webhook.php",
+            "source": "api/payments/paymentwall-webhook.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/payments/paymentwall.php",
+            "source": "api/payments/paymentwall.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/payments/paypal.php",
+            "source": "api/payments/paypal.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/payments/tebex-webhook.php",
+            "source": "api/payments/tebex-webhook.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/payments/tebex.php",
+            "source": "api/payments/tebex.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/payments/test.php",
+            "source": "api/payments/test.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/payments/xsolla-webhook.php",
+            "source": "api/payments/xsolla-webhook.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/payments/xsolla.php",
+            "source": "api/payments/xsolla.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/servertime.php",
+            "source": "api/servertime.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/v1/index.php",
+            "source": "api/v1/index.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/version.php",
+            "source": "api/version.php",
+            "methods": [
+                "GET"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/vipshop/mercadopago.php",
+            "source": "api/vipshop/mercadopago.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/vipshop/paymentwall-webhook.php",
+            "source": "api/vipshop/paymentwall-webhook.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/vipshop/paymentwall.php",
+            "source": "api/vipshop/paymentwall.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/vipshop/paypal.php",
+            "source": "api/vipshop/paypal.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/vipshop/tebex.php",
+            "source": "api/vipshop/tebex.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/vipshop/test.php",
+            "source": "api/vipshop/test.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/vipshop/xsolla-webhook.php",
+            "source": "api/vipshop/xsolla-webhook.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "api",
+            "path": "api/vipshop/xsolla.php",
+            "source": "api/vipshop/xsolla.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "parameters": [],
+            "permissions": "Endpoint-specific authentication; inspect referenced dispatcher",
+            "method_note": "Static inventory. Dispatchers and included handlers can refine or reject methods; existing API Router remains authoritative."
+        },
+        {
+            "surface": "entry",
+            "path": "index.php",
+            "source": "index.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "permissions": "Existing entry contract"
+        },
+        {
+            "surface": "entry",
+            "path": "robots.php",
+            "source": "robots.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "permissions": "Existing entry contract"
+        },
+        {
+            "surface": "entry",
+            "path": "sitemap.php",
+            "source": "sitemap.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "permissions": "Existing entry contract"
+        },
+        {
+            "surface": "entry",
+            "path": "install/index.php",
+            "source": "install/index.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "permissions": "Setup key / CSRF; setup.php CLI only"
+        },
+        {
+            "surface": "entry",
+            "path": "install/install.php",
+            "source": "install/install.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "permissions": "Setup key / CSRF; setup.php CLI only"
+        },
+        {
+            "surface": "entry",
+            "path": "install/setup.php",
+            "source": "install/setup.php",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "permissions": "Setup key / CSRF; setup.php CLI only"
+        },
+        {
+            "surface": "owner",
+            "path": "/license/panel/index.php",
+            "source": "license/panel/index.php",
+            "source_root": "workspace",
+            "methods": [
+                "GET",
+                "POST"
+            ],
+            "permissions": "Loopback owner session + CSRF"
+        }
+    ],
+    "api_v1": [
+        {
+            "method": "GET",
+            "path": "api/v1/me/discord-link",
+            "controller": "includes/backend/src/Modules/DiscordLinkModule.php",
+            "permissions": "Existing registration guard; see docs/API.md and controller source"
+        },
+        {
+            "method": "POST",
+            "path": "api/v1/me/discord-link/start",
+            "controller": "includes/backend/src/Modules/DiscordLinkModule.php",
+            "permissions": "Existing registration guard; see docs/API.md and controller source"
+        },
+        {
+            "method": "GET",
+            "path": "api/v1/events",
+            "controller": "includes/backend/src/Modules/EventsModule.php",
+            "permissions": "Existing registration guard; see docs/API.md and controller source"
+        },
+        {
+            "method": "GET",
+            "path": "api/v1/status",
+            "controller": "includes/backend/src/Modules/GameModule.php",
+            "permissions": "Existing registration guard; see docs/API.md and controller source"
+        },
+        {
+            "method": "GET",
+            "path": "api/v1/me/characters",
+            "controller": "includes/backend/src/Modules/GameModule.php",
+            "permissions": "Existing registration guard; see docs/API.md and controller source"
+        },
+        {
+            "method": "GET",
+            "path": "api/v1/me/social-shares",
+            "controller": "includes/backend/src/Modules/SocialSharingModule.php",
+            "permissions": "Existing registration guard; see docs/API.md and controller source"
+        },
+        {
+            "method": "POST",
+            "path": "api/v1/me/social-shares/claim",
+            "controller": "includes/backend/src/Modules/SocialSharingModule.php",
+            "permissions": "Existing registration guard; see docs/API.md and controller source"
+        },
+        {
+            "method": "GET",
+            "path": "api/v1/health",
+            "controller": "includes/backend/src/Modules/SystemModule.php",
+            "permissions": "Existing registration guard; see docs/API.md and controller source"
+        },
+        {
+            "method": "GET",
+            "path": "api/v1/session",
+            "controller": "includes/backend/src/Modules/SystemModule.php",
+            "permissions": "Existing registration guard; see docs/API.md and controller source"
+        },
+        {
+            "method": "GET",
+            "path": "api/v1/me",
+            "controller": "includes/backend/src/Modules/SystemModule.php",
+            "permissions": "Existing registration guard; see docs/API.md and controller source"
+        },
+        {
+            "method": "GET",
+            "path": "api/v1/admin/modules",
+            "controller": "includes/backend/src/Modules/SystemModule.php",
+            "permissions": "Existing registration guard; see docs/API.md and controller source"
+        },
+        {
+            "method": "PATCH",
+            "path": "api/v1/admin/modules/{id}",
+            "controller": "includes/backend/src/Modules/SystemModule.php",
+            "permissions": "Existing registration guard; see docs/API.md and controller source"
+        },
+        {
+            "method": "GET",
+            "path": "api/v1/openapi",
+            "controller": "includes/backend/src/Modules/SystemModule.php",
+            "permissions": "Existing registration guard; see docs/API.md and controller source"
+        }
+    ],
+    "inventory_note": "Metadata only; does not execute modules, bootstrap, SQL or schedulers."
+}

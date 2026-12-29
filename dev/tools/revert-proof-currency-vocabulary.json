@@ -1,0 +1,128 @@
+[
+  {
+    "name": "The adapter starts defaulting an unknown currency database again",
+    "file": "includes/commerce-core/Adapters/MappingValidator.php",
+    "search": [
+      "            $currency['database'] = \\ZendaMod\\CommerceCore\\Config\\Settings::resolveCurrencyDatabase(",
+      "                (string)$currency['database'],",
+      "                (string)($result['game_database'] ?? ''),",
+      "                (string)($result['account_database'] ?? '')",
+      "            );",
+      "            $currency['owner'] = \\ZendaMod\\CommerceCore\\Config\\Settings::resolveCurrencyOwner((string)$currency['owner']);"
+    ],
+    "replace": [
+      "            try {",
+      "                $currency['database'] = \\ZendaMod\\CommerceCore\\Config\\Settings::resolveCurrencyDatabase(",
+      "                    (string)$currency['database'],",
+      "                    (string)($result['game_database'] ?? ''),",
+      "                    (string)($result['account_database'] ?? '')",
+      "                );",
+      "                $currency['owner'] = \\ZendaMod\\CommerceCore\\Config\\Settings::resolveCurrencyOwner((string)$currency['owner']);",
+      "            } catch (\\DomainException $error) {",
+      "                $currency['database'] = 'game';",
+      "                $currency['owner'] = 'account';",
+      "            }"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "A currency in an unknown database is refused"
+  },
+  {
+    "name": "The adapter stops consulting the shared currency vocabulary",
+    "file": "includes/commerce-core/Adapters/MappingValidator.php",
+    "search": [
+      "            // The currency vocabulary is owned by the settings, so the adapter",
+      "            // and the AdminCP cannot disagree about what a currency means.",
+      "            // An unknown value is refused rather than defaulted: it used to",
+      "            // become the game database, which moves a balance to a database",
+      "            // the operator did not name.",
+      "            $currency['database'] = \\ZendaMod\\CommerceCore\\Config\\Settings::resolveCurrencyDatabase(",
+      "                (string)$currency['database'],",
+      "                (string)($result['game_database'] ?? ''),",
+      "                (string)($result['account_database'] ?? '')",
+      "            );",
+      "            $currency['owner'] = \\ZendaMod\\CommerceCore\\Config\\Settings::resolveCurrencyOwner((string)$currency['owner']);"
+    ],
+    "replace": [
+      "            $currency['database'] = ((string)$currency['database'] === 'game' || (string)$currency['database'] === 'account') ? (string)$currency['database'] : 'game';",
+      "            $currency['owner'] = ((string)$currency['owner'] === 'character') ? 'character' : 'account';"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "The character owner word is matched without regard to case."
+  },
+  {
+    "name": "The shared resolver stops refusing an unknown database",
+    "file": "includes/commerce-core/Config/Settings.php",
+    "search": [
+      "        throw new \\DomainException('Unknown commerce currency database \"'.$value.'\". Use game, account, or the configured game or account database name.');"
+    ],
+    "replace": [
+      "        return 'game';"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "A currency in an unknown database is refused"
+  },
+  {
+    "name": "The shared resolver stops refusing an unknown owner",
+    "file": "includes/commerce-core/Config/Settings.php",
+    "search": [
+      "            throw new \\DomainException('Unknown commerce currency owner \"'.$value.'\". Use account or character.');"
+    ],
+    "replace": [
+      "            return 'account';"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "A currency with an unknown owner is refused"
+  },
+  {
+    "name": "The settings file stops canonicalising the currency owner",
+    "file": "includes/commerce-core/Config/Settings.php",
+    "search": [
+      "                $currency['owner']=self::resolveCurrencyOwner($currency['owner']);"
+    ],
+    "replace": [
+      "                $currency['owner']='account';"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "The settings file canonicalises the owner, so the saved configuration is explicit."
+  },
+  {
+    "name": "The shared canonicaliser stops resolving a database name",
+    "file": "includes/commerce-core/Config/Settings.php",
+    "search": [
+      "        try {",
+      "            return self::resolveCurrencyDatabase($value, $gameDatabase, $accountDatabase);",
+      "        } catch (\\DomainException $error) {",
+      "            return trim($value);",
+      "        }"
+    ],
+    "replace": [
+      "        return trim($value);"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "The AdminCP and the adapter resolve the legacy name the same way."
+  },
+  {
+    "name": "The AdminCP starts moving a currency to the game database again",
+    "file": "includes/commerce-core/Admin/Workspace.php",
+    "search": [
+      "                    'database' => $this->currencyDatabase($dbVal),"
+    ],
+    "replace": [
+      "                    'database' => in_array($dbVal, ['game','account'], true) ? $dbVal : 'game',"
+    ],
+    "test": "dev/tests/admin-workspace.php",
+    "expect": "A currency that names the account database stays in the account database, and is not moved to the game one."
+  },
+  {
+    "name": "The compatibility alias stops being a compatibility alias",
+    "file": "includes/commerce-core/Config/Settings.php",
+    "search": [
+      "    public const CURRENCY_DATABASE_ALIASES = ['Me_MuOnline' => 'account'];"
+    ],
+    "replace": [
+      "    public const CURRENCY_DATABASE_ALIASES = [];"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "The legacy account database name still resolves to the account database."
+  }
+]

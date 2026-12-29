@@ -1,0 +1,18 @@
+{
+    "api": {
+        "enabled": true,
+        "max_body_bytes": 1048576,
+        "requests_per_minute": 300
+    },
+    "database": {
+        "shared_connections": false
+    },
+    "security": {
+        "trusted_proxies": []
+    },
+    "modules": {
+        "disabled": [],
+        "legacy_disabled": []
+    },
+    "game_profiles": []
+}

@@ -1,0 +1,2 @@
+<?php if(!defined('access'))exit; ?>
+<div class="exchange-empty"><i class="fa-solid fa-user-lock" aria-hidden="true"></i><h3>Your trading desk is waiting</h3><p>Sign in to list a character, manage your sales, and review your trading activity. Browsing and armory inspection are public.</p><a class="btn btn-primary" href="<?php echo $esc(__BASE_URL__.'login/'); ?>">Sign in to continue</a><a href="<?php echo $esc($marketUrl); ?>">Explore characters on sale</a></div>

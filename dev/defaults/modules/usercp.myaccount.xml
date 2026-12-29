@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<settings>
+	<active>1</active>
+	<show_vip>1</show_vip>
+	<show_vip_expiry>1</show_vip_expiry>
+	<show_credits>1</show_credits>
+	<show_last_connection>1</show_last_connection>
+	<show_online_status>1</show_online_status>
+	<show_account_status>1</show_account_status>
+</settings>

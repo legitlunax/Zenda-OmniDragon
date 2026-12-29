@@ -1,0 +1,62 @@
+{
+  "0": {
+    "active": true,
+    "type": "internal",
+    "phrase": "menu_txt_1",
+    "icon": "<i class=\"fa-solid fa-home\"></i>",
+    "link": "",
+    "visibility": "always",
+    "newtab": false,
+    "order": 10
+  },
+  "1": {
+    "active": true,
+    "type": "internal",
+    "phrase": "menu_txt_11",
+    "icon": "<i class=\"fa-solid fa-circle-info\"></i>",
+    "link": "info",
+    "visibility": "always",
+    "newtab": false,
+    "order": 20
+  },
+  "2": {
+    "active": true,
+    "type": "internal",
+    "phrase": "menu_txt_7",
+    "icon": "<i class=\"fa-solid fa-download\"></i>",
+    "link": "downloads",
+    "visibility": "always",
+    "newtab": false,
+    "order": 30
+  },
+  "3": {
+    "active": true,
+    "type": "internal",
+    "phrase": "menu_txt_24",
+    "icon": "<i class=\"fa-solid fa-calendar-days\"></i>",
+    "link": "events",
+    "visibility": "always",
+    "newtab": false,
+    "order": 35
+  },
+  "6": {
+    "active": true,
+    "type": "internal",
+    "phrase": "menu_txt_10",
+    "icon": "<i class=\"fa-solid fa-trophy\"></i>",
+    "link": "rankings",
+    "visibility": "always",
+    "newtab": false,
+    "order": 50
+  },
+  "7": {
+    "active": true,
+    "type": "internal",
+    "phrase": "usercp_menu_txt_25",
+    "icon": "<i class=\"fa-solid fa-crown\"></i>",
+    "link": "usercp/vipshop",
+    "visibility": "user",
+    "newtab": false,
+    "order": 52
+  }
+}

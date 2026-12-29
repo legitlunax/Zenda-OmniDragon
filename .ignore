@@ -1,0 +1,62 @@
+# Search & AI indexing exclusions (ripgrep / IDE / AI agents).
+# Active source, controllers, templates, configs, tests, and tools remain indexed.
+# Read excluded files directly by path or pass --no-ignore scoped to a subfolder.
+
+# Runtime state, caches, sessions, and logs
+includes/cache/
+includes/logs/
+includes/config/private/
+includes/config/setup-backups/
+dev/logs/
+.playwright-mcp/
+license/
+*.lock
+*.bak
+*.tmp
+
+# Binary assets, images, and web fonts
+templates/default/img/
+templates/default/fonts/
+admincp/fonts/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.ico
+*.woff
+*.woff2
+*.ttf
+*.eot
+
+# Bundled third-party vendor libraries
+templates/default/css/vendor/
+templates/default/js/vendor/
+admincp/assets/
+admincp/css/bootstrap*
+admincp/css/metisMenu*
+admincp/css/morris*
+admincp/css/sb-admin-2*
+admincp/css/timeline*
+admincp/js/bootstrap*
+admincp/js/jquery*
+admincp/js/metisMenu*
+admincp/js/raphael*
+admincp/js/sb-admin-2*
+includes/backend/vendor/
+includes/classes/phpmailer/
+
+# Generated palette outputs (edit source CSS or palettes.json, rebuild with dev/tools/template-palettes.php)
+templates/default/css/palettes.css
+templates/default/css/palettes/
+
+# Large database backups, vendor reference dumps, and generated review artifacts
+dev/db/
+dev/artifacts/
+dev/private/
+dev/fixtures/*.json
+dev/docs/COMMERCE-CORE-EVOLUTION-BASELINE-2026-10-22.md
+dev/documentation/route-inventory.json
+includes/backend/resources/kayito97k-items.json
+x.txt
+

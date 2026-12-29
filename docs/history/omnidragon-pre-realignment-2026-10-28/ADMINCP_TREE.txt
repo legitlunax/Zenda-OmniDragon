@@ -1,0 +1,2183 @@
+Incremental OmniDragon Project - AdminCP directory tree
+Root: C:\xampp\htdocs\admincp
+Generated: 2026-10-28 18:09:00 -03:00
+Includes hidden entries. File sizes are in bytes.
+
+C:\xampp\htdocs\admincp
++-- assets\
+|   +-- extra-libs\
+|   |   +-- calendar\
+|   |   |   \-- calendar.css [966 bytes]
+|   |   +-- DataTables\
+|   |   |   +-- DataTables-1.10.16\
+|   |   |   |   +-- css\
+|   |   |   |   |   +-- dataTables.bootstrap.css [4940 bytes]
+|   |   |   |   |   +-- dataTables.bootstrap.min.css [4293 bytes]
+|   |   |   |   |   +-- dataTables.bootstrap4.css [5604 bytes]
+|   |   |   |   |   +-- dataTables.bootstrap4.min.css [5034 bytes]
+|   |   |   |   |   +-- dataTables.foundation.css [3015 bytes]
+|   |   |   |   |   +-- dataTables.foundation.min.css [2669 bytes]
+|   |   |   |   |   +-- dataTables.jqueryui.css [16504 bytes]
+|   |   |   |   |   +-- dataTables.jqueryui.min.css [14484 bytes]
+|   |   |   |   |   +-- dataTables.semanticui.css [2937 bytes]
+|   |   |   |   |   +-- dataTables.semanticui.min.css [2620 bytes]
+|   |   |   |   |   +-- jquery.dataTables.css [15800 bytes]
+|   |   |   |   |   \-- jquery.dataTables.min.css [13900 bytes]
+|   |   |   |   +-- images\
+|   |   |   |   |   +-- sort_asc.png [160 bytes]
+|   |   |   |   |   +-- sort_asc_disabled.png [148 bytes]
+|   |   |   |   |   +-- sort_both.png [201 bytes]
+|   |   |   |   |   +-- sort_desc.png [158 bytes]
+|   |   |   |   |   \-- sort_desc_disabled.png [146 bytes]
+|   |   |   |   \-- js\
+|   |   |   |       +-- dataTables.bootstrap.js [5177 bytes]
+|   |   |   |       +-- dataTables.bootstrap.min.js [3394 bytes]
+|   |   |   |       +-- dataTables.bootstrap4.js [5305 bytes]
+|   |   |   |       +-- dataTables.bootstrap4.min.js [3524 bytes]
+|   |   |   |       +-- dataTables.foundation.js [4998 bytes]
+|   |   |   |       +-- dataTables.foundation.min.js [3565 bytes]
+|   |   |   |       +-- dataTables.jqueryui.js [4976 bytes]
+|   |   |   |       +-- dataTables.jqueryui.min.js [3433 bytes]
+|   |   |   |       +-- dataTables.semanticui.js [5746 bytes]
+|   |   |   |       +-- dataTables.semanticui.min.js [3723 bytes]
+|   |   |   |       +-- jquery.dataTables.js [473227 bytes]
+|   |   |   |       \-- jquery.dataTables.min.js [133143 bytes]
+|   |   |   +-- datatables.css [5930 bytes]
+|   |   |   +-- datatables.js [478861 bytes]
+|   |   |   +-- datatables.min.css [5360 bytes]
+|   |   |   \-- datatables.min.js [136996 bytes]
+|   |   +-- gritter\
+|   |   |   +-- jquery.gritter.css [1603 bytes]
+|   |   |   \-- jquery.gritter.min.js [6378 bytes]
+|   |   +-- multicheck\
+|   |   |   +-- datatable-checkbox-init.js [770 bytes]
+|   |   |   +-- jquery.multicheck.js [1141 bytes]
+|   |   |   \-- multicheck.css [1425 bytes]
+|   |   \-- sparkline\
+|   |       \-- sparkline.js [83602 bytes]
+|   +-- images\
+|   |   +-- background\
+|   |   +-- big\
+|   |   +-- users\
+|   |   +-- custom-select.png [14991 bytes]
+|   |   +-- favicon.png [15530 bytes]
+|   |   +-- logo-icon.png [2529 bytes]
+|   |   \-- logo-text.png [3068 bytes]
+|   \-- libs\
+|       +-- bootstrap\
+|       |   \-- dist\
+|       |       +-- css\
+|       |       |   +-- bootstrap.css [193015 bytes]
+|       |       |   +-- bootstrap.min.css [153111 bytes]
+|       |       |   +-- bootstrap.rtl.css [192282 bytes]
+|       |       |   +-- bootstrap.rtl.min.css [153216 bytes]
+|       |       |   +-- bootstrap-grid.css [70732 bytes]
+|       |       |   +-- bootstrap-grid.min.css [51509 bytes]
+|       |       |   +-- bootstrap-grid.rtl.css [70806 bytes]
+|       |       |   +-- bootstrap-grid.rtl.min.css [51584 bytes]
+|       |       |   +-- bootstrap-reboot.css [5991 bytes]
+|       |       |   +-- bootstrap-reboot.min.css [4769 bytes]
+|       |       |   +-- bootstrap-reboot.rtl.css [5968 bytes]
+|       |       |   +-- bootstrap-reboot.rtl.min.css [4841 bytes]
+|       |       |   +-- bootstrap-utilities.css [66830 bytes]
+|       |       |   +-- bootstrap-utilities.min.css [49486 bytes]
+|       |       |   +-- bootstrap-utilities.rtl.css [66696 bytes]
+|       |       |   \-- bootstrap-utilities.rtl.min.css [49413 bytes]
+|       |       \-- js\
+|       |           +-- bootstrap.bundle.js [219943 bytes]
+|       |           +-- bootstrap.bundle.min.js [141556 bytes]
+|       |           +-- bootstrap.esm.js [147693 bytes]
+|       |           +-- bootstrap.esm.min.js [116996 bytes]
+|       |           +-- bootstrap.js [158877 bytes]
+|       |           \-- bootstrap.min.js [107653 bytes]
+|       +-- bootstrap-datepicker\
+|       |   \-- dist\
+|       |       +-- css\
+|       |       |   +-- bootstrap-datepicker.min.css [15731 bytes]
+|       |       |   +-- bootstrap-datepicker.standalone.min.css [16452 bytes]
+|       |       |   +-- bootstrap-datepicker3.min.css [21100 bytes]
+|       |       |   \-- bootstrap-datepicker3.standalone.min.css [21734 bytes]
+|       |       +-- js\
+|       |       |   \-- bootstrap-datepicker.min.js [53377 bytes]
+|       |       \-- locales\
+|       |           +-- bootstrap-datepicker.ar.min.js [1083 bytes]
+|       |           +-- bootstrap-datepicker.ar-tn.min.js [1073 bytes]
+|       |           +-- bootstrap-datepicker.az.min.js [798 bytes]
+|       |           +-- bootstrap-datepicker.bg.min.js [914 bytes]
+|       |           +-- bootstrap-datepicker.bn.min.js [1582 bytes]
+|       |           +-- bootstrap-datepicker.br.min.js [784 bytes]
+|       |           +-- bootstrap-datepicker.bs.min.js [786 bytes]
+|       |           +-- bootstrap-datepicker.ca.min.js [836 bytes]
+|       |           +-- bootstrap-datepicker.cs.min.js [859 bytes]
+|       |           +-- bootstrap-datepicker.cy.min.js [683 bytes]
+|       |           +-- bootstrap-datepicker.da.min.js [837 bytes]
+|       |           +-- bootstrap-datepicker.de.min.js [840 bytes]
+|       |           +-- bootstrap-datepicker.el.min.js [1081 bytes]
+|       |           +-- bootstrap-datepicker.en-AU.min.js [840 bytes]
+|       |           +-- bootstrap-datepicker.en-CA.min.js [841 bytes]
+|       |           +-- bootstrap-datepicker.en-GB.min.js [841 bytes]
+|       |           +-- bootstrap-datepicker.en-IE.min.js [841 bytes]
+|       |           +-- bootstrap-datepicker.en-NZ.min.js [840 bytes]
+|       |           +-- bootstrap-datepicker.en-ZA.min.js [840 bytes]
+|       |           +-- bootstrap-datepicker.eo.min.js [832 bytes]
+|       |           +-- bootstrap-datepicker.es.min.js [836 bytes]
+|       |           +-- bootstrap-datepicker.et.min.js [903 bytes]
+|       |           +-- bootstrap-datepicker.eu.min.js [851 bytes]
+|       |           +-- bootstrap-datepicker.fa.min.js [996 bytes]
+|       |           +-- bootstrap-datepicker.fi.min.js [845 bytes]
+|       |           +-- bootstrap-datepicker.fo.min.js [793 bytes]
+|       |           +-- bootstrap-datepicker.fr.min.js [859 bytes]
+|       |           +-- bootstrap-datepicker.fr-CH.min.js [835 bytes]
+|       |           +-- bootstrap-datepicker.gl.min.js [806 bytes]
+|       |           +-- bootstrap-datepicker.he.min.js [822 bytes]
+|       |           +-- bootstrap-datepicker.hi.min.js [1267 bytes]
+|       |           +-- bootstrap-datepicker.hr.min.js [761 bytes]
+|       |           +-- bootstrap-datepicker.hu.min.js [864 bytes]
+|       |           +-- bootstrap-datepicker.hy.min.js [1080 bytes]
+|       |           +-- bootstrap-datepicker.id.min.js [709 bytes]
+|       |           +-- bootstrap-datepicker.is.min.js [795 bytes]
+|       |           +-- bootstrap-datepicker.it.min.js [848 bytes]
+|       |           +-- bootstrap-datepicker.it-CH.min.js [823 bytes]
+|       |           +-- bootstrap-datepicker.ja.min.js [770 bytes]
+|       |           +-- bootstrap-datepicker.ka.min.js [1287 bytes]
+|       |           +-- bootstrap-datepicker.kh.min.js [1351 bytes]
+|       |           +-- bootstrap-datepicker.kk.min.js [954 bytes]
+|       |           +-- bootstrap-datepicker.km.min.js [1201 bytes]
+|       |           +-- bootstrap-datepicker.ko.min.js [855 bytes]
+|       |           +-- bootstrap-datepicker.kr.min.js [887 bytes]
+|       |           +-- bootstrap-datepicker.lt.min.js [888 bytes]
+|       |           +-- bootstrap-datepicker.lv.min.js [843 bytes]
+|       |           +-- bootstrap-datepicker.me.min.js [810 bytes]
+|       |           +-- bootstrap-datepicker.mk.min.js [962 bytes]
+|       |           +-- bootstrap-datepicker.mn.min.js [906 bytes]
+|       |           +-- bootstrap-datepicker.ms.min.js [704 bytes]
+|       |           +-- bootstrap-datepicker.nl.min.js [836 bytes]
+|       |           +-- bootstrap-datepicker.nl-BE.min.js [845 bytes]
+|       |           +-- bootstrap-datepicker.no.min.js [838 bytes]
+|       |           +-- bootstrap-datepicker.oc.min.js [838 bytes]
+|       |           +-- bootstrap-datepicker.pl.min.js [869 bytes]
+|       |           +-- bootstrap-datepicker.pt.min.js [815 bytes]
+|       |           +-- bootstrap-datepicker.pt-BR.min.js [821 bytes]
+|       |           +-- bootstrap-datepicker.ro.min.js [773 bytes]
+|       |           +-- bootstrap-datepicker.rs.min.js [1147 bytes]
+|       |           +-- bootstrap-datepicker.rs-latin.min.js [992 bytes]
+|       |           +-- bootstrap-datepicker.ru.min.js [1054 bytes]
+|       |           +-- bootstrap-datepicker.si.min.js [1311 bytes]
+|       |           +-- bootstrap-datepicker.sk.min.js [814 bytes]
+|       |           +-- bootstrap-datepicker.sl.min.js [760 bytes]
+|       |           +-- bootstrap-datepicker.sq.min.js [751 bytes]
+|       |           +-- bootstrap-datepicker.sr.min.js [962 bytes]
+|       |           +-- bootstrap-datepicker.sr-latin.min.js [789 bytes]
+|       |           +-- bootstrap-datepicker.sv.min.js [809 bytes]
+|       |           +-- bootstrap-datepicker.sw.min.js [730 bytes]
+|       |           +-- bootstrap-datepicker.ta.min.js [1257 bytes]
+|       |           +-- bootstrap-datepicker.tg.min.js [1023 bytes]
+|       |           +-- bootstrap-datepicker.th.min.js [1141 bytes]
+|       |           +-- bootstrap-datepicker.tk.min.js [853 bytes]
+|       |           +-- bootstrap-datepicker.tr.min.js [812 bytes]
+|       |           +-- bootstrap-datepicker.uk.min.js [1039 bytes]
+|       |           +-- bootstrap-datepicker.uz-cyrl.min.js [1026 bytes]
+|       |           +-- bootstrap-datepicker.uz-latn.min.js [839 bytes]
+|       |           +-- bootstrap-datepicker.vi.min.js [862 bytes]
+|       |           +-- bootstrap-datepicker.zh-CN.min.js [916 bytes]
+|       |           +-- bootstrap-datepicker.zh-TW.min.js [883 bytes]
+|       |           \-- bootstrap-datepicker-en-CA.min.js [978 bytes]
+|       +-- chart\
+|       |   +-- chart.js [1340 bytes]
+|       |   +-- excanvas.min.js [32843 bytes]
+|       |   +-- jquery.flot.min.js [70176 bytes]
+|       |   +-- jquery.flot.pie.min.js [16216 bytes]
+|       |   +-- jquery.flot.resize.min.js [2027 bytes]
+|       |   +-- jquery.peity.min.js [3782 bytes]
+|       |   +-- jquery.ui.custom.js [229004 bytes]
+|       |   +-- matrix.charts.js [2917 bytes]
+|       |   +-- matrix.dashboard.js [3641 bytes]
+|       |   +-- matrix.interface.js [841 bytes]
+|       |   \-- turning-series.js [4831 bytes]
+|       +-- datatables\
+|       |   +-- media\
+|       |   |   +-- css\
+|       |   |   |   \-- jquery.dataTables.min.css [13587 bytes]
+|       |   |   +-- images\
+|       |   |   |   +-- favicon.ico [894 bytes]
+|       |   |   |   +-- sort_asc.png [160 bytes]
+|       |   |   |   +-- sort_asc_disabled.png [148 bytes]
+|       |   |   |   +-- sort_both.png [201 bytes]
+|       |   |   |   +-- sort_desc.png [158 bytes]
+|       |   |   |   +-- sort_desc_disabled.png [146 bytes]
+|       |   |   |   \-- Sorting icons.psd [27490 bytes]
+|       |   |   \-- js\
+|       |   |       \-- jquery.dataTables.min.js [134553 bytes]
+|       |   \-- license.txt [1088 bytes]
+|       +-- datatables.net-bs4\
+|       |   +-- css\
+|       |   |   \-- dataTables.bootstrap4.css [5604 bytes]
+|       |   \-- js\
+|       |       \-- dataTables.bootstrap4.js [5305 bytes]
+|       +-- flot\
+|       |   +-- css\
+|       |   |   \-- float-chart.css [629 bytes]
+|       |   +-- examples\
+|       |   |   +-- ajax\
+|       |   |   |   +-- data-eu-gdp-growth.json [217 bytes]
+|       |   |   |   +-- data-eu-gdp-growth-1.json [81 bytes]
+|       |   |   |   +-- data-eu-gdp-growth-2.json [115 bytes]
+|       |   |   |   +-- data-eu-gdp-growth-3.json [149 bytes]
+|       |   |   |   +-- data-eu-gdp-growth-4.json [183 bytes]
+|       |   |   |   +-- data-eu-gdp-growth-5.json [217 bytes]
+|       |   |   |   +-- data-japan-gdp-growth.json [211 bytes]
+|       |   |   |   \-- data-usa-gdp-growth.json [207 bytes]
+|       |   |   +-- annotating\
+|       |   |   +-- axes-interacting\
+|       |   |   +-- axes-multiple\
+|       |   |   +-- axes-time\
+|       |   |   +-- axes-time-zones\
+|       |   |   |   +-- tz\
+|       |   |   |   |   +-- africa [45770 bytes]
+|       |   |   |   |   +-- antarctica [15827 bytes]
+|       |   |   |   |   +-- asia [113565 bytes]
+|       |   |   |   |   +-- australasia [69499 bytes]
+|       |   |   |   |   +-- backward [4083 bytes]
+|       |   |   |   |   +-- etcetera [2955 bytes]
+|       |   |   |   |   +-- europe [121381 bytes]
+|       |   |   |   |   +-- factory [393 bytes]
+|       |   |   |   |   +-- iso3166.tab [4326 bytes]
+|       |   |   |   |   +-- leapseconds [3186 bytes]
+|       |   |   |   |   +-- northamerica [136129 bytes]
+|       |   |   |   |   +-- pacificnew [1190 bytes]
+|       |   |   |   |   +-- solar87 [19306 bytes]
+|       |   |   |   |   +-- solar88 [19324 bytes]
+|       |   |   |   |   +-- solar89 [19600 bytes]
+|       |   |   |   |   +-- southamerica [74393 bytes]
+|       |   |   |   |   +-- systemv [1546 bytes]
+|       |   |   |   |   +-- yearistype.sh [680 bytes]
+|       |   |   |   |   \-- zone.tab [19913 bytes]
+|       |   |   |   \-- date.js [40695 bytes]
+|       |   |   +-- basic-options\
+|       |   |   +-- basic-usage\
+|       |   |   +-- canvas\
+|       |   |   +-- categories\
+|       |   |   +-- image\
+|       |   |   |   \-- hs-2004-27-a-large-web.jpg [34489 bytes]
+|       |   |   +-- interacting\
+|       |   |   +-- navigate\
+|       |   |   |   +-- arrow-down.gif [916 bytes]
+|       |   |   |   +-- arrow-left.gif [891 bytes]
+|       |   |   |   +-- arrow-right.gif [897 bytes]
+|       |   |   |   \-- arrow-up.gif [916 bytes]
+|       |   |   +-- percentiles\
+|       |   |   +-- realtime\
+|       |   |   +-- resize\
+|       |   |   +-- selection\
+|       |   |   +-- series-errorbars\
+|       |   |   +-- series-pie\
+|       |   |   +-- series-toggle\
+|       |   |   +-- series-types\
+|       |   |   +-- shared\
+|       |   |   |   \-- jquery-ui\
+|       |   |   |       \-- jquery-ui.min.css [1748 bytes]
+|       |   |   +-- stacking\
+|       |   |   +-- symbols\
+|       |   |   +-- threshold\
+|       |   |   +-- tracking\
+|       |   |   +-- visitors\
+|       |   |   +-- zooming\
+|       |   |   +-- background.png [231 bytes]
+|       |   |   \-- examples.css [1740 bytes]
+|       |   +-- .bower.json [433 bytes]
+|       |   +-- .gitignore [40 bytes]
+|       |   +-- .travis.yml [35 bytes]
+|       |   +-- component.json [121 bytes]
+|       |   +-- excanvas.js [45339 bytes]
+|       |   +-- excanvas.min.js [32638 bytes]
+|       |   +-- flot.jquery.json [900 bytes]
+|       |   +-- jquery.colorhelpers.js [5990 bytes]
+|       |   +-- jquery.flot.canvas.js [10957 bytes]
+|       |   +-- jquery.flot.categories.js [5354 bytes]
+|       |   +-- jquery.flot.crosshair.js [4732 bytes]
+|       |   +-- jquery.flot.errorbars.js [12114 bytes]
+|       |   +-- jquery.flot.fillbetween.js [5910 bytes]
+|       |   +-- jquery.flot.image.js [6387 bytes]
+|       |   +-- jquery.flot.js [109221 bytes]
+|       |   +-- jquery.flot.navigate.js [14025 bytes]
+|       |   +-- jquery.flot.pie.js [27779 bytes]
+|       |   +-- jquery.flot.resize.js [4342 bytes]
+|       |   +-- jquery.flot.selection.js [11748 bytes]
+|       |   +-- jquery.flot.stack.js [5833 bytes]
+|       |   +-- jquery.flot.symbol.js [2203 bytes]
+|       |   +-- jquery.flot.threshold.js [3970 bytes]
+|       |   +-- jquery.flot.time.js [14310 bytes]
+|       |   +-- jquery.js [312889 bytes]
+|       |   +-- LICENSE.txt [1069 bytes]
+|       |   +-- Makefile [285 bytes]
+|       |   \-- package.json [165 bytes]
+|       +-- flot.tooltip\
+|       |   +-- js\
+|       |   |   +-- excanvas.min.js [32813 bytes]
+|       |   |   +-- jquery.flot.js [109235 bytes]
+|       |   |   +-- jquery.flot.tooltip.js [19028 bytes]
+|       |   |   +-- jquery.flot.tooltip.min.js [12220 bytes]
+|       |   |   \-- jquery.flot.tooltip.source.js [18730 bytes]
+|       |   +-- .bower.json [553 bytes]
+|       |   \-- bower.json [233 bytes]
+|       +-- fullcalendar\
+|       |   \-- dist\
+|       |       +-- locale\
+|       |       |   +-- af.js [5134 bytes]
+|       |       |   +-- ar.js [8330 bytes]
+|       |       |   +-- ar-dz.js [5322 bytes]
+|       |       |   +-- ar-kw.js [5280 bytes]
+|       |       |   +-- ar-ly.js [7944 bytes]
+|       |       |   +-- ar-ma.js [5280 bytes]
+|       |       |   +-- ar-sa.js [6417 bytes]
+|       |       |   +-- ar-tn.js [5283 bytes]
+|       |       |   +-- bg.js [6157 bytes]
+|       |       |   +-- bs.js [7090 bytes]
+|       |       |   +-- ca.js [6123 bytes]
+|       |       |   +-- cs.js [7680 bytes]
+|       |       |   +-- da.js [4762 bytes]
+|       |       |   +-- de.js [5376 bytes]
+|       |       |   +-- de-at.js [5387 bytes]
+|       |       |   +-- de-ch.js [5378 bytes]
+|       |       |   +-- el.js [7093 bytes]
+|       |       |   +-- en-au.js [4823 bytes]
+|       |       |   +-- en-ca.js [3630 bytes]
+|       |       |   +-- en-gb.js [4821 bytes]
+|       |       |   +-- en-ie.js [3658 bytes]
+|       |       |   +-- en-nz.js [4825 bytes]
+|       |       |   +-- es.js [6459 bytes]
+|       |       |   +-- es-do.js [6476 bytes]
+|       |       |   +-- es-us.js [5603 bytes]
+|       |       |   +-- et.js [5573 bytes]
+|       |       |   +-- eu.js [5131 bytes]
+|       |       |   +-- fa.js [6467 bytes]
+|       |       |   +-- fi.js [6546 bytes]
+|       |       |   +-- fr.js [5347 bytes]
+|       |       |   +-- fr-ca.js [5275 bytes]
+|       |       |   +-- fr-ch.js [5308 bytes]
+|       |       |   +-- gl.js [5449 bytes]
+|       |       |   +-- he.js [6201 bytes]
+|       |       |   +-- hi.js [7560 bytes]
+|       |       |   +-- hr.js [7349 bytes]
+|       |       |   +-- hu.js [6424 bytes]
+|       |       |   +-- id.js [5320 bytes]
+|       |       |   +-- is.js [6554 bytes]
+|       |       |   +-- it.js [5170 bytes]
+|       |       |   +-- ja.js [5353 bytes]
+|       |       |   +-- ka.js [7547 bytes]
+|       |       |   +-- kk.js [6044 bytes]
+|       |       |   +-- ko.js [5373 bytes]
+|       |       |   +-- lb.js [6102 bytes]
+|       |       |   +-- lt.js [6855 bytes]
+|       |       |   +-- lv.js [6022 bytes]
+|       |       |   +-- mk.js [6140 bytes]
+|       |       |   +-- ms.js [5395 bytes]
+|       |       |   +-- ms-my.js [5404 bytes]
+|       |       |   +-- nb.js [4860 bytes]
+|       |       |   +-- nl.js [6086 bytes]
+|       |       |   +-- nl-be.js [6072 bytes]
+|       |       |   +-- nn.js [4780 bytes]
+|       |       |   +-- pl.js [6719 bytes]
+|       |       |   +-- pt.js [5044 bytes]
+|       |       |   +-- pt-br.js [5110 bytes]
+|       |       |   +-- ro.js [5239 bytes]
+|       |       |   +-- ru.js [10361 bytes]
+|       |       |   +-- sk.js [7031 bytes]
+|       |       |   +-- sl.js [8867 bytes]
+|       |       |   +-- sq.js [5094 bytes]
+|       |       |   +-- sr.js [6539 bytes]
+|       |       |   +-- sr-cyrl.js [7287 bytes]
+|       |       |   +-- sv.js [5122 bytes]
+|       |       |   +-- th.js [6325 bytes]
+|       |       |   +-- tr.js [5608 bytes]
+|       |       |   +-- uk.js [8706 bytes]
+|       |       |   +-- vi.js [5594 bytes]
+|       |       |   +-- zh-cn.js [6181 bytes]
+|       |       |   \-- zh-tw.js [6150 bytes]
+|       |       +-- fullcalendar.min.css [16066 bytes]
+|       |       +-- fullcalendar.min.js [401186 bytes]
+|       |       +-- fullcalendar.print.min.css [1997 bytes]
+|       |       +-- gcal.min.js [8840 bytes]
+|       |       \-- locale-all.js [329214 bytes]
+|       +-- inputmask\
+|       |   \-- dist\
+|       |       +-- inputmask\
+|       |       |   +-- bindings\
+|       |       |   |   \-- inputmask.binding.js [1233 bytes]
+|       |       |   +-- dependencyLibs\
+|       |       |   |   +-- inputmask.dependencyLib.jqlite.js [4837 bytes]
+|       |       |   |   +-- inputmask.dependencyLib.jquery.js [523 bytes]
+|       |       |   |   \-- inputmask.dependencyLib.js [12775 bytes]
+|       |       |   +-- global\
+|       |       |   |   +-- document.js [385 bytes]
+|       |       |   |   \-- window.js [379 bytes]
+|       |       |   +-- phone-codes\
+|       |       |   |   +-- phone.js [63493 bytes]
+|       |       |   |   +-- phone-be.js [7164 bytes]
+|       |       |   |   +-- phone-nl.js [27179 bytes]
+|       |       |   |   +-- phone-ru.js [619792 bytes]
+|       |       |   |   \-- phone-uk.js [30575 bytes]
+|       |       |   +-- inputmask.date.extensions.js [27531 bytes]
+|       |       |   +-- inputmask.extensions.js [3347 bytes]
+|       |       |   +-- inputmask.js [153844 bytes]
+|       |       |   +-- inputmask.numeric.extensions.js [31726 bytes]
+|       |       |   +-- inputmask.phone.extensions.js [4872 bytes]
+|       |       |   +-- inputmask.regex.extensions.js [9244 bytes]
+|       |       |   \-- jquery.inputmask.js [3223 bytes]
+|       |       +-- min\
+|       |       |   +-- inputmask\
+|       |       |   |   +-- bindings\
+|       |       |   |   |   \-- inputmask.binding.min.js [1116 bytes]
+|       |       |   |   +-- dependencyLibs\
+|       |       |   |   |   +-- inputmask.dependencyLib.jqlite.min.js [3725 bytes]
+|       |       |   |   |   +-- inputmask.dependencyLib.jquery.min.js [503 bytes]
+|       |       |   |   |   \-- inputmask.dependencyLib.min.js [9059 bytes]
+|       |       |   |   +-- global\
+|       |       |   |   |   +-- document.min.js [389 bytes]
+|       |       |   |   |   \-- window.min.js [383 bytes]
+|       |       |   |   +-- phone-codes\
+|       |       |   |   |   +-- phone.min.js [63449 bytes]
+|       |       |   |   |   +-- phone-be.min.js [6294 bytes]
+|       |       |   |   |   +-- phone-nl.min.js [26899 bytes]
+|       |       |   |   |   +-- phone-ru.min.js [619689 bytes]
+|       |       |   |   |   \-- phone-uk.min.js [30531 bytes]
+|       |       |   |   +-- inputmask.date.extensions.min.js [21562 bytes]
+|       |       |   |   +-- inputmask.extensions.min.js [2875 bytes]
+|       |       |   |   +-- inputmask.min.js [103840 bytes]
+|       |       |   |   +-- inputmask.numeric.extensions.min.js [23070 bytes]
+|       |       |   |   +-- inputmask.phone.extensions.min.js [3581 bytes]
+|       |       |   |   +-- inputmask.regex.extensions.min.js [6782 bytes]
+|       |       |   |   \-- jquery.inputmask.min.js [2789 bytes]
+|       |       |   \-- jquery.inputmask.bundle.min.js [198757 bytes]
+|       |       \-- jquery.inputmask.bundle.js [283900 bytes]
+|       +-- jquery\
+|       |   \-- dist\
+|       |       +-- core.js [10147 bytes]
+|       |       +-- jquery.min.js [161262 bytes]
+|       |       \-- jquery.slim.min.js [130671 bytes]
+|       +-- jquery.flot.tooltip\
+|       |   \-- js\
+|       |       +-- jquery.flot.tooltip.min.js [13947 bytes]
+|       |       \-- jquery.flot.tooltip.source.js [21660 bytes]
+|       +-- jquery-asColor\
+|       |   +-- dist\
+|       |   |   +-- jquery-asColor.es.js [20478 bytes]
+|       |   |   +-- jquery-asColor.js [28036 bytes]
+|       |   |   \-- jquery-asColor.min.js [23103 bytes]
+|       |   +-- src\
+|       |   |   +-- asColor.js [6073 bytes]
+|       |   |   +-- colorStrings.js [4785 bytes]
+|       |   |   +-- converter.js [4758 bytes]
+|       |   |   +-- defaults.js [313 bytes]
+|       |   |   +-- info.js [40 bytes]
+|       |   |   +-- main.js [549 bytes]
+|       |   |   +-- names.js [3376 bytes]
+|       |   |   \-- util.js [1069 bytes]
+|       |   +-- LICENSE [7651 bytes]
+|       |   \-- package.json [3811 bytes]
+|       +-- jquery-asColorPicker\
+|       |   \-- dist\
+|       |       +-- css\
+|       |       |   \-- asColorPicker.min.css [5918 bytes]
+|       |       +-- images\
+|       |       |   +-- alpha.png [3158 bytes]
+|       |       |   +-- hue.png [1805 bytes]
+|       |       |   +-- saturation.png [14976 bytes]
+|       |       |   \-- transparent.png [1233 bytes]
+|       |       +-- jquery-asColorPicker.es.js [53923 bytes]
+|       |       \-- jquery-asColorPicker.min.js [59594 bytes]
+|       +-- jquery-asGradient\
+|       |   +-- dist\
+|       |   |   +-- jquery-asGradient.es.js [15463 bytes]
+|       |   |   +-- jquery-asGradient.js [22588 bytes]
+|       |   |   \-- jquery-asGradient.min.js [18003 bytes]
+|       |   +-- src\
+|       |   |   +-- asGradient.js [4763 bytes]
+|       |   |   +-- colorStop.js [663 bytes]
+|       |   |   +-- defaults.js [430 bytes]
+|       |   |   +-- gradientString.js [6172 bytes]
+|       |   |   +-- gradientTypes.js [1588 bytes]
+|       |   |   +-- info.js [40 bytes]
+|       |   |   +-- keywordAngleMap.js [281 bytes]
+|       |   |   +-- main.js [574 bytes]
+|       |   |   +-- regExpStrings.js [0 bytes]
+|       |   |   \-- util.js [1412 bytes]
+|       |   +-- LICENSE [7651 bytes]
+|       |   \-- package.json [3843 bytes]
+|       +-- jquery-minicolors\
+|       |   +-- component.json [435 bytes]
+|       |   +-- jquery.minicolors.css [6047 bytes]
+|       |   +-- jquery.minicolors.min.js [25124 bytes]
+|       |   \-- jquery.minicolors.png [68627 bytes]
+|       +-- jquery-steps\
+|       |   +-- build\
+|       |   |   +-- jQuery.Steps.1.1.0.nupkg [20074 bytes]
+|       |   |   +-- jquery.steps.min.js [20651 bytes]
+|       |   |   \-- jquery.steps-1.1.0.zip [19455 bytes]
+|       |   +-- lib\
+|       |   |   +-- jquery.cookie-1.3.1.js [2494 bytes]
+|       |   |   +-- jquery-1.10.2.min.js [175444 bytes]
+|       |   |   +-- jquery-1.11.1.min.js [176659 bytes]
+|       |   |   +-- jquery-1.9.1.min.js [174928 bytes]
+|       |   |   \-- modernizr-2.6.2.min.js [26060 bytes]
+|       |   +-- nuget\
+|       |   |   +-- jQuery.Steps.nuspec [1276 bytes]
+|       |   |   \-- NuGet.exe [1611440 bytes]
+|       |   +-- jquery.steps.css [5574 bytes]
+|       |   +-- LICENSE.txt [1094 bytes]
+|       |   +-- steps.css [9135 bytes]
+|       |   \-- steps.jquery.json [850 bytes]
+|       +-- jquery-validation\
+|       |   \-- dist\
+|       |       +-- localization\
+|       |       |   +-- messages_ar.js [1749 bytes]
+|       |       |   +-- messages_az.js [1839 bytes]
+|       |       |   +-- messages_bg.js [2029 bytes]
+|       |       |   +-- messages_bn_BD.js [2367 bytes]
+|       |       |   +-- messages_ca.js [1632 bytes]
+|       |       |   +-- messages_cs.js [1499 bytes]
+|       |       |   +-- messages_da.js [1198 bytes]
+|       |       |   +-- messages_de.js [1486 bytes]
+|       |       |   +-- messages_el.js [2293 bytes]
+|       |       |   +-- messages_es.js [1779 bytes]
+|       |       |   +-- messages_es_AR.js [1832 bytes]
+|       |       |   +-- messages_es_PE.js [1798 bytes]
+|       |       |   +-- messages_et.js [1551 bytes]
+|       |       |   +-- messages_eu.js [1603 bytes]
+|       |       |   +-- messages_fa.js [2024 bytes]
+|       |       |   +-- messages_fi.js [1680 bytes]
+|       |       |   +-- messages_fr.js [3686 bytes]
+|       |       |   +-- messages_ge.js [2403 bytes]
+|       |       |   +-- messages_gl.js [1897 bytes]
+|       |       |   +-- messages_he.js [1567 bytes]
+|       |       |   +-- messages_hr.js [1419 bytes]
+|       |       |   +-- messages_hu.js [1465 bytes]
+|       |       |   +-- messages_hy_AM.js [1822 bytes]
+|       |       |   +-- messages_id.js [1532 bytes]
+|       |       |   +-- messages_is.js [1347 bytes]
+|       |       |   +-- messages_it.js [1615 bytes]
+|       |       |   +-- messages_ja.js [1825 bytes]
+|       |       |   +-- messages_ka.js [2740 bytes]
+|       |       |   +-- messages_kk.js [2227 bytes]
+|       |       |   +-- messages_ko.js [1515 bytes]
+|       |       |   +-- messages_lt.js [1645 bytes]
+|       |       |   +-- messages_lv.js [1606 bytes]
+|       |       |   +-- messages_mk.js [1857 bytes]
+|       |       |   +-- messages_my.js [1559 bytes]
+|       |       |   +-- messages_nl.js [2158 bytes]
+|       |       |   +-- messages_no.js [1421 bytes]
+|       |       |   +-- messages_pl.js [1826 bytes]
+|       |       |   +-- messages_pt_BR.js [6255 bytes]
+|       |       |   +-- messages_pt_PT.js [2024 bytes]
+|       |       |   +-- messages_ro.js [1770 bytes]
+|       |       |   +-- messages_ru.js [2276 bytes]
+|       |       |   +-- messages_sd.js [1667 bytes]
+|       |       |   +-- messages_si.js [1487 bytes]
+|       |       |   +-- messages_sk.js [1215 bytes]
+|       |       |   +-- messages_sl.js [1523 bytes]
+|       |       |   +-- messages_sr.js [1808 bytes]
+|       |       |   +-- messages_sr_lat.js [1430 bytes]
+|       |       |   +-- messages_sv.js [1400 bytes]
+|       |       |   +-- messages_th.js [2274 bytes]
+|       |       |   +-- messages_tj.js [2127 bytes]
+|       |       |   +-- messages_tr.js [1824 bytes]
+|       |       |   +-- messages_uk.js [2195 bytes]
+|       |       |   +-- messages_ur.js [1883 bytes]
+|       |       |   +-- messages_vi.js [1347 bytes]
+|       |       |   +-- messages_zh.js [1389 bytes]
+|       |       |   +-- messages_zh_TW.js [1363 bytes]
+|       |       |   +-- methods_de.js [735 bytes]
+|       |       |   +-- methods_es_CL.js [738 bytes]
+|       |       |   +-- methods_fi.js [688 bytes]
+|       |       |   +-- methods_nl.js [773 bytes]
+|       |       |   \-- methods_pt.js [570 bytes]
+|       |       +-- additional-methods.js [48082 bytes]
+|       |       \-- jquery.validate.min.js [40918 bytes]
+|       +-- magnific-popup\
+|       |   +-- dist\
+|       |   |   +-- jquery.magnific-popup.min.js [33878 bytes]
+|       |   |   \-- magnific-popup.css [6951 bytes]
+|       |   +-- animation.css [5346 bytes]
+|       |   \-- meg.init.js [3575 bytes]
+|       +-- moment\
+|       |   +-- locale\
+|       |   |   +-- af.js [2287 bytes]
+|       |   |   +-- ar.js [4813 bytes]
+|       |   |   +-- ar-dz.js [2114 bytes]
+|       |   |   +-- ar-kw.js [2095 bytes]
+|       |   |   +-- ar-ly.js [4497 bytes]
+|       |   |   +-- ar-ma.js [2097 bytes]
+|       |   |   +-- ar-sa.js [3106 bytes]
+|       |   |   +-- ar-tn.js [2098 bytes]
+|       |   |   +-- az.js [2969 bytes]
+|       |   |   +-- be.js [4958 bytes]
+|       |   |   +-- bg.js [2966 bytes]
+|       |   |   +-- bm.js [1881 bytes]
+|       |   |   +-- bn.js [3900 bytes]
+|       |   |   +-- bo.js [4709 bytes]
+|       |   |   +-- br.js [2959 bytes]
+|       |   |   +-- bs.js [4181 bytes]
+|       |   |   +-- ca.js [2993 bytes]
+|       |   |   +-- cs.js [5934 bytes]
+|       |   |   +-- cv.js [2476 bytes]
+|       |   |   +-- cy.js [2786 bytes]
+|       |   |   +-- da.js [1812 bytes]
+|       |   |   +-- de.js [2502 bytes]
+|       |   |   +-- de-at.js [2511 bytes]
+|       |   |   +-- de-ch.js [2502 bytes]
+|       |   |   +-- dv.js [2579 bytes]
+|       |   |   +-- el.js [3891 bytes]
+|       |   |   +-- en-au.js [2121 bytes]
+|       |   |   +-- en-ca.js [1972 bytes]
+|       |   |   +-- en-gb.js [2117 bytes]
+|       |   |   +-- en-ie.js [2116 bytes]
+|       |   |   +-- en-il.js [1941 bytes]
+|       |   |   +-- en-nz.js [2121 bytes]
+|       |   |   +-- eo.js [2190 bytes]
+|       |   |   +-- es.js [3425 bytes]
+|       |   |   +-- es-do.js [3440 bytes]
+|       |   |   +-- es-us.js [2666 bytes]
+|       |   |   +-- et.js [2716 bytes]
+|       |   |   +-- eu.js [2100 bytes]
+|       |   |   +-- fa.js [3288 bytes]
+|       |   |   +-- fi.js [3642 bytes]
+|       |   |   +-- fo.js [1871 bytes]
+|       |   |   +-- fr.js [2591 bytes]
+|       |   |   +-- fr-ca.js [2215 bytes]
+|       |   |   +-- fr-ch.js [2367 bytes]
+|       |   |   +-- fy.js [2398 bytes]
+|       |   |   +-- gd.js [2424 bytes]
+|       |   |   +-- gl.js [2414 bytes]
+|       |   |   +-- gom-latn.js [3869 bytes]
+|       |   |   +-- gu.js [4177 bytes]
+|       |   |   +-- he.js [3151 bytes]
+|       |   |   +-- hi.js [4009 bytes]
+|       |   |   +-- hr.js [4387 bytes]
+|       |   |   +-- hu.js [3717 bytes]
+|       |   |   +-- hy-am.js [3287 bytes]
+|       |   |   +-- id.js [2394 bytes]
+|       |   |   +-- is.js [4194 bytes]
+|       |   |   +-- it.js [2070 bytes]
+|       |   |   +-- ja.js [2463 bytes]
+|       |   |   +-- jv.js [2459 bytes]
+|       |   |   +-- ka.js [3817 bytes]
+|       |   |   +-- kk.js [2665 bytes]
+|       |   |   +-- km.js [3464 bytes]
+|       |   |   +-- kn.js [4298 bytes]
+|       |   |   +-- ko.js [2282 bytes]
+|       |   |   +-- ky.js [2686 bytes]
+|       |   |   +-- lb.js [4265 bytes]
+|       |   |   +-- lo.js [2750 bytes]
+|       |   |   +-- lt.js [4119 bytes]
+|       |   |   +-- lv.js [3579 bytes]
+|       |   |   +-- me.js [3575 bytes]
+|       |   |   +-- mi.js [2171 bytes]
+|       |   |   +-- mk.js [2986 bytes]
+|       |   |   +-- ml.js [3387 bytes]
+|       |   |   +-- mn.js [3476 bytes]
+|       |   |   +-- mr.js [6193 bytes]
+|       |   |   +-- ms.js [2407 bytes]
+|       |   |   +-- ms-my.js [2414 bytes]
+|       |   |   +-- mt.js [1844 bytes]
+|       |   |   +-- my.js [3119 bytes]
+|       |   |   +-- nb.js [1894 bytes]
+|       |   |   +-- ne.js [4089 bytes]
+|       |   |   +-- nl.js [3186 bytes]
+|       |   |   +-- nl-be.js [3193 bytes]
+|       |   |   +-- nn.js [1833 bytes]
+|       |   |   +-- pa-in.js [4214 bytes]
+|       |   |   +-- pl.js [4048 bytes]
+|       |   |   +-- pt.js [2073 bytes]
+|       |   |   +-- pt-br.js [1947 bytes]
+|       |   |   +-- ro.js [2259 bytes]
+|       |   |   +-- ru.js [7907 bytes]
+|       |   |   +-- sd.js [2262 bytes]
+|       |   |   +-- se.js [2002 bytes]
+|       |   |   +-- si.js [2827 bytes]
+|       |   |   +-- sk.js [5000 bytes]
+|       |   |   +-- sl.js [5781 bytes]
+|       |   |   +-- sq.js [2046 bytes]
+|       |   |   +-- sr.js [3556 bytes]
+|       |   |   +-- sr-cyrl.js [4033 bytes]
+|       |   |   +-- ss.js [2653 bytes]
+|       |   |   +-- sv.js [2163 bytes]
+|       |   |   +-- sw.js [1810 bytes]
+|       |   |   +-- ta.js [4818 bytes]
+|       |   |   +-- te.js [3472 bytes]
+|       |   |   +-- tet.js [2118 bytes]
+|       |   |   +-- tg.js [3456 bytes]
+|       |   |   +-- th.js [2817 bytes]
+|       |   |   +-- tlh.js [3844 bytes]
+|       |   |   +-- tl-ph.js [1900 bytes]
+|       |   |   +-- tr.js [2547 bytes]
+|       |   |   +-- tzl.js [3210 bytes]
+|       |   |   +-- tzm.js [2480 bytes]
+|       |   |   +-- tzm-latn.js [1846 bytes]
+|       |   |   +-- ug-cn.js [3924 bytes]
+|       |   |   +-- uk.js [5568 bytes]
+|       |   |   +-- ur.js [2263 bytes]
+|       |   |   +-- uz.js [2066 bytes]
+|       |   |   +-- uz-latn.js [1796 bytes]
+|       |   |   +-- vi.js [2425 bytes]
+|       |   |   +-- x-pseudo.js [2422 bytes]
+|       |   |   +-- yo.js [2049 bytes]
+|       |   |   +-- zh-cn.js [3276 bytes]
+|       |   |   +-- zh-hk.js [3007 bytes]
+|       |   |   \-- zh-tw.js [3012 bytes]
+|       |   +-- min\
+|       |   |   +-- locales.min.js [375301 bytes]
+|       |   |   +-- moment.min.js [83659 bytes]
+|       |   |   \-- moment-with-locales.min.js [458861 bytes]
+|       |   +-- ender.js [40 bytes]
+|       |   +-- moment.js [131066 bytes]
+|       |   \-- package.js [241 bytes]
+|       +-- perfect-scrollbar\
+|       |   \-- dist\
+|       |       +-- css\
+|       |       |   \-- perfect-scrollbar.min.css [4629 bytes]
+|       |       +-- js\
+|       |       |   +-- perfect-scrollbar.jquery.min.js [45807 bytes]
+|       |       |   \-- perfect-scrollbar.min.js [45199 bytes]
+|       |       +-- perfect-scrollbar.common.js [34706 bytes]
+|       |       +-- perfect-scrollbar.esm.js [34689 bytes]
+|       |       +-- perfect-scrollbar.jquery.min.js [61966 bytes]
+|       |       \-- perfect-scrollbar.min.js [29690 bytes]
+|       +-- popper.js\
+|       |   \-- dist\
+|       |       +-- esm\
+|       |       |   +-- popper.min.js [29542 bytes]
+|       |       |   \-- popper-utils.min.js [14124 bytes]
+|       |       +-- umd\
+|       |       |   +-- popper.min.js [36382 bytes]
+|       |       |   \-- popper-utils.min.js [15754 bytes]
+|       |       +-- popper.min.js [26724 bytes]
+|       |       \-- popper-utils.min.js [13243 bytes]
+|       +-- quill\
+|       |   \-- dist\
+|       |       +-- quill.bubble.css [25273 bytes]
+|       |       +-- quill.core.css [9020 bytes]
+|       |       +-- quill.core.js [418626 bytes]
+|       |       +-- quill.min.js [421205 bytes]
+|       |       \-- quill.snow.css [24743 bytes]
+|       +-- select2\
+|       |   \-- dist\
+|       |       +-- css\
+|       |       |   \-- select2.min.css [15180 bytes]
+|       |       \-- js\
+|       |           +-- i18n\
+|       |           |   +-- af.js [1256 bytes]
+|       |           |   +-- ar.js [1224 bytes]
+|       |           |   +-- az.js [1017 bytes]
+|       |           |   +-- bg.js [1297 bytes]
+|       |           |   +-- bs.js [1468 bytes]
+|       |           |   +-- build.txt [1682 bytes]
+|       |           |   +-- ca.js [1309 bytes]
+|       |           |   +-- cs.js [1939 bytes]
+|       |           |   +-- da.js [1183 bytes]
+|       |           |   +-- de.js [1267 bytes]
+|       |           |   +-- dsb.js [1496 bytes]
+|       |           |   +-- el.js [1556 bytes]
+|       |           |   +-- en.js [1237 bytes]
+|       |           |   +-- es.js [1325 bytes]
+|       |           |   +-- et.js [1181 bytes]
+|       |           |   +-- eu.js [1357 bytes]
+|       |           |   +-- fa.js [1400 bytes]
+|       |           |   +-- fi.js [1138 bytes]
+|       |           |   +-- fr.js [1325 bytes]
+|       |           |   +-- gl.js [1305 bytes]
+|       |           |   +-- he.js [1479 bytes]
+|       |           |   +-- hi.js [1528 bytes]
+|       |           |   +-- hr.js [1324 bytes]
+|       |           |   +-- hsb.js [1497 bytes]
+|       |           |   +-- hu.js [1158 bytes]
+|       |           |   +-- hy.js [1401 bytes]
+|       |           |   +-- id.js [1108 bytes]
+|       |           |   +-- is.js [1143 bytes]
+|       |           |   +-- it.js [1302 bytes]
+|       |           |   +-- ja.js [1240 bytes]
+|       |           |   +-- km.js [1461 bytes]
+|       |           |   +-- ko.js [1250 bytes]
+|       |           |   +-- lt.js [1413 bytes]
+|       |           |   +-- lv.js [1302 bytes]
+|       |           |   +-- mk.js [1370 bytes]
+|       |           |   +-- ms.js [1147 bytes]
+|       |           |   +-- nb.js [1114 bytes]
+|       |           |   +-- nl.js [1329 bytes]
+|       |           |   +-- pl.js [1387 bytes]
+|       |           |   +-- ps.js [1431 bytes]
+|       |           |   +-- pt.js [1277 bytes]
+|       |           |   +-- pt-BR.js [1271 bytes]
+|       |           |   +-- ro.js [1323 bytes]
+|       |           |   +-- ru (2).js [1660 bytes]
+|       |           |   +-- ru.js [1660 bytes]
+|       |           |   +-- sk (2).js [1941 bytes]
+|       |           |   +-- sk.js [1941 bytes]
+|       |           |   +-- sl.js [1337 bytes]
+|       |           |   +-- sr.js [1466 bytes]
+|       |           |   +-- sr-Cyrl.js [1595 bytes]
+|       |           |   +-- sv.js [1182 bytes]
+|       |           |   +-- th.js [1444 bytes]
+|       |           |   +-- tk.js [1169 bytes]
+|       |           |   +-- tr.js [1167 bytes]
+|       |           |   +-- uk.js [1731 bytes]
+|       |           |   +-- vi.js [1169 bytes]
+|       |           |   +-- zh-CN.js [1165 bytes]
+|       |           |   \-- zh-TW.js [1070 bytes]
+|       |           +-- select2.full.min.js [155023 bytes]
+|       |           \-- select2.min.js [138789 bytes]
+|       \-- toastr\
+|           +-- build\
+|           |   +-- toastr.min.css [6454 bytes]
+|           |   \-- toastr.min.js [9566 bytes]
+|           +-- toastr.js [14476 bytes]
+|           \-- toastr-icon.png [25510 bytes]
++-- css\
+|   +-- components\
+|   |   +-- admin-account-services.css [8492 bytes]
+|   |   +-- admin-backend.css [12030 bytes]
+|   |   +-- admin-castlesiege.css [1514 bytes]
+|   |   +-- admin-character-services.css [7958 bytes]
+|   |   +-- admin-commerce-core.css [47779 bytes]
+|   |   +-- admin-configuration.css [14352 bytes]
+|   |   +-- admin-currencies.css [8801 bytes]
+|   |   +-- admin-gaming.css [9253 bytes]
+|   |   +-- admin-inline.css [3800 bytes]
+|   |   +-- admin-languages.css [5170 bytes]
+|   |   +-- admin-lottery.css [458 bytes]
+|   |   +-- admin-menu.css [6669 bytes]
+|   |   +-- admin-modules.css [6269 bytes]
+|   |   +-- admin-module-workspace.css [18762 bytes]
+|   |   +-- admin-news.css [8346 bytes]
+|   |   +-- admin-overview.css [8196 bytes]
+|   |   +-- admin-overview-registration.css [273 bytes]
+|   |   +-- admin-palette.css [8737 bytes]
+|   |   +-- admin-players.css [12013 bytes]
+|   |   +-- admin-server-mode.css [17667 bytes]
+|   |   +-- admin-supporttickets.css [2143 bytes]
+|   |   +-- admin-vipshop.css [13323 bytes]
+|   |   +-- admin-website.css [12019 bytes]
+|   |   +-- admin-zenda-editor.css [22220 bytes]
+|   |   +-- error.css [429 bytes]
+|   |   \-- shared.css [2038 bytes]
+|   +-- icons\
+|   |   +-- font-awesome\
+|   |   |   +-- css\
+|   |   |   |   +-- fa-brands.css [686 bytes]
+|   |   |   |   +-- fa-brands.min.css [644 bytes]
+|   |   |   |   +-- fa-regular.css [705 bytes]
+|   |   |   |   +-- fa-regular.min.css [662 bytes]
+|   |   |   |   +-- fa-solid.css [698 bytes]
+|   |   |   |   +-- fa-solid.min.css [654 bytes]
+|   |   |   |   +-- fontawesome.css [44475 bytes]
+|   |   |   |   +-- fontawesome.min.css [35624 bytes]
+|   |   |   |   +-- fontawesome-all.css [46024 bytes]
+|   |   |   |   \-- fontawesome-all.min.css [37025 bytes]
+|   |   |   +-- less\
+|   |   |   |   +-- _animated.less [297 bytes]
+|   |   |   |   +-- _bordered-pulled.less [422 bytes]
+|   |   |   |   +-- _core.less [291 bytes]
+|   |   |   |   +-- _fixed-width.less [119 bytes]
+|   |   |   |   +-- _icons.less [58874 bytes]
+|   |   |   |   +-- _larger.less [454 bytes]
+|   |   |   |   +-- _list.less [320 bytes]
+|   |   |   |   +-- _mixins.less [1264 bytes]
+|   |   |   |   +-- _rotated-flipped.less [711 bytes]
+|   |   |   |   +-- _screen-reader.less [118 bytes]
+|   |   |   |   +-- _stacked.less [478 bytes]
+|   |   |   |   +-- _variables.less [24839 bytes]
+|   |   |   |   +-- fa-brands.less [754 bytes]
+|   |   |   |   +-- fa-regular.less [773 bytes]
+|   |   |   |   +-- fa-solid.less [766 bytes]
+|   |   |   |   \-- fontawesome.less [499 bytes]
+|   |   |   +-- scss\
+|   |   |   |   +-- _animated.scss [300 bytes]
+|   |   |   |   +-- _bordered-pulled.scss [451 bytes]
+|   |   |   |   +-- _core.scss [292 bytes]
+|   |   |   |   +-- _fixed-width.scss [120 bytes]
+|   |   |   |   +-- _icons.scss [71966 bytes]
+|   |   |   |   +-- _larger.scss [396 bytes]
+|   |   |   |   +-- _list.scss [328 bytes]
+|   |   |   |   +-- _mixins.scss [1293 bytes]
+|   |   |   |   +-- _rotated-flipped.scss [779 bytes]
+|   |   |   |   +-- _screen-reader.scss [134 bytes]
+|   |   |   |   +-- _stacked.scss [492 bytes]
+|   |   |   |   +-- _variables.scss [23211 bytes]
+|   |   |   |   +-- fa-brands.scss [760 bytes]
+|   |   |   |   +-- fa-regular.scss [779 bytes]
+|   |   |   |   +-- fa-solid.scss [772 bytes]
+|   |   |   |   \-- fontawesome.scss [427 bytes]
+|   |   |   \-- webfonts\
+|   |   |       +-- fa-brands-400.eot [98940 bytes]
+|   |   |       +-- fa-brands-400.svg [509444 bytes]
+|   |   |       +-- fa-brands-400.ttf [98704 bytes]
+|   |   |       +-- fa-brands-400.woff [63904 bytes]
+|   |   |       +-- fa-brands-400.woff2 [54684 bytes]
+|   |   |       +-- fa-regular-400.eot [30788 bytes]
+|   |   |       +-- fa-regular-400.svg [103936 bytes]
+|   |   |       +-- fa-regular-400.ttf [30560 bytes]
+|   |   |       +-- fa-regular-400.woff [14672 bytes]
+|   |   |       +-- fa-regular-400.woff2 [12224 bytes]
+|   |   |       +-- fa-solid-900.eot [115152 bytes]
+|   |   |       +-- fa-solid-900.svg [420250 bytes]
+|   |   |       +-- fa-solid-900.ttf [114932 bytes]
+|   |   |       +-- fa-solid-900.woff [55484 bytes]
+|   |   |       \-- fa-solid-900.woff2 [44004 bytes]
+|   |   +-- material-design-iconic-font\
+|   |   |   +-- css\
+|   |   |   |   +-- material-design-iconic-font.css [85336 bytes]
+|   |   |   |   +-- material-design-iconic-font.min.css [70853 bytes]
+|   |   |   |   \-- materialdesignicons.min.css [77559 bytes]
+|   |   |   \-- fonts\
+|   |   |       +-- Material-Design-Iconic-Font.eot [42495 bytes]
+|   |   |       +-- Material-Design-Iconic-Font.svg [238287 bytes]
+|   |   |       +-- Material-Design-Iconic-Font.ttf [99212 bytes]
+|   |   |       +-- Material-Design-Iconic-Font.woff [50312 bytes]
+|   |   |       +-- Material-Design-Iconic-Font.woff2 [38384 bytes]
+|   |   |       +-- materialdesignicons-webfont.eot [261608 bytes]
+|   |   |       +-- materialdesignicons-webfont.svg [1980246 bytes]
+|   |   |       +-- materialdesignicons-webfont.ttf [261388 bytes]
+|   |   |       +-- materialdesignicons-webfont.woff [129588 bytes]
+|   |   |       \-- materialdesignicons-webfont.woff2 [99736 bytes]
+|   |   +-- themify-icons\
+|   |   |   +-- fonts\
+|   |   |   |   +-- themify.eot [78748 bytes]
+|   |   |   |   +-- themify.svg [234269 bytes]
+|   |   |   |   +-- themify.ttf [78584 bytes]
+|   |   |   |   \-- themify.woff [56108 bytes]
+|   |   |   +-- ie7\
+|   |   |   |   +-- ie7.css [35491 bytes]
+|   |   |   |   \-- ie7.js [13068 bytes]
+|   |   |   +-- themify-icons.css [16423 bytes]
+|   |   |   \-- themify-icons.less [16956 bytes]
+|   |   \-- weather-icons\
+|   |       +-- css\
+|   |       |   +-- weather-icons.css [31646 bytes]
+|   |       |   +-- weather-icons.min.css [23132 bytes]
+|   |       |   +-- weather-icons-core.css [1723 bytes]
+|   |       |   +-- weather-icons-variables.css [0 bytes]
+|   |       |   +-- weather-icons-wind.css [145206 bytes]
+|   |       |   \-- weather-icons-wind.min.css [145206 bytes]
+|   |       +-- fonts\
+|   |       |   +-- weathericons-regular-webfont.eot [99774 bytes]
+|   |       |   +-- weathericons-regular-webfont.svg [184969 bytes]
+|   |       |   +-- weathericons-regular-webfont.ttf [99564 bytes]
+|   |       |   +-- weathericons-regular-webfont.woff [56468 bytes]
+|   |       |   \-- weathericons-regular-webfont.woff2 [44720 bytes]
+|   |       +-- less\
+|   |       |   +-- css\
+|   |       |   |   +-- variables-beaufort.css [0 bytes]
+|   |       |   |   +-- variables-day.css [0 bytes]
+|   |       |   |   +-- variables-direction.css [0 bytes]
+|   |       |   |   +-- variables-misc.css [0 bytes]
+|   |       |   |   +-- variables-moon.css [0 bytes]
+|   |       |   |   +-- variables-neutral.css [0 bytes]
+|   |       |   |   +-- variables-night.css [0 bytes]
+|   |       |   |   +-- variables-time.css [0 bytes]
+|   |       |   |   \-- variables-wind-names.css [0 bytes]
+|   |       |   +-- icon-classes\
+|   |       |   |   +-- classes-beaufort.less [733 bytes]
+|   |       |   |   +-- classes-day.less [1303 bytes]
+|   |       |   |   +-- classes-direction.less [465 bytes]
+|   |       |   |   +-- classes-misc.less [1011 bytes]
+|   |       |   |   +-- classes-moon.less [3931 bytes]
+|   |       |   |   +-- classes-moon-aliases.less [1476 bytes]
+|   |       |   |   +-- classes-neutral.less [1707 bytes]
+|   |       |   |   +-- classes-night.less [2573 bytes]
+|   |       |   |   +-- classes-time.less [461 bytes]
+|   |       |   |   +-- classes-wind.less [329 bytes]
+|   |       |   |   +-- classes-wind-aliases.less [1483 bytes]
+|   |       |   |   \-- classes-wind-degrees.less [30271 bytes]
+|   |       |   +-- icon-variables\
+|   |       |   |   +-- variables-beaufort.less [353 bytes]
+|   |       |   |   +-- variables-day.less [625 bytes]
+|   |       |   |   +-- variables-direction.less [224 bytes]
+|   |       |   |   +-- variables-misc.less [482 bytes]
+|   |       |   |   +-- variables-moon.less [1909 bytes]
+|   |       |   |   +-- variables-neutral.less [813 bytes]
+|   |       |   |   +-- variables-night.less [1242 bytes]
+|   |       |   |   +-- variables-time.less [218 bytes]
+|   |       |   |   \-- variables-wind-names.less [455 bytes]
+|   |       |   +-- mappings\
+|   |       |   |   +-- wi-forecast-io.less [1143 bytes]
+|   |       |   |   +-- wi-owm.less [19256 bytes]
+|   |       |   |   +-- wi-wmo4680.less [6535 bytes]
+|   |       |   |   \-- wi-yahoo.less [2949 bytes]
+|   |       |   +-- weather-icons.less [1147 bytes]
+|   |       |   +-- weather-icons.min.less [1146 bytes]
+|   |       |   +-- weather-icons-classes.less [398 bytes]
+|   |       |   +-- weather-icons-core.less [2034 bytes]
+|   |       |   +-- weather-icons-variables.less [381 bytes]
+|   |       |   +-- weather-icons-wind.less [228 bytes]
+|   |       |   \-- weather-icons-wind.min.less [228 bytes]
+|   |       \-- sass\
+|   |           +-- icon-classes\
+|   |           |   +-- classes-beaufort.scss [786 bytes]
+|   |           |   +-- classes-day.scss [1408 bytes]
+|   |           |   +-- classes-direction.scss [498 bytes]
+|   |           |   +-- classes-misc.scss [1104 bytes]
+|   |           |   +-- classes-moon.scss [4156 bytes]
+|   |           |   +-- classes-moon-aliases.scss [1589 bytes]
+|   |           |   +-- classes-neutral.scss [1868 bytes]
+|   |           |   +-- classes-night.scss [2750 bytes]
+|   |           |   +-- classes-time.scss [510 bytes]
+|   |           |   +-- classes-wind.scss [322 bytes]
+|   |           |   +-- classes-wind-aliases.scss [1931 bytes]
+|   |           |   \-- classes-wind-degrees.scss [41881 bytes]
+|   |           +-- icon-variables\
+|   |           |   +-- variables-beaufort.scss [354 bytes]
+|   |           |   +-- variables-day.scss [626 bytes]
+|   |           |   +-- variables-direction.scss [225 bytes]
+|   |           |   +-- variables-misc.scss [483 bytes]
+|   |           |   +-- variables-moon.scss [1910 bytes]
+|   |           |   +-- variables-neutral.scss [814 bytes]
+|   |           |   +-- variables-night.scss [1243 bytes]
+|   |           |   +-- variables-time.scss [219 bytes]
+|   |           |   \-- variables-wind-names.scss [456 bytes]
+|   |           +-- mappings\
+|   |           |   +-- wi-forecast-io.scss [944 bytes]
+|   |           |   +-- wi-owm.scss [11832 bytes]
+|   |           |   +-- wi-wmo4680.scss [5107 bytes]
+|   |           |   \-- wi-yahoo.scss [3048 bytes]
+|   |           +-- weather-icons.min.scss [1147 bytes]
+|   |           +-- weather-icons.scss [1147 bytes]
+|   |           +-- weather-icons-classes.scss [398 bytes]
+|   |           +-- weather-icons-core.scss [1895 bytes]
+|   |           +-- weather-icons-variables.scss [380 bytes]
+|   |           +-- weather-icons-wind.min.scss [229 bytes]
+|   |           \-- weather-icons-wind.scss [229 bytes]
+|   +-- plugins\
+|   |   +-- metisMenu\
+|   |   |   +-- metisMenu.css [1005 bytes]
+|   |   |   \-- metisMenu.min.css [586 bytes]
+|   |   +-- dataTables.bootstrap.css [4946 bytes]
+|   |   +-- morris.css [433 bytes]
+|   |   +-- social-buttons.css [12943 bytes]
+|   |   \-- timeline.css [3423 bytes]
+|   +-- vendor\
+|   |   +-- fontawesome\
+|   |   |   +-- css\
+|   |   |   |   \-- all.min.css [102025 bytes]
+|   |   |   +-- webfonts\
+|   |   |   |   +-- fa-brands-400.ttf [187208 bytes]
+|   |   |   |   +-- fa-brands-400.woff2 [108020 bytes]
+|   |   |   |   +-- fa-regular-400.ttf [63952 bytes]
+|   |   |   |   +-- fa-regular-400.woff2 [24948 bytes]
+|   |   |   |   +-- fa-solid-900.ttf [394628 bytes]
+|   |   |   |   +-- fa-solid-900.woff2 [150124 bytes]
+|   |   |   |   +-- fa-v4compatibility.ttf [10172 bytes]
+|   |   |   |   \-- fa-v4compatibility.woff2 [4564 bytes]
+|   |   |   \-- LICENSE.txt [7427 bytes]
+|   |   \-- nunito\
+|   |       +-- fonts.css [1220 bytes]
+|   |       +-- pe1mMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp5F5bxqqtQ1yiU4G1ilXs1Ug.ttf [33108 bytes]
+|   |       +-- pe1mMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp5F5bxqqtQ1yiU4GCC5Xs1Ug.ttf [33180 bytes]
+|   |       +-- pe1mMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp5F5bxqqtQ1yiU4GiClXs1Ug.ttf [33092 bytes]
+|   |       +-- pe1mMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp5F5bxqqtQ1yiU4GMS5Xs1Ug.ttf [33116 bytes]
+|   |       \-- pe1mMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp5F5bxqqtQ1yiU4GVi5Xs1Ug.ttf [33148 bytes]
+|   +-- bootstrap.css [132546 bytes]
+|   +-- bootstrap.min.css [109528 bytes]
+|   +-- index.php [0 bytes]
+|   +-- sb-admin-2.css [5483 bytes]
+|   +-- style.css [288881 bytes]
+|   +-- style.min.css [201660 bytes]
+|   \-- webengine.css [2013 bytes]
++-- fonts\
+|   +-- glyphicons-halflings-regular.eot [20335 bytes]
+|   +-- glyphicons-halflings-regular.svg [62927 bytes]
+|   +-- glyphicons-halflings-regular.ttf [41280 bytes]
+|   +-- glyphicons-halflings-regular.woff [23320 bytes]
+|   \-- index.php [0 bytes]
++-- img\
+|   +-- index.php [0 bytes]
+|   \-- logo.jpg [18739 bytes]
++-- inc\
+|   +-- .htaccess [13 bytes]
+|   +-- account-services-workspace.php [5872 bytes]
+|   +-- actions.php [1388 bytes]
+|   +-- asset-options.php [560 bytes]
+|   +-- autodraft.php [12700 bytes]
+|   +-- backend-api.php [3938 bytes]
+|   +-- character-market-settings.php [2153 bytes]
+|   +-- check.php [2356 bytes]
+|   +-- configuration.php [33566 bytes]
+|   +-- functions.php [6294 bytes]
+|   +-- lottery.php [13247 bytes]
+|   +-- module-config.php [11131 bytes]
+|   +-- module-workspace.php [13408 bytes]
+|   +-- navigation.php [14288 bytes]
+|   +-- news-ui.php [1362 bytes]
+|   +-- omnidragon.php [7769 bytes]
+|   +-- player-balances.php [8893 bytes]
+|   +-- player-editor.php [13811 bytes]
+|   +-- player-manager.php [5538 bytes]
+|   +-- player-services.php [14179 bytes]
+|   +-- player-workspace.php [18226 bytes]
+|   +-- public-site-settings.php [9301 bytes]
+|   +-- ranking-hall-settings.php [2037 bytes]
+|   +-- ranking-settings.php [3288 bytes]
+|   +-- scripts.php [4392 bytes]
+|   +-- security.php [2335 bytes]
+|   +-- server-mode.php [73147 bytes]
+|   +-- skill-tree-settings.php [5788 bytes]
+|   +-- stylesheets.php [3737 bytes]
+|   +-- support-tickets-view.php [10343 bytes]
+|   +-- unlock.php [1165 bytes]
+|   +-- vipshop.paymentwall.php [4878 bytes]
+|   +-- vipshop.stripe.php [2849 bytes]
+|   +-- vipshop.tebex.php [6279 bytes]
+|   +-- vipshop.xsolla.php [23326 bytes]
+|   +-- vipshop-products.php [9573 bytes]
+|   +-- vipshop-workspace.php [29445 bytes]
+|   \-- zenda-editor.php [4486 bytes]
++-- js\
+|   +-- pages\
+|   |   +-- calendar\
+|   |   |   \-- cal-init.js [4953 bytes]
+|   |   +-- chart\
+|   |   |   +-- chart-init.js [1903 bytes]
+|   |   |   \-- chart-page-init.js [3277 bytes]
+|   |   +-- dashboards\
+|   |   |   \-- dashboard1.js [2919 bytes]
+|   |   +-- maps\
+|   |   |   \-- map-google.init.js [7530 bytes]
+|   |   +-- mask\
+|   |   |   \-- mask.init.js [1124 bytes]
+|   |   \-- sparkline\
+|   |       \-- jquery.charts-sparkline.js [6467 bytes]
+|   +-- plugins\
+|   |   +-- dataTables\
+|   |   |   +-- dataTables.bootstrap.js [9369 bytes]
+|   |   |   \-- jquery.dataTables.js [409595 bytes]
+|   |   +-- flot\
+|   |   |   +-- excanvas.min.js [19415 bytes]
+|   |   |   +-- flot-data.js [38371 bytes]
+|   |   |   +-- jquery.flot.js [106797 bytes]
+|   |   |   +-- jquery.flot.pie.js [21839 bytes]
+|   |   |   +-- jquery.flot.resize.js [2503 bytes]
+|   |   |   \-- jquery.flot.tooltip.min.js [3930 bytes]
+|   |   +-- metisMenu\
+|   |   |   +-- metisMenu.js [2246 bytes]
+|   |   |   \-- metisMenu.min.js [1254 bytes]
+|   |   \-- morris\
+|   |       +-- morris.js [66047 bytes]
+|   |       +-- morris.min.js [35652 bytes]
+|   |       +-- morris-data.js [2532 bytes]
+|   |       \-- raphael.min.js [92872 bytes]
+|   +-- admincp.js [2531 bytes]
+|   +-- app-style-switcher.js [3675 bytes]
+|   +-- backend.js [4492 bytes]
+|   +-- bootstrap.js [60681 bytes]
+|   +-- bootstrap.min.js [31819 bytes]
+|   +-- castlesiege-rewards.js [4151 bytes]
+|   +-- character-services.js [1336 bytes]
+|   +-- ckeditor.js [628143 bytes]
+|   +-- commerce-catalog.js [46399 bytes]
+|   +-- commerce-recipes.js [66503 bytes]
+|   +-- configuration.js [5175 bytes]
+|   +-- configuration-commerce.js [7228 bytes]
+|   +-- currencies.js [1595 bytes]
+|   +-- custom.js [4410 bytes]
+|   +-- custom.min.js [4354 bytes]
+|   +-- giftcodes.js [467 bytes]
+|   +-- index.php [0 bytes]
+|   +-- jquery.ui.touch-punch-improved.js [6041 bytes]
+|   +-- jquery-1.11.0.js [96380 bytes]
+|   +-- jquery-ui.min.js [438182 bytes]
+|   +-- languages.js [1343 bytes]
+|   +-- lottery.js [2638 bytes]
+|   +-- menu-workspace.js [2713 bytes]
+|   +-- module-workspace.js [5602 bytes]
+|   +-- news.js [738 bytes]
+|   +-- player-manager.js [2141 bytes]
+|   +-- public-content.js [3151 bytes]
+|   +-- sb-admin-2.js [879 bytes]
+|   +-- server-mode.js [4503 bytes]
+|   +-- sidebarmenu.js [1763 bytes]
+|   +-- style-data.js [2156 bytes]
+|   +-- vip-config.js [1553 bytes]
+|   +-- vipshop-orders.js [3209 bytes]
+|   +-- vipshop-workspace.js [6320 bytes]
+|   +-- waves.js [6645 bytes]
+|   +-- xsolla-settings.js [3796 bytes]
+|   \-- zenda-editor.js [147147 bytes]
++-- modules\
+|   +-- commerce_core\
+|   |   +-- feature\
+|   |   |   +-- launcher.php [1888 bytes]
+|   |   |   \-- products.php [77927 bytes]
+|   |   +-- bulk.php [1296 bytes]
+|   |   +-- catalog-preview.php [901 bytes]
+|   |   +-- diagnostics.php [6146 bytes]
+|   |   +-- easy-setup.php [5938 bytes]
+|   |   +-- feature.php [5059 bytes]
+|   |   +-- modules.php [1060 bytes]
+|   |   +-- profiles.php [11925 bytes]
+|   |   +-- warnings.php [11560 bytes]
+|   |   +-- webshop.php [71167 bytes]
+|   |   \-- workspace.php [124194 bytes]
+|   +-- mconfig\
+|   |   +-- addstats.php [5660 bytes]
+|   |   +-- buyzen.php [2759 bytes]
+|   |   +-- castlesiege.php [28372 bytes]
+|   |   +-- clearpk.php [3325 bytes]
+|   |   +-- clearskilltree.php [50 bytes]
+|   |   +-- contact.php [1957 bytes]
+|   |   +-- downloads.php [5877 bytes]
+|   |   +-- email.php [3560 bytes]
+|   |   +-- forgotpassword.php [1574 bytes]
+|   |   +-- halloffame.php [181 bytes]
+|   |   +-- hallofhonor.php [183 bytes]
+|   |   +-- login.php [3520 bytes]
+|   |   +-- myaccount.php [3584 bytes]
+|   |   +-- myemail.php [1916 bytes]
+|   |   +-- mypassword.php [2372 bytes]
+|   |   +-- newrankings.php [3731 bytes]
+|   |   +-- news.php [2890 bytes]
+|   |   +-- profiles.php [2243 bytes]
+|   |   +-- rankings.php [42 bytes]
+|   |   +-- register.php [4216 bytes]
+|   |   +-- reset.php [9006 bytes]
+|   |   +-- resetstats.php [3332 bytes]
+|   |   +-- unstick.php [3327 bytes]
+|   |   \-- vote.php [4328 bytes]
+|   +-- .htaccess [13 bytes]
+|   +-- accountinfo.php [123 bytes]
+|   +-- accountservices.php [78 bytes]
+|   +-- accountsfromip.php [117 bytes]
+|   +-- addnews.php [4009 bytes]
+|   +-- addnewstranslation.php [3503 bytes]
+|   +-- admincp_access.php [2848 bytes]
+|   +-- backend.php [36484 bytes]
+|   +-- backend_commerce.php [528 bytes]
+|   +-- banaccount.php [118 bytes]
+|   +-- blockedips.php [123 bytes]
+|   +-- cachemanager.php [5500 bytes]
+|   +-- character.php [96 bytes]
+|   +-- commerce_core.php [9586 bytes]
+|   +-- connection_settings.php [7917 bytes]
+|   +-- control_center.php [413 bytes]
+|   +-- creditsconfigs.php [14141 bytes]
+|   +-- creditsmanager.php [121 bytes]
+|   +-- cronmanager.php [8468 bytes]
+|   +-- discordlink.php [6983 bytes]
+|   +-- editcharacter.php [126 bytes]
+|   +-- editnews.php [4857 bytes]
+|   +-- editnewstranslation.php [3198 bytes]
+|   +-- emaildelivery.php [852 bytes]
+|   +-- events.php [6164 bytes]
+|   +-- giftcodes.php [8334 bytes]
+|   +-- grandreset.php [306 bytes]
+|   +-- guilds.php [2580 bytes]
+|   +-- home.php [14488 bytes]
+|   +-- lottery.php [5374 bytes]
+|   +-- managenews.php [7386 bytes]
+|   +-- marketchar.php [178 bytes]
+|   +-- modules_manager.php [1939 bytes]
+|   +-- navbar.php [113 bytes]
+|   +-- newrankings_manager.php [16211 bytes]
+|   +-- newregistrations.php [2258 bytes]
+|   +-- newssettings.php [371 bytes]
+|   +-- onlineaccounts.php [121 bytes]
+|   +-- phrases.php [10502 bytes]
+|   +-- players.php [1346 bytes]
+|   +-- plugin_install.php [1542 bytes]
+|   +-- plugins.php [3276 bytes]
+|   +-- publiccontent.php [509 bytes]
+|   +-- rankings_manager.php [50 bytes]
+|   +-- searchaccount.php [123 bytes]
+|   +-- searchban.php [119 bytes]
+|   +-- searchcharacter.php [125 bytes]
+|   +-- socialshares.php [8252 bytes]
+|   +-- supporttickets.php [4881 bytes]
+|   +-- topvotes.php [1782 bytes]
+|   +-- usercp.php [108 bytes]
+|   +-- vipconfigs.php [6811 bytes]
+|   +-- vipshop.php [11929 bytes]
+|   +-- voteshop.php [16879 bytes]
+|   +-- webshop.php [676 bytes]
+|   +-- website_branding.php [7176 bytes]
+|   \-- website_settings.php [15717 bytes]
++-- src\
+|   \-- scss\
+|       +-- bootstrap\
+|       |   +-- forms\
+|       |   |   +-- _floating-labels.scss [1709 bytes]
+|       |   |   +-- _form-check.scss [3853 bytes]
+|       |   |   +-- _form-control.scss [7073 bytes]
+|       |   |   +-- _form-range.scss [2826 bytes]
+|       |   |   +-- _form-select.scss [2124 bytes]
+|       |   |   +-- _form-text.scss [219 bytes]
+|       |   |   +-- _input-group.scss [3397 bytes]
+|       |   |   +-- _labels.scss [1142 bytes]
+|       |   |   \-- _validation.scss [529 bytes]
+|       |   +-- helpers\
+|       |   |   +-- _clearfix.scss [37 bytes]
+|       |   |   +-- _colored-links.scss [366 bytes]
+|       |   |   +-- _position.scss [501 bytes]
+|       |   |   +-- _ratio.scss [379 bytes]
+|       |   |   +-- _stretched-link.scss [223 bytes]
+|       |   |   +-- _text-truncation.scss [73 bytes]
+|       |   |   \-- _visually-hidden.scss [117 bytes]
+|       |   +-- mixins\
+|       |   |   +-- _alert.scss [192 bytes]
+|       |   |   +-- _border-radius.scss [1951 bytes]
+|       |   |   +-- _box-shadow.scss [398 bytes]
+|       |   |   +-- _breakpoints.scss [4515 bytes]
+|       |   |   +-- _buttons.scss [4018 bytes]
+|       |   |   +-- _caret.scss [1411 bytes]
+|       |   |   +-- _clearfix.scss [147 bytes]
+|       |   |   +-- _container.scss [265 bytes]
+|       |   |   +-- _deprecate.scss [623 bytes]
+|       |   |   +-- _forms.scss [3386 bytes]
+|       |   |   +-- _gradients.scss [1978 bytes]
+|       |   |   +-- _grid.scss [3969 bytes]
+|       |   |   +-- _image.scss [394 bytes]
+|       |   |   +-- _list-group.scss [439 bytes]
+|       |   |   +-- _lists.scss [168 bytes]
+|       |   |   +-- _pagination.scss [671 bytes]
+|       |   |   +-- _reset-text.scss [495 bytes]
+|       |   |   +-- _resize.scss [202 bytes]
+|       |   |   +-- _table-variants.scss [980 bytes]
+|       |   |   +-- _text-truncate.scss [168 bytes]
+|       |   |   +-- _transition.scss [689 bytes]
+|       |   |   +-- _utilities.scss [2398 bytes]
+|       |   |   \-- _visually-hidden.scss [869 bytes]
+|       |   +-- utilities\
+|       |   |   \-- _api.scss [1705 bytes]
+|       |   +-- vendor\
+|       |   |   \-- _rfs.scss [9118 bytes]
+|       |   +-- _accordion.scss [2694 bytes]
+|       |   +-- _alert.scss [1412 bytes]
+|       |   +-- _badge.scss [624 bytes]
+|       |   +-- _breadcrumb.scss [991 bytes]
+|       |   +-- _button-group.scss [2976 bytes]
+|       |   +-- _buttons.scss [2217 bytes]
+|       |   +-- _card.scss [4750 bytes]
+|       |   +-- _carousel.scss [5474 bytes]
+|       |   +-- _close.scss [1134 bytes]
+|       |   +-- _containers.scss [1196 bytes]
+|       |   +-- _dropdown.scss [5554 bytes]
+|       |   +-- _forms.scss [256 bytes]
+|       |   +-- _functions.scss [8472 bytes]
+|       |   +-- _grid.scss [285 bytes]
+|       |   +-- _helpers.scss [218 bytes]
+|       |   +-- _images.scss [1156 bytes]
+|       |   +-- _list-group.scss [4184 bytes]
+|       |   +-- _mixins.scss [841 bytes]
+|       |   +-- _modal.scss [6042 bytes]
+|       |   +-- _nav.scss [2382 bytes]
+|       |   +-- _navbar.scss [6509 bytes]
+|       |   +-- _pagination.scss [1708 bytes]
+|       |   +-- _popover.scss [5262 bytes]
+|       |   +-- _progress.scss [1104 bytes]
+|       |   +-- _reboot.scss [12929 bytes]
+|       |   +-- _root.scss [597 bytes]
+|       |   +-- _spinners.scss [1335 bytes]
+|       |   +-- _tables.scss [4178 bytes]
+|       |   +-- _toasts.scss [1161 bytes]
+|       |   +-- _tooltip.scss [2624 bytes]
+|       |   +-- _transitions.scss [239 bytes]
+|       |   +-- _type.scss [1342 bytes]
+|       |   +-- _utilities.scss [13201 bytes]
+|       |   +-- _variables.scss [50365 bytes]
+|       |   +-- bootstrap.scss [1022 bytes]
+|       |   +-- bootstrap-grid.scss [1339 bytes]
+|       |   +-- bootstrap-reboot.scss [699 bytes]
+|       |   \-- bootstrap-utilities.scss [370 bytes]
+|       +-- core\
+|       |   +-- animation\
+|       |   |   \-- animation.scss [71764 bytes]
+|       |   +-- breadcrumb\
+|       |   |   \-- breadcrumb.scss [424 bytes]
+|       |   +-- buttons\
+|       |   |   \-- buttons.scss [2268 bytes]
+|       |   +-- extra\
+|       |   |   \-- extra.scss [5274 bytes]
+|       |   +-- layout\
+|       |   |   \-- layout.scss [3676 bytes]
+|       |   +-- loader\
+|       |   |   \-- spinner.scss [915 bytes]
+|       |   +-- perfect-scrollbar\
+|       |   |   \-- perfect-scrollbar.scss [5965 bytes]
+|       |   +-- scafholdings\
+|       |   |   \-- scafholding.scss [7163 bytes]
+|       |   +-- sidebar\
+|       |   |   \-- sidebar.scss [3956 bytes]
+|       |   +-- tables\
+|       |   |   \-- table-pages.scss [651 bytes]
+|       |   +-- topbar\
+|       |   |   +-- header.scss [3212 bytes]
+|       |   |   \-- notify.scss [1509 bytes]
+|       |   +-- wave-effects\
+|       |   |   \-- wave-effects.scss [2711 bytes]
+|       |   \-- core.scss [512 bytes]
+|       +-- mixins\
+|       |   \-- padding-margin.scss [885 bytes]
+|       +-- pages\
+|       |   \-- dashboards\
+|       |       \-- dashboard1.scss [562 bytes]
+|       +-- theme-colors\
+|       |   \-- theme-colors.scss [483 bytes]
+|       +-- widgets\
+|       |   +-- chat-widgets.scss [1332 bytes]
+|       |   +-- comments.scss [489 bytes]
+|       |   +-- feeds.scss [479 bytes]
+|       |   +-- gal-card.scss [2447 bytes]
+|       |   +-- profile.scss [415 bytes]
+|       |   +-- steamline.scss [1339 bytes]
+|       |   +-- task.scss [844 bytes]
+|       |   \-- widgets.scss [204 bytes]
+|       +-- _landingpage.scss [2088 bytes]
+|       +-- components.scss [157 bytes]
+|       +-- custom.scss [152 bytes]
+|       +-- pages.scss [39 bytes]
+|       +-- responsive.scss [1098 bytes]
+|       +-- style.scss [826 bytes]
+|       \-- variable.scss [6516 bytes]
++-- views\
+|   \-- control-center.php [2950 bytes]
++-- .htaccess [506 bytes]
++-- assets.json [5794 bytes]
++-- favicon.ico [1150 bytes]
++-- index.php [9734 bytes]
++-- mod [12872 bytes]
+\-- styles.php [455 bytes]
+
+Summary: 209 subdirectories; 1229 files; 29370625 total file bytes.
+
+ADMINCP INTERFACE TREE - NAVBAR, CATEGORIES AND BUTTONS
+====================================================
+Project: Incremental OmniDragon Project
+Scope: source-inspected interface map; not a live browser/session snapshot.
+Visibility depends on role, installed controllers, selected page and configuration.
+Static button inventory below does not execute PHP, query databases or call HTTP.
+Routes are relative to admincp/. Query parameters and legacy route IDs remain compatible.
+
+OmniDragon Control Center / AdminCP shell
++-- Header / branding
+|   +-- Site brand + OmniDragon Control Center -> default overview
+|   +-- Current staff role: Owner / Administrator / Moderator
+|   +-- View website -> website root (new tab, noopener)
+|   \-- Lock [POST admincp_lock; CSRF protected]
++-- Primary horizontal navbar [role and installed-file filtered]
+|   +-- Control Center -> ?module=control_center [native]
+|   +-- Overview -> default home [legacy operational dashboard]
+|   +-- News -> ?module=managenews
+|   +-- Player manager -> ?module=players
+|   +-- Website -> first permitted Website destination
+|   +-- OmniDragon Family -> first permitted Family destination
+|   +-- Architecture -> first permitted Architecture destination
+|   +-- Tickets -> ?module=supporttickets
+|   \-- Installed extension links [owner only; validated module IDs]
++-- Contextual category navigation [shown only for active category]
+|   +-- Website
+|   |   +-- Website settings -> website_settings
+|   |   +-- Navigation -> navbar
+|   |   \-- Account Panel -> usercp
+|   +-- OmniDragon Family / Module tools
+|   |   +-- OmniDragon Family -> modules_manager
+|   |   +-- Account Services -> accountservices
+|   |   \-- Character Services -> character
+|   +-- Architecture / Backend modules
+|   |   +-- Omniversal SDK -> backend
+|   |   +-- Commerce -> backend_commerce
+|   |   +-- Staff -> admincp_access
+|   |   +-- Database -> connection_settings
+|   |   +-- Cache -> cachemanager
+|   |   +-- Tasks -> cronmanager
+|   |   +-- Language -> phrases
+|   |   +-- Currencies -> creditsconfigs
+|   |   +-- VIP -> vipconfigs
+|   |   \-- Email Delivery -> emaildelivery
+|   \-- Community Rewards modules [contextual, not separate global dropdown]
+|       +-- Rewards -> voteshop
+|       +-- Sharing -> socialshares
+|       \-- Discord -> discordlink
++-- SDK / architecture workspace tabs -> ?module=backend&tab=<id>
+|   +-- Data & mappings -> omniversal
+|   +-- Compatibility mappings -> server-mode
+|   +-- Database diagnostics -> compatibility [explicit protected inspection]
+|   +-- Connections -> database
+|   +-- Architecture & status -> overview
+|   +-- API policy -> api
+|   \-- Member availability -> modules
++-- Native Control Center landing
+|   +-- Role-filtered installed workspace cards
+|   |   +-- Control Center [native]
+|   |   +-- Legacy overview / Omniversal SDK / Commerce
+|   |   +-- OmniDragon Family / Player manager / News
+|   |   \-- Website / Support / Staff access
+|   \-- Open <workspace name> [navigation links, not mutation buttons]
++-- Family directory / editor controls
+|   +-- All family members [category filter button]
+|   +-- Category filter buttons [catalog groups listed below]
+|   +-- Search family members [search input]
+|   \-- Feature editor links and controller-owned save actions
++-- Shared page tools [page-dependent]
+|   +-- Find a setting [search input]
+|   \-- Show help [toggle button]
+\-- Locked administration
+    +-- Account [read-only input]
+    +-- Password [password input]
+    \-- Unlock administration [POST admincp_confirm; CSRF / password verification]
+
+Compatibility and role notes
+----------------------------
+- The navbar is horizontal; the sidebar configuration is grouped into compact links.
+- News edit/translation/settings routes select News, rather than all becoming global links.
+- Account detail and character edit routes are hidden detail routes within Player manager.
+- commerce_core and modules_manager&config=commerce_core map to backend_commerce.
+- Family directory entries are legacy feature editors, not proof of registered Family lifecycle.
+- Staff roles and owner status follow AdminPolicy; not every item is visible to every user.
+- Dynamic labels, row actions and provider-specific controls need authorized runtime data.
+
+FAMILY CATEGORY TREE [catalog declarations; availability filtered at runtime]
+-------------------------------------------------------------------------
++-- Website
+|   +-- Downloads -> modules_manager&config=downloads
+|   +-- Public content -> modules_manager&config=publiccontent
+|   +-- Public profiles -> modules_manager&config=profiles
+|   +-- Rankings -> modules_manager&config=rankings
+|   +-- Hall of Fame -> modules_manager&config=halloffame
+|   +-- Hall of Honor -> modules_manager&config=hallofhonor
++-- Game services
+|   +-- Castle Siege -> modules_manager&config=castlesiege
+|   +-- Guilds -> modules_manager&config=guilds
+|   +-- Character market -> modules_manager&config=marketchar
+|   +-- Events -> modules_manager&config=events
++-- Community
+|   +-- Community Rewards -> modules_manager&config=voteshop
+|   +-- Gift Codes -> modules_manager&config=giftcodes
+|   +-- Lottery -> modules_manager&config=lottery
+|   +-- Social Sharing -> modules_manager&config=socialshares
+|   +-- Discord linking -> modules_manager&config=discordlink
++-- Commerce
+|   +-- VIP Store -> modules_manager&config=vipshop
++-- OmniDragon Family
+|   +-- Commerce operations -> modules_manager&config=commerce_core
+\-- Extensions [additional eligible installed mconfig controllers]
+
+SOURCE BUTTON / ACTION-LINK / LOCAL HEADING INVENTORY
+---------------------------------------------------
+Grouped by source file. Labels are literal source extracts, not an executed DOM.
+[dynamic] means embedded PHP/JS or row data affects the label. Conditional controls
+may not appear together. Third-party assets and generated file contents are excluded.
+
++-- inc\account-services-workspace.php
+|   +-- HEADING: Account Services [line 35]
+|   +-- HEADING: Account service overview [line 45]
+|   +-- HEADING: '.admincfg_escape($card[0]).' [dynamic] [line 50]
++-- inc\actions.php
+|   +-- BUTTON: '.admincp_e($label).' [dynamic] [line 28]
++-- inc\autodraft.php
+|   +-- HEADING: Universal website draft [line 78]
+|   +-- BUTTON: AutoConfigure universal draft {name=autodraft_action} [line 104]
+|   +-- BUTTON: '.$label.' {name=autodraft_action} [dynamic] [line 110]
+|   +-- BUTTON: Import commerce database contract into draft {name=autodraft_action} [line 111]
+|   +-- BUTTON: Check & activate {name=autodraft_action} [line 111]
+|   +-- BUTTON: enabled() || empty($stored['server_files']) ? ' disabled' : '').'>Roll back to preserved legacy configuration {name=autodraft_action} [dynamic] [line 111]
++-- inc\backend-api.php
+|   +-- HEADING: Four responsibilities. One architecture. [line 21]
+|   +-- HEADING: '.$e($title).' [dynamic] [line 29]
+|   +-- ACTION LINK: Open '.$e($title).' [dynamic] [line 29]
+|   +-- HEADING: Commerce family migration [line 31]
+|   +-- ACTION LINK: Open Commerce operations [line 32]
++-- inc\configuration.php
+|   +-- HEADING: '.admincfg_escape($title).' [dynamic] [line 143]
+|   +-- BUTTON: Search [line 145]
+|   +-- HEADING: Results for '.admincfg_escape($term).' (up to '.$limit.') [dynamic] [line 168]
+|   +-- ACTION LINK: Account information [line 176]
+|   +-- ACTION LINK: Edit character {name=.rawurlencode($username))).} [line 177]
+|   +-- ACTION LINK: Add menu entry [line 258]
+|   +-- BUTTON: Expand all [line 275]
+|   +-- BUTTON: '.($new?'Add entry':'Save entry').' {name=action} [dynamic] [line 300]
+|   +-- BUTTON: Remove entry {name=action} [line 301]
++-- inc\lottery.php
+|   +-- HEADING: Lottery [line 5]
+|   +-- BUTTON: Remove reward [line 14]
+|   +-- BUTTON: Add reward [line 19]
+|   +-- BUTTON: Remove prize [line 19]
+|   +-- HEADING: Player participation [line 22]
+|   +-- BUTTON: Save availability [line 22]
+|   +-- HEADING: [dynamic] [line 24]
+|   +-- BUTTON: Add prize group [line 35]
+|   +-- BUTTON: Save lottery [line 36]
+|   +-- ACTION LINK: ">Create another [line 36]
+|   +-- HEADING: Lotteries and history [line 41]
+|   +-- ACTION LINK: ">History [line 43]
+|   +-- ACTION LINK: ">Edit [line 44]
+|   +-- HEADING: History · [dynamic] [line 51]
+|   +-- HEADING: Participants [line 52]
+|   +-- HEADING: Winners and claims [line 53]
+|   +-- BUTTON: Save message [line 53]
+|   +-- HEADING: Audit log [line 54]
+|   +-- FORM ACTION: enabled -> lottery
+|   +-- FORM ACTION: Draw winners now -> lottery
+|   +-- FORM ACTION: Delete lottery -> lottery
++-- inc\module-workspace.php
+|   +-- HEADING: '.admincfg_escape($item['title']).' [dynamic] [line 90]
+|   +-- HEADING: '.admincfg_escape($item['title']).' settings [dynamic] [line 99]
+|   +-- BUTTON: Show help [line 99]
+|   +-- HEADING: OmniDragon Family [line 107]
+|   +-- BUTTON: All family members [line 108]
+|   +-- BUTTON: '.admincfg_escape($group).' [dynamic] [line 109]
++-- inc\navigation.php
+|   +-- BUTTON: Lock {name=admincp_lock} [line 65]
++-- inc\news-ui.php
+|   +-- HEADING: '.admincp_e($title).' [dynamic] [line 12]
++-- inc\omnidragon.php
+|   +-- HEADING: One coordinator. Clear boundaries. [line 22]
+|   +-- HEADING: Architecture responsibilities [line 28]
+|   +-- HEADING: SDK gateways [line 40]
+|   +-- HEADING: Control boundaries [line 45]
+|   +-- HEADING: OmniDragon Family [line 49]
+|   +-- ACTION LINK: Manage family availability [line 54]
+|   +-- HEADING: Operational workspaces [line 55]
++-- inc\player-balances.php
+|   +-- HEADING: Adjust configured currency [line 15]
+|   +-- BUTTON: Apply adjustment {name=credits_adjust} [line 72]
+|   +-- HEADING: Recent currency transactions [line 74]
++-- inc\player-editor.php
+|   +-- HEADING: '.admincp_e($tab==='character'?($name!==''?$name:'Select a character'):$account).' [dynamic] [line 30]
+|   +-- BUTTON: Open [line 33]
+|   +-- HEADING: '.admincp_e($title).' [dynamic] [line 80]
+|   +-- HEADING: Account characters [line 84]
+|   +-- BUTTON: '.admincp_e($label).' {name=player_save} [dynamic] [line 100]
++-- inc\player-services.php
+|   +-- HEADING: Character Services [line 86]
+|   +-- HEADING: Panel availability [line 91]
+|   +-- BUTTON: Save character settings {name=save_character} [line 108]
++-- inc\player-workspace.php
+|   +-- HEADING: Player manager [line 49]
+|   +-- BUTTON: Search [line 100]
+|   +-- ACTION LINK: Clear [line 100]
+|   +-- HEADING: '.admincp_e($title).' [dynamic] [line 107]
+|   +-- ACTION LINK: $result['page']-1])).'">Previous [dynamic] [line 139]
+|   +-- ACTION LINK: $result['page']+1])).'">Next [dynamic] [line 140]
+|   +-- BUTTON: '.admincp_e($label).' [dynamic] [line 183]
+|   +-- HEADING: Account bans [line 187]
+|   +-- BUTTON: Ban account [line 197]
+|   +-- HEADING: Website IP blocks [line 201]
+|   +-- BUTTON: Block IP [line 201]
++-- inc\public-site-settings.php
+|   +-- HEADING: Public content & footer [line 20]
+|   +-- HEADING: Homepage essentials [line 21]
+|   +-- BUTTON: Move up [line 26]
+|   +-- BUTTON: Move down [line 26]
+|   +-- HEADING: A clear destination for every player [line 29]
+|   +-- BUTTON: Add row [line 77]
+|   +-- BUTTON: Save public content {name=public_content_submit} [line 79]
++-- inc\ranking-hall-settings.php
+|   +-- HEADING: '.admincfg_escape($hallSettingsTitle).' [dynamic] [line 21]
+|   +-- BUTTON: Save settings {name=save_ranking_hall} [line 25]
++-- inc\server-mode.php
+|   +-- BUTTON: [icon-only / dynamic label] [line 116]
+|   +-- HEADING: Universal Database & CommerceCore Profile Inspector [line 213]
+|   +-- BUTTON: Install Kayito GUID Fix {name=server_mode_action} [line 233]
+|   +-- BUTTON: Restore to draft {name=server_mode_action} [line 361]
+|   +-- BUTTON: Discard unactivated draft changes {name=server_mode_action} [line 370]
+|   +-- BUTTON: Duplicate profile {name=server_mode_action} [line 372]
+|   +-- HEADING: Server Mode [line 427]
+|   +-- HEADING: Game profiles [line 428]
+|   +-- HEADING: Adapter behavior [line 448]
+|   +-- HEADING: '.admincfg_escape($profile['name']).' [dynamic] [line 451]
+|   +-- BUTTON: Use deployed adapter {name=server_mode_action} [line 451]
+|   +-- HEADING: Table & column mappings [line 454]
+|   +-- BUTTON: Restore all base mappings [line 454]
+|   +-- BUTTON: Save draft {name=server_mode_action} [line 461]
+|   +-- HEADING: Validate this saved draft [line 462]
+|   +-- BUTTON: Check database {name=server_mode_action} [line 462]
+|   +-- HEADING: Delete draft [line 466]
+|   +-- BUTTON: Delete draft {name=server_mode_action} [line 466]
+|   +-- BUTTON: Create manual draft {name=server_mode_action} [line 488]
+|   +-- HEADING: Custom Draft Creator [line 497]
+|   +-- BUTTON: Detect draft {name=server_mode_action} [line 499]
+|   +-- HEADING: Detected draft preview [line 578]
+|   +-- BUTTON: Save detected draft {name=server_mode_action} [line 664]
+|   +-- HEADING: '.($ok ? 'Database check passed' : 'Database check needs attention').' [dynamic] [line 672]
+|   +-- BUTTON: Activate checked profile {name=server_mode_action} [line 680]
++-- inc\skill-tree-settings.php
+|   +-- BUTTON: Save skill tree settings {name=save_skill_tree} [line 67]
++-- inc\support-tickets-view.php
+|   +-- HEADING: [dynamic] [line 16]
+|   +-- ACTION LINK: Settings [line 16]
+|   +-- HEADING: Team inbox [line 19]
+|   +-- ACTION LINK: " aria-label="Read ticket # [dynamic] "> [line 21]
+|   +-- BUTTON: Send reply {name=submit_admin_reply} [line 26]
+|   +-- HEADING: Ticket details [line 28]
+|   +-- HEADING: Manage ticket [line 29]
+|   +-- BUTTON: [dynamic] [line 29]
+|   +-- BUTTON: Delete ticket [line 29]
+|   +-- BUTTON: Save settings {name=submit_changes} [line 31]
++-- inc\unlock.php
+|   +-- HEADING: Confirm your password [line 4]
+|   +-- BUTTON: Unlock administration {name=admincp_confirm} [line 11]
++-- inc\vipshop.paymentwall.php
+|   +-- HEADING: Connection settings [line 2]
+|   +-- HEADING: Return and notification URLs [line 10]
+|   +-- HEADING: Webhook / pingback URL [line 17]
+|   +-- HEADING: Paymentwall project setup [line 18]
++-- inc\vipshop.stripe.php
+|   +-- HEADING: Webhook endpoint [line 9]
+|   +-- HEADING: Stripe setup [line 10]
++-- inc\vipshop.tebex.php
+|   +-- HEADING: Connection settings [line 13]
+|   +-- HEADING: Package mappings [line 26]
+|   +-- BUTTON: Remove [line 42]
+|   +-- BUTTON: Add package mapping [line 47]
++-- inc\vipshop.xsolla.php
+|   +-- HEADING: Checkout & environment [line 64]
+|   +-- HEADING: Project & credentials [line 77]
+|   +-- HEADING: How payment notifications work [line 88]
+|   +-- HEADING: Buyer market & return address [line 115]
+|   +-- HEADING: Package mappings [line 122]
+|   +-- BUTTON: Remove [line 148]
+|   +-- BUTTON: Add package mapping [line 154]
+|   +-- BUTTON: Save Xsolla settings {name=submit_xsolla_changes} [line 157]
+|   +-- HEADING: Payment activity & delivery [line 161]
+|   +-- HEADING: Latest Xsolla orders [line 167]
+|   +-- HEADING: Latest webhook events [line 194]
++-- inc\vipshop-workspace.php
+|   +-- HEADING: VIP Store [line 16]
+|   +-- ACTION LINK: Module settings [line 16]
+|   +-- HEADING: Store settings [line 24]
+|   +-- HEADING: Products & benefits [line 94]
+|   +-- HEADING: [dynamic] [line 105]
+|   +-- BUTTON: ">Add [dynamic] [line 119]
+|   +-- HEADING: PayPal [line 124]
+|   +-- HEADING: Credentials [line 131]
+|   +-- HEADING: Callback overrides [line 155]
+|   +-- HEADING: Current payment URLs [line 169]
+|   +-- HEADING: MercadoPago [line 171]
+|   +-- HEADING: Callback override [line 194]
+|   +-- HEADING: Tebex [line 205]
+|   +-- HEADING: Paymentwall [line 208]
+|   +-- HEADING: Stripe [line 211]
+|   +-- HEADING: Test payments [line 214]
+|   +-- BUTTON: Save all settings {name=submit_changes} [line 223]
+|   +-- HEADING: Xsolla Pay Station [line 225]
+|   +-- HEADING: Latest orders [line 228]
+|   +-- ACTION LINK: Inspect Xsolla [line 301]
+|   +-- BUTTON: Resend & mark paid {name=vipshop_resend} [line 314]
+|   +-- BUTTON: Reverse delivery {name=vipshop_refund} [line 324]
++-- inc\zenda-editor.php
+|   +-- HEADING: ZendaEditor Read-only preview [line 16]
+|   +-- ACTION LINK: Go to Legacy Player Manager [line 19]
+|   +-- BUTTON: Retry capability check [line 36]
+|   +-- BUTTON: Search [line 40]
+|   +-- BUTTON: Previous page [line 44]
+|   +-- BUTTON: Next page [line 44]
+|   +-- HEADING: No account selected [line 46]
+|   +-- BUTTON: Refresh account [line 54]
+|   +-- BUTTON: Retry read [line 55]
+|   +-- BUTTON: Save unavailable [line 56]
+|   +-- BUTTON: Inventory unavailable [line 57]
+|   +-- BUTTON: Backup unavailable [line 58]
++-- js\bootstrap.js
+|   +-- HEADING: [icon-only / dynamic label] [line 1586]
++-- js\bootstrap.min.js
+|   +-- HEADING: [icon-only / dynamic label] [line 6]
++-- js\commerce-catalog.js
+|   +-- BUTTON: Prev [line 231]
+|   +-- BUTTON: Next [line 239]
+|   +-- BUTTON: Move this member up [line 736]
+|   +-- BUTTON: Move this member down [line 737]
+|   +-- BUTTON: Remove this member [line 738]
++-- js\commerce-recipes.js
+|   +-- BUTTON: Pick Item [line 165]
+|   +-- BUTTON: [icon-only / dynamic label] [line 166]
++-- js\jquery-ui.min.js
+|   +-- BUTTON: " + this._get(t, "closeText") + " [dynamic] [line 5844]
+|   +-- BUTTON: " + a + " [dynamic] [line 5851]
+|   +-- BUTTON: [icon-only / dynamic label] [line 8357]
++-- js\pages\calendar\cal-init.js
+|   +-- BUTTON: Save [line 42]
++-- modules\addnews.php
+|   +-- BUTTON: Publish article {name=news_submit} [line 67]
++-- modules\addnewstranslation.php
+|   +-- BUTTON: Add News Translation {name=news_submit} [line 30]
++-- modules\admincp_access.php
+|   +-- HEADING: Administrator access [line 3]
+|   +-- BUTTON: Save administrator access {name=settings_submit} [line 26]
++-- modules\backend.php
+|   +-- HEADING: '.($moduleRoute === 'connection_settings' ? 'Connection settings' : 'OmniDragon Control Center').' [dynamic] [line 231]
+|   +-- ACTION LINK: API Health [line 235]
+|   +-- ACTION LINK: OpenAPI Docs [line 236]
+|   +-- ACTION LINK: '.$tabGroup.' '.$tabLabel.' [dynamic] [line 294]
+|   +-- HEADING: MSSQL Database Connection Settings [line 313]
+|   +-- BUTTON: Check connection and save {name=settings_submit} [line 351]
+|   +-- HEADING: API gateway [line 361]
+|   +-- BUTTON: Save API settings {name=save_backend_settings} [line 383]
+|   +-- HEADING: '.$group['title'].' [dynamic] [line 415]
+|   +-- BUTTON: '.($item['enabled'] ? 'Disable' : 'Enable').' [dynamic] [line 434]
+|   +-- HEADING: Database compatibility inspection [line 471]
+|   +-- BUTTON: Inspect configured databases [line 471]
++-- modules\cachemanager.php
+|   +-- HEADING: Cache Manager [line 15]
+|   +-- HEADING: Full Cache Renewal [line 52]
+|   +-- HEADING: Guild Profiles Cache: [line 95]
+|   +-- HEADING: Player Profiles Cache: [line 131]
+|   +-- FORM ACTION: Delete All Caches / Renew on Access -> cachemanager
+|   +-- FORM ACTION: Clear Data -> cachemanager
+|   +-- FORM ACTION: Delete Guild Profiles Cache -> cachemanager
+|   +-- FORM ACTION: Delete Player Profiles Cache -> cachemanager
++-- modules\commerce_core\bulk.php
+|   +-- BUTTON: Apply bulk action [line 9]
++-- modules\commerce_core\diagnostics.php
+|   +-- HEADING: Compatibility & write readiness [line 11]
+|   +-- BUTTON: Run full diagnostics [line 13]
+|   +-- ACTION LINK: Warnings & item creation checks [line 14]
++-- modules\commerce_core\easy-setup.php
+|   +-- HEADING: Configure Commerce Core [line 5]
+|   +-- BUTTON: Configure Commerce Core {name=setup_preview} [line 12]
+|   +-- BUTTON: Check without changes {name=setup_preview} [line 12]
++-- modules\commerce_core\feature.php
+|   +-- HEADING: ' . admincfg_escape($featureTitle) . ' [dynamic] [line 24]
+|   +-- BUTTON: ' . admincfg_escape($label) . ' [dynamic] [line 81]
++-- modules\commerce_core\feature\launcher.php
+|   +-- ACTION LINK: ' . ' Open ' . admincfg_escape($label) . ' [dynamic] [line 36]
++-- modules\commerce_core\feature\products.php
+|   +-- HEADING: Delete all configured catalog content [line 147]
+|   +-- BUTTON: Delete all listings, products & packages [line 156]
+|   +-- BUTTON: Filter [line 204]
+|   +-- ACTION LINK: ">Clear [line 205]
+|   +-- ACTION LINK: "> New product [line 207]
+|   +-- ACTION LINK: "> Edit [line 254]
+|   +-- ACTION LINK: "> Preview [line 257]
+|   +-- ACTION LINK: "> Create copy [line 260]
+|   +-- BUTTON: [dynamic] [line 271]
+|   +-- BUTTON: Delete [line 280]
+|   +-- HEADING: [dynamic] [line 304]
+|   +-- ACTION LINK: "> Cancel [line 314]
+|   +-- ACTION LINK: ">Cancel [line 482]
+|   +-- ACTION LINK: "> New package [line 577]
+|   +-- BUTTON: Add product [line 743]
+|   +-- BUTTON: Add custom item [line 746]
+|   +-- BUTTON: " title="Move this member up"> Move [dynamic] up {name=member_action} [line 817]
+|   +-- BUTTON: " title="Move this member down"> Move [dynamic] down {name=member_action} [line 820]
+|   +-- BUTTON: " title="Remove this member"> Remove [dynamic] {name=member_action} [line 823]
+|   +-- BUTTON: Remove [line 963]
++-- modules\commerce_core\modules.php
+|   +-- HEADING: Commerce modules [line 3]
+|   +-- BUTTON: Save '.admincfg_escape($label).' [dynamic] [line 7]
++-- modules\commerce_core\profiles.php
+|   +-- HEADING: Config Profiles · MU Online [line 12]
+|   +-- HEADING: Load Webshop Profile [line 20]
+|   +-- BUTTON: Load Webshop Profile [line 52]
+|   +-- HEADING: Load Workshop Profile [line 53]
+|   +-- BUTTON: Load Workshop Profile [line 63]
++-- modules\commerce_core\warnings.php
+|   +-- HEADING: Commerce Core component readiness [line 4]
+|   +-- HEADING: Warnings & item creation checks [line 10]
+|   +-- BUTTON: Check item serial generator [line 13]
+|   +-- BUTTON: Refresh diagnostics [line 15]
+|   +-- BUTTON: Auto-Approve & Register Detected Serial Allocator (1-Click) [line 31]
+|   +-- BUTTON: Install & Approve WZ_GetItemSerial in Database (1-Click) [line 38]
++-- modules\commerce_core\webshop.php
+|   +-- HEADING: [dynamic] [line 141]
+|   +-- HEADING: Revenue by Dynamic Currency [line 160]
+|   +-- HEADING: Webshop Module Availability [line 194]
+|   +-- BUTTON: Save Status [line 204]
+|   +-- HEADING: Global catalog & Webshop listings [line 211]
+|   +-- ACTION LINK: ">Manage Webshop listings [line 213]
+|   +-- HEADING: Webshop Categories [line 222]
+|   +-- BUTTON: [dynamic] [line 266]
+|   +-- HEADING: Create New Webshop Category [line 285]
+|   +-- BUTTON: Save Category [line 335]
+|   +-- HEADING: Catalog Items ? global Commerce Core catalog [line 357]
+|   +-- ACTION LINK: ">Manage global products [line 359]
+|   +-- HEADING: Custom Item Maker Workbench & Simulator [line 426]
+|   +-- BUTTON: Add Configured Item to Webshop Catalog [line 491]
+|   +-- HEADING: Packages ? global Commerce Core catalog [line 536]
+|   +-- ACTION LINK: ">Manage global packages [line 538]
+|   +-- HEADING: Webshop Orders Audit Log [line 550]
+|   +-- BUTTON: Filter [line 556]
+|   +-- HEADING: General & Display Settings [line 607]
+|   +-- HEADING: Payment Currencies [line 638]
+|   +-- ACTION LINK: ' . ' Manage currencies in Commerce Core [line 651]
+|   +-- HEADING: Vault Delivery & Anti-Fraud Safety Policies [line 675]
+|   +-- HEADING: Storewide Promotions & Discounts [line 692]
+|   +-- HEADING: Custom Item Maker Option Limits [line 706]
+|   +-- HEADING: Custom Maker Dynamic Pricing Formula Weights [line 727]
+|   +-- BUTTON: Save Webshop Settings & Maker Limits [line 747]
++-- modules\commerce_core\workspace.php
+|   +-- HEADING: Commerce operations [line 109]
+|   +-- HEADING: Format verification & subsystem switches [line 161]
+|   +-- ACTION LINK: Jump to Item Creation Checks above [line 278]
+|   +-- HEADING: Inspect first. Save a disabled draft. [line 292]
+|   +-- BUTTON: Auto-detect preview [line 303]
+|   +-- BUTTON: Auto-configure & save draft [line 313]
+|   +-- BUTTON: Load preset as draft [line 333]
+|   +-- BUTTON: Sync from Server Mode [line 336]
+|   +-- HEADING: Isolated Core tables [line 338]
+|   +-- BUTTON: Apply Core migrations [line 348]
+|   +-- HEADING: Media & Artwork [line 354]
+|   +-- BUTTON: Save media budget [line 360]
+|   +-- BUTTON: Normalize existing artwork [line 363]
+|   +-- HEADING: Catalog Versions [line 365]
+|   +-- ACTION LINK: Inspect ' . admincfg_escape($version['version_tag']) . ' [dynamic] [line 370]
+|   +-- BUTTON: Activate catalog version [line 376]
+|   +-- HEADING: Import Item Definitions (Item.txt / Item.xml) [line 378]
+|   +-- BUTTON: Import new catalog version [line 386]
+|   +-- HEADING: Catalog Items Preview & Editor' . $itemsBadge . ' [dynamic] [line 412]
+|   +-- BUTTON: [icon-only / dynamic label] [line 472]
+|   +-- BUTTON: Edit [line 484]
+|   +-- BUTTON: × [line 499]
+|   +-- BUTTON: Cancel [line 510]
+|   +-- BUTTON: Save item image [line 511]
+|   +-- BUTTON: Apply Selected Image [line 557]
+|   +-- BUTTON: Save Catalog Revision [line 585]
+|   +-- HEADING: Currency Mappings [line 589]
+|   +-- BUTTON: Auto-Detect & Configure Currencies [line 592]
+|   +-- ACTION LINK: Manage Credits Configurations [line 702]
+|   +-- BUTTON: Fast Delete [line 728]
+|   +-- BUTTON: Fast Delete Currency [line 748]
+|   +-- BUTTON: Save currency mappings [line 775]
+|   +-- BUTTON: Save raw currency JSON [line 790]
+|   +-- HEADING: Workshop Recipes [line 906]
+|   +-- ACTION LINK: [icon-only / dynamic label] [line 909]
+|   +-- BUTTON: Delete Selected ( 0 ) [line 939]
+|   +-- BUTTON: Delete Permanently [line 1026]
+|   +-- BUTTON: Delete Selected Recipes [line 1040]
+|   +-- BUTTON: All Categories (' . count($templates) . ') [dynamic] [line 1061]
+|   +-- BUTTON: ' . admincfg_escape($tcTitle) . ' [dynamic] [line 1063]
+|   +-- BUTTON: Select All Compatible (' . $compatibleCount . ') [dynamic] [line 1067]
+|   +-- BUTTON: Deselect All [line 1068]
+|   +-- BUTTON: Import Selected Recipes ( 0 ) [line 1135]
+|   +-- BUTTON: Filter Items [line 1155]
+|   +-- BUTTON: Close [line 1164]
+|   +-- HEADING: ' . ($isEditing ? 'Edit Recipe: ' . admincfg_escape($currentRecipe['name']) : 'Create Workshop Recipe') . ' [dynamic] [line 1171]
+|   +-- ACTION LINK: New Recipe [line 1175]
+|   +-- BUTTON: 1 Rules & Identity [line 1182]
+|   +-- BUTTON: 2 Item Ingredients ( 0 ) [line 1183]
+|   +-- BUTTON: 3 Currency Costs ( 0 ) [line 1184]
+|   +-- BUTTON: 4 Outputs & Rewards ( 0 ) [line 1185]
+|   +-- BUTTON: 5 Live Preview & Save [line 1186]
+|   +-- BUTTON: Add Ingredient [line 1331]
+|   +-- BUTTON: Add Currency Cost [line 1340]
+|   +-- BUTTON: Add Output [line 1349]
+|   +-- BUTTON: Re-sync GUI from JSON [line 1368]
+|   +-- BUTTON: Save Recipe [line 1374]
+|   +-- HEADING: Recent Core Transactions [line 1382]
+|   +-- HEADING: Transactional Outbox & Delivery Queue [line 1387]
+|   +-- BUTTON: Retry delivery [line 1393]
+|   +-- BUTTON: Compensate transaction [line 1397]
+|   +-- HEADING: Player Item Marketplace [line 1400]
+|   +-- BUTTON: Cancel listing & restore item [line 1433]
++-- modules\connection_settings.php
+|   +-- HEADING: Database connection [line 6]
+|   +-- BUTTON: Check connection and save {name=settings_submit} [line 54]
++-- modules\creditsconfigs.php
+|   +-- HEADING: Currencies [line 3]
+|   +-- ACTION LINK: Add currency [line 3]
+|   +-- HEADING: [dynamic] [line 67]
+|   +-- HEADING: 01 Currency details [line 71]
+|   +-- HEADING: 02 Balance mapping [line 77]
+|   +-- HEADING: 03 Account options [line 91]
+|   +-- BUTTON: _submit" value="1"> [dynamic] [line 97]
+|   +-- HEADING: Configured currencies [dynamic] [line 101]
+|   +-- ACTION LINK: " aria-label=" [dynamic] "> Edit [line 105]
+|   +-- HEADING: Add your first currency [line 111]
+|   +-- FORM ACTION: Delete currency -> creditsconfigs
++-- modules\cronmanager.php
+|   +-- HEADING: Automatic Tasks [line 3]
+|   +-- HEADING: Add task [line 60]
+|   +-- BUTTON: Add task {name=submit} [line 70]
+|   +-- HEADING: All tasks [line 71]
+|   +-- BUTTON: Save interval [line 88]
+|   +-- FORM ACTION: Enable all -> cronmanager
+|   +-- FORM ACTION: Pause all -> cronmanager
+|   +-- FORM ACTION: Mark all due -> cronmanager
+|   +-- FORM ACTION: Run now -> cronmanager
+|   +-- FORM ACTION: Delete -> cronmanager
++-- modules\discordlink.php
+|   +-- HEADING: Community Rewards — Discord linking [line 45]
+|   +-- HEADING: Discord application [line 47]
+|   +-- BUTTON: Save Discord settings {name=save_discord} [line 63]
++-- modules\editnews.php
+|   +-- BUTTON: Save changes {name=news_submit} [line 81]
++-- modules\editnewstranslation.php
+|   +-- BUTTON: Update News Translation {name=news_submit} [line 24]
++-- modules\emaildelivery.php
+|   +-- HEADING: Email Delivery [line 3]
+|   +-- HEADING: Sender & delivery settings [line 3]
++-- modules\events.php
+|   +-- HEADING: Events Calendar [line 1]
+|   +-- BUTTON: × [line 45]
+|   +-- BUTTON: Add time [line 45]
+|   +-- BUTTON: Remove [line 46]
+|   +-- HEADING: Events, invasions and bosses [line 58]
+|   +-- BUTTON: Add event [line 63]
+|   +-- BUTTON: Save calendar {name=save_events} [line 64]
++-- modules\giftcodes.php
+|   +-- HEADING: Gift Codes [line 7]
+|   +-- HEADING: Redemption availability [line 42]
+|   +-- BUTTON: Save {name=save_gift_status} [line 42]
+|   +-- HEADING: Create a gift code [line 43]
+|   +-- BUTTON: Create code {name=create_gift} [line 51]
+|   +-- HEADING: Latest codes [line 52]
+|   +-- BUTTON: '.((int)$gift['enabled']?'Disable':'Enable').' {name=toggle_gift} [dynamic] [line 55]
+|   +-- BUTTON: Confirm deletion {name=delete_gift} [line 56]
+|   +-- HEADING: Redemptions for code #'.$id.' [dynamic] [line 61]
++-- modules\grandreset.php
+|   +-- HEADING: Grand Reset [line 3]
+|   +-- ACTION LINK: Open character service settings [line 3]
++-- modules\guilds.php
+|   +-- HEADING: Guild panel [line 34]
+|   +-- BUTTON: Save guild settings {name=save_guilds} [line 37]
++-- modules\home.php
+|   +-- HEADING: Overview [line 99]
+|   +-- HEADING: [dynamic] [line 121]
+|   +-- HEADING: System details [line 156]
+|   +-- HEADING: Administrators [dynamic] [line 164]
++-- modules\managenews.php
+|   +-- ACTION LINK: "> Publish news [line 70]
+|   +-- HEADING: [dynamic] [line 82]
+|   +-- ACTION LINK: "> Edit article [line 86]
+|   +-- HEADING: Your news library starts here [line 105]
+|   +-- FORM ACTION: language -> managenews
+|   +-- FORM ACTION: Delete article -> managenews
+|   +-- FORM ACTION: Update news cache -> managenews
++-- modules\mconfig\addstats.php
+|   +-- HEADING: Add Stats Settings [line 15]
++-- modules\mconfig\buyzen.php
+|   +-- HEADING: Buy Zen Settings [line 15]
++-- modules\mconfig\castlesiege.php
+|   +-- BUTTON: Remove reward [line 94]
+|   +-- ACTION LINK: Previous [line 121]
+|   +-- ACTION LINK: Next [line 123]
+|   +-- HEADING: Integration status [line 127]
+|   +-- BUTTON: >Synchronize native state now [line 127]
+|   +-- HEADING: Result observer [line 129]
+|   +-- HEADING: Availability and server [line 138]
+|   +-- HEADING: Battle and registration schedule [line 146]
+|   +-- HEADING: Optional native phase calendar [line 161]
+|   +-- HEADING: Distinct winner rewards [line 172]
+|   +-- BUTTON: Add reward [line 175]
+|   +-- HEADING: Rules, benefits and messages [line 177]
+|   +-- BUTTON: Save Castle Siege settings [line 179]
+|   +-- HEADING: Native guild participants [line 181]
+|   +-- HEADING: Native in-game registrations [line 182]
+|   +-- HEADING: Website registration requests [line 184]
+|   +-- BUTTON: Save decision [line 184]
+|   +-- HEADING: Results and winner history [line 185]
+|   +-- HEADING: Administration history [line 186]
++-- modules\mconfig\clearpk.php
+|   +-- HEADING: Clear PK Settings [line 15]
++-- modules\mconfig\contact.php
+|   +-- HEADING: Contact Us Settings [line 15]
++-- modules\mconfig\downloads.php
+|   +-- HEADING: Download library [line 4]
+|   +-- HEADING: Page visibility [line 32]
+|   +-- BUTTON: Save settings {name=submit_changes} [line 37]
+|   +-- HEADING: Download links [line 38]
+|   +-- BUTTON: _submit" value="1"> [dynamic] [line 52]
+|   +-- HEADING: Add download [line 62]
+|   +-- FORM ACTION: Delete -> modules_manager&config=downloads
++-- modules\mconfig\email.php
+|   +-- HEADING: Email Settings [line 15]
++-- modules\mconfig\forgotpassword.php
+|   +-- HEADING: Forgot Password Settings [line 15]
++-- modules\mconfig\login.php
+|   +-- HEADING: Login Settings [line 15]
++-- modules\mconfig\myaccount.php
+|   +-- HEADING: My Account Settings [line 15]
+|   +-- HEADING: Account Dashboard Options [line 58]
+|   +-- HEADING: More Account Options [line 80]
++-- modules\mconfig\myemail.php
+|   +-- HEADING: Change Email Settings [line 15]
++-- modules\mconfig\mypassword.php
+|   +-- HEADING: Change Password Settings [line 15]
++-- modules\mconfig\newrankings.php
+|   +-- HEADING: Rankings Settings [line 29]
+|   +-- BUTTON: Save Changes {name=submit_changes} [line 56]
++-- modules\mconfig\news.php
+|   +-- HEADING: News Settings [line 15]
++-- modules\mconfig\profiles.php
+|   +-- HEADING: Profiles Settings [line 15]
++-- modules\mconfig\register.php
+|   +-- HEADING: Registration Settings [line 15]
++-- modules\mconfig\reset.php
+|   +-- HEADING: Reset Settings [line 15]
+|   +-- HEADING: General [line 115]
+|   +-- HEADING: Requirements [line 149]
+|   +-- HEADING: Reward [line 177]
++-- modules\mconfig\resetstats.php
+|   +-- HEADING: Reset Stats Settings [line 15]
++-- modules\mconfig\unstick.php
+|   +-- HEADING: Unstick Character Settings [line 15]
++-- modules\mconfig\vote.php
+|   +-- HEADING: Vote and reward settings [line 5]
+|   +-- BUTTON: Save settings {name=submit_changes} [line 32]
+|   +-- HEADING: Voting sites [line 33]
+|   +-- HEADING: Add voting site [line 38]
+|   +-- BUTTON: Add voting site {name=votesite_add_submit} [line 46]
+|   +-- FORM ACTION: Delete -> modules_manager&config=vote
++-- modules\newrankings_manager.php
+|   +-- HEADING: Rankings Manager [line 97]
+|   +-- HEADING: Automatic ranking updates [line 106]
+|   +-- ACTION LINK: Manage Automatic Tasks [line 117]
+|   +-- ACTION LINK: Edit [line 246]
+|   +-- FORM ACTION: Refresh rankings now -> rankings_manager
+|   +-- FORM ACTION: Enable automatic ranking updates -> rankings_manager
+|   +-- FORM ACTION: Toggle -> rankings_manager
+|   +-- FORM ACTION: Delete -> rankings_manager
++-- modules\newregistrations.php
+|   +-- HEADING: New registrations [line 3]
+|   +-- ACTION LINK: Account information [line 28]
++-- modules\phrases.php
+|   +-- HEADING: Language editor [line 33]
+|   +-- HEADING: [dynamic] translations [line 35]
+|   +-- BUTTON: Find phrases [line 36]
+|   +-- BUTTON: Save translations [line 43]
+|   +-- ACTION LINK: (string)($lp['page']-1)])); ?>">Previous [dynamic] [line 44]
+|   +-- ACTION LINK: (string)($lp['page']+1)])); ?>">Next [dynamic] [line 44]
++-- modules\players.php
+|   +-- HEADING: Legacy Player Manager [line 10]
+|   +-- ACTION LINK: Return to ZendaEditor [line 13]
++-- modules\plugin_install.php
+|   +-- HEADING: Import Plugin [line 15]
++-- modules\plugins.php
+|   +-- HEADING: Plugin Manager [line 15]
+|   +-- FORM ACTION: Disable -> plugins
+|   +-- FORM ACTION: Enable -> plugins
+|   +-- FORM ACTION: Uninstall -> plugins
++-- modules\socialshares.php
+|   +-- HEADING: Community Rewards — Social Sharing [line 44]
+|   +-- HEADING: [dynamic] [line 52]
+|   +-- BUTTON: Save prepared posts {name=save_social} [line 68]
++-- modules\topvotes.php
+|   +-- HEADING: Top voters [line 3]
++-- modules\vipconfigs.php
+|   +-- HEADING: VIP configuration [line 43]
+|   +-- HEADING: Membership mapping [line 46]
+|   +-- HEADING: 01 Database and table [line 50]
+|   +-- HEADING: 02 Membership columns [line 55]
+|   +-- BUTTON: Save VIP configuration {name=save_vip} [line 65]
+|   +-- HEADING: Used everywhere VIP changes [line 67]
+|   +-- HEADING: Current mapping [line 67]
++-- modules\voteshop.php
+|   +-- HEADING: Community Rewards [line 4]
+|   +-- HEADING: Voting Sites [line 140]
+|   +-- HEADING: VIP Rewards (base days = the cost you set applies to this duration) [line 164]
+|   +-- HEADING: Currency Rewards [line 187]
+|   +-- HEADING: Latest votes [line 222]
+|   +-- HEADING: Latest redemptions [line 258]
++-- modules\website_branding.php
+|   +-- HEADING: '.$brandText('title').' [dynamic] [line 42]
+|   +-- BUTTON: '.$brandText('preview').' {name=branding_action} [dynamic] [line 60]
+|   +-- BUTTON: '.$brandText('save').' {name=branding_action} [dynamic] [line 60]
+|   +-- ACTION LINK: '.$brandText('cancel').' [dynamic] [line 60]
+|   +-- BUTTON: '.$brandText('reset').' {name=branding_action} [dynamic] [line 61]
++-- modules\website_settings.php
+|   +-- HEADING: Website Settings [line 4]
+|   +-- HEADING: '.admincfg_escape($section[0]).' [dynamic] [line 89]
+|   +-- BUTTON: Save website settings {name=settings_submit} [line 91]
++-- views\control-center.php
+|   +-- HEADING: [dynamic] [line 9]
+|   +-- HEADING: Administration workspaces [line 14]
+|   +-- ACTION LINK: ">Open [dynamic] [line 22]
+|   +-- HEADING: Replacement boundaries [line 28]
+
+Inventory total: 521 unique-per-file literal headings, buttons and action links.
+Sources: admincp/index.php; inc/navigation.php; inc/backend-api.php; inc/module-workspace.php; ControlCenter/WorkspaceCatalog.php; scanned controller/view/JS markup.

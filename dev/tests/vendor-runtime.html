@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vendor checks pending</title>
+<link rel="stylesheet" href="../../templates/default/css/vendor/bootstrap-3.4.1.css"></head>
+<body><main class="container"><h1>Local vendor compatibility checks</h1><p id="results" role="status">Running…</p>
+<button id="tooltip" title="&lt;b&gt;Safe title&lt;/b&gt;&lt;a href=&quot;javascript:alert(1)&quot;&gt;link&lt;/a&gt;" data-html="true">Tooltip fixture</button>
+<div class="dropdown"><button id="dropdown" data-toggle="dropdown" aria-expanded="false">Dropdown fixture</button><ul class="dropdown-menu"><li><a href="#results">Fixture link</a></li></ul></div>
+<ul class="nav nav-tabs"><li class="active"><a href="#first" data-toggle="tab">First</a></li><li><a id="second-tab" href="#second" data-toggle="tab">Second</a></li></ul>
+<div class="tab-content"><div id="first" class="tab-pane active">First panel</div><div id="second" class="tab-pane">Second panel</div></div>
+</main>
+<script src="../../templates/default/js/vendor/jquery-3.7.1.min.js"></script>
+<script src="../../templates/default/js/vendor/bootstrap-3.4.1.min.js"></script>
+<script>
+$(function(){
+    var checks=0;
+    function check(ok,message){if(!ok)throw new Error(message);checks++;}
+    try{
+        check($.fn.jquery==='3.7.1','Expected jQuery version');
+        check($.fn.tooltip.Constructor.VERSION==='3.4.1','Expected Bootstrap version');
+        $('#dropdown').trigger('click');check($('.dropdown').hasClass('open'),'Dropdown opens');
+        $('#dropdown').trigger('click');check(!$('.dropdown').hasClass('open'),'Dropdown closes');
+        $('#second-tab').tab('show');check($('#second').hasClass('active')&&!$('#first').hasClass('active'),'Legacy tabs switch panels');
+        $('#tooltip').tooltip({animation:false}).tooltip('show');
+        check($('.tooltip-inner b').text()==='Safe title','Tooltip retains safe formatting');
+        check(!$('.tooltip-inner a').attr('href'),'Tooltip strips unsafe URLs');
+        $('#tooltip').tooltip('destroy');check($('.tooltip').length===0,'Tooltip cleanup works');
+        document.getElementById('results').textContent='PASS: '+checks+' local jQuery / Bootstrap checks. No network, accounts or payments.';
+        document.title='PASS: vendor compatibility';
+    }catch(error){document.getElementById('results').textContent='FAIL: '+error.message;document.title='FAIL: vendor compatibility';}
+});
+</script></body></html>

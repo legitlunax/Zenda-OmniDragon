@@ -1,0 +1,34 @@
+{
+  "notification_type": "order_canceled",
+  "items": [
+    {
+      "sku": "webengine_wcoin_1000",
+      "type": "virtual_good",
+      "quantity": 1,
+      "amount": "10.00",
+      "is_pre_order": false,
+      "promotions": []
+    }
+  ],
+  "order": {
+    "id": 100001,
+    "mode": "sandbox",
+    "currency_type": "real",
+    "currency": "USD",
+    "amount": "10.00",
+    "status": "paid",
+    "platform": "xsolla",
+    "comment": null,
+    "invoice_id": "200001",
+    "promotions": []
+  },
+  "user": {
+    "external_id": "fixtureuser",
+    "email": "fixture@example.com",
+    "country": "US"
+  },
+  "custom_parameters": {
+    "local_order_id": "fixture-order-0001"
+  }
+}
+

@@ -1,0 +1,80 @@
+[
+  {
+    "name": "The review stops reporting the live schema condition as unknown",
+    "file": "includes/commerce-core/Domain/Diagnostics/ApprovalReview.php",
+    "search": [
+      "                'id' => 'schema.diagnostic',",
+      "                'source' => 'live fact',",
+      "                'state' => null,"
+    ],
+    "replace": [
+      "                'id' => 'schema.diagnostic',",
+      "                'source' => 'live fact',",
+      "                'state' => true,"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "The live condition is reported as unknown"
+  },
+  {
+    "name": "The review stops saying that no persisted approval alone authorises a write",
+    "file": "includes/commerce-core/Domain/Diagnostics/ApprovalReview.php",
+    "search": [
+      "                'no_persisted_approval_authorises_a_write_alone' => true,"
+    ],
+    "replace": [
+      "                'no_persisted_approval_authorises_a_write_alone' => false,"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "no persisted approval authorises a write on its own"
+  },
+  {
+    "name": "The review starts calling the format evidence note an approval",
+    "file": "includes/commerce-core/Domain/Diagnostics/ApprovalReview.php",
+    "search": [
+      "                'surface' => 'settings.format_evidence',",
+      "                'kind' => 'operator note',",
+      "                'grants' => 'nothing',"
+    ],
+    "replace": [
+      "                'surface' => 'settings.format_evidence',",
+      "                'kind' => 'operator note',",
+      "                'grants' => 'the format approval',"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "The format evidence note grants nothing"
+  },
+  {
+    "name": "The review starts calling the historical generated registry an approval",
+    "file": "includes/commerce-core/Domain/Diagnostics/ApprovalReview.php",
+    "search": [
+      "                'surface' => 'Resources/serial-allocators-dynamic.php',",
+      "                'present' => true,",
+      "                'entries' => is_array($entries) ? count($entries) : 0,",
+      "                'grants' => 'nothing',"
+    ],
+    "replace": [
+      "                'surface' => 'Resources/serial-allocators-dynamic.php',",
+      "                'present' => true,",
+      "                'entries' => is_array($entries) ? count($entries) : 0,",
+      "                'grants' => 'the allocator contracts',"
+    ],
+    "test": "dev/tests/commerce-approvals.php",
+    "expect": "The historical generated registry grants nothing"
+  },
+  {
+    "name": "The generated registry becomes a trust boundary again",
+    "file": "includes/commerce-core/Bootstrap.php",
+    "search": [
+      "        // Runtime-generated heuristics are not deployment approval. Do not load",
+      "        // the historical dynamic registry or let it override reviewed contracts.",
+      "        return $contracts;"
+    ],
+    "replace": [
+      "        $generated=require __DIR__.'/Resources/serial-allocators-dynamic.php';",
+      "        if(is_array($generated))$contracts=array_replace($generated,$contracts);",
+      "        return $contracts;"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "Bootstrap loads exactly the reviewed registry, not generated approvals"
+  }
+]

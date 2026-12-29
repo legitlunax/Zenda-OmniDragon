@@ -1,0 +1,4032 @@
+{
+    "source": "User-designated MSPRO v17 Season 6 SQL Server catalog inspected read-only on 2026-10-16; no player rows, credentials, defaults or procedure definitions",
+    "catalog_only": true,
+    "tables": [
+        "AccountCharacter",
+        "AutoAddStats",
+        "CashLog",
+        "CashShopData",
+        "CashShopInventory",
+        "CashShopPeriodicItem",
+        "Character",
+        "CustomAttack",
+        "CustomGift",
+        "CustomNpcQuest",
+        "CustomQuest",
+        "DailyBonus",
+        "DefaultClassType",
+        "EventLeoTheHelper",
+        "EventSantaClaus",
+        "ExtWarehouse",
+        "FlagSystem",
+        "FortuneWheel",
+        "GameServerInfo",
+        "Gens_Duprian",
+        "Gens_Rank",
+        "Gens_Reward",
+        "Gens_Varnert",
+        "GremoryCase",
+        "Guild",
+        "GuildMember",
+        "HelperData",
+        "ItemLog",
+        "KillLog",
+        "LOG_CREDITOS",
+        "LockManager",
+        "LuckyCoin",
+        "LuckyItem",
+        "MEMB_INFO",
+        "MEMB_STAT",
+        "MK_Server",
+        "Marry",
+        "MasterSkillTree",
+        "MuCastle_DATA",
+        "MuCastle_MONEY_STATISTICS",
+        "MuCastle_NPC",
+        "MuCastle_REG_SIEGE",
+        "MuCastle_SIEGE_GUILDLIST",
+        "OptionData",
+        "QuestKillCount",
+        "QuestWorld",
+        "RankingBloodCastle",
+        "RankingChaosCastle",
+        "RankingDevilSquare",
+        "RankingDuel",
+        "RankingIllusionTemple",
+        "RankingKingGuild",
+        "RankingKingPlayer",
+        "RankingTvT",
+        "ResetSystem",
+        "T_CGuid",
+        "T_FriendList",
+        "T_FriendMail",
+        "T_FriendMain",
+        "T_PetItem_Info",
+        "T_WaitFriend",
+        "WZ_CW_INFO",
+        "WarehouseGuild",
+        "XTR_EventEnterCount",
+        "XTR_JewelStore",
+        "XTR_PenaltyData",
+        "XTR_PetInventory",
+        "XTR_PlayerDieLog",
+        "XTR_QuestInfo",
+        "ZeroPanel_Logs",
+        "ZeroPanel_Staff",
+        "warehouse"
+    ],
+    "columns": [
+        {
+            "schema_name": "dbo",
+            "table_name": "AccountCharacter",
+            "column_name": "ExtClass",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AccountCharacter",
+            "column_name": "ExtWarehouse",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AccountCharacter",
+            "column_name": "GameID1",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AccountCharacter",
+            "column_name": "GameID10",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AccountCharacter",
+            "column_name": "GameID2",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AccountCharacter",
+            "column_name": "GameID3",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AccountCharacter",
+            "column_name": "GameID4",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AccountCharacter",
+            "column_name": "GameID5",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AccountCharacter",
+            "column_name": "GameID6",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AccountCharacter",
+            "column_name": "GameID7",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AccountCharacter",
+            "column_name": "GameID8",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AccountCharacter",
+            "column_name": "GameID9",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AccountCharacter",
+            "column_name": "GameIDC",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AccountCharacter",
+            "column_name": "Id",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AccountCharacter",
+            "column_name": "MoveCnt",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AccountCharacter",
+            "column_name": "Number",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AutoAddStats",
+            "column_name": "AGI",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AutoAddStats",
+            "column_name": "CMD",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AutoAddStats",
+            "column_name": "ENE",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AutoAddStats",
+            "column_name": "Level",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AutoAddStats",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AutoAddStats",
+            "column_name": "STR",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AutoAddStats",
+            "column_name": "State",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "AutoAddStats",
+            "column_name": "VIT",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashLog",
+            "column_name": "Amount",
+            "data_type": "money",
+            "max_length": 8,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashLog",
+            "column_name": "ID",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashLog",
+            "column_name": "SentDate",
+            "data_type": "smalldatetime",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashLog",
+            "column_name": "UserID",
+            "data_type": "varchar",
+            "max_length": 16,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashShopData",
+            "column_name": "AccountID",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashShopData",
+            "column_name": "GoblinPoint",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashShopData",
+            "column_name": "WCoinC",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashShopData",
+            "column_name": "WCoinP",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashShopInventory",
+            "column_name": "AccountID",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashShopInventory",
+            "column_name": "BaseItemCode",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashShopInventory",
+            "column_name": "CoinValue",
+            "data_type": "float",
+            "max_length": 8,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashShopInventory",
+            "column_name": "GiftName",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashShopInventory",
+            "column_name": "GiftText",
+            "data_type": "varchar",
+            "max_length": 200,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashShopInventory",
+            "column_name": "InventoryType",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashShopInventory",
+            "column_name": "MainItemCode",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashShopInventory",
+            "column_name": "PackageMainIndex",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashShopInventory",
+            "column_name": "ProductBaseIndex",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashShopInventory",
+            "column_name": "ProductMainIndex",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashShopInventory",
+            "column_name": "ProductType",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashShopPeriodicItem",
+            "column_name": "ItemSerial",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CashShopPeriodicItem",
+            "column_name": "Time",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "AccountID",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "BP",
+            "data_type": "real",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "Bloc_Expire",
+            "data_type": "smalldatetime",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "ChatLimitTime",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "Class",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "CtlCode",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "DbVersion",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "Deads",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "Dexterity",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "EffectList",
+            "data_type": "varbinary",
+            "max_length": 208,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "Energy",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "Experience",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "ExtInventory",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "Flag",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "FruitAddPoint",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "FruitPoint",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "FruitSubPoint",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "Inventory",
+            "data_type": "varbinary",
+            "max_length": 3776,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "ItemStart",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "Kills",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "LDate",
+            "data_type": "smalldatetime",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "LastDivorceDate",
+            "data_type": "datetime",
+            "max_length": 8,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "LastDivorceStyle",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "Leadership",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "LevelUpPoint",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "Life",
+            "data_type": "real",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "MDate",
+            "data_type": "smalldatetime",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "MagicList",
+            "data_type": "varbinary",
+            "max_length": 180,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "Mana",
+            "data_type": "real",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "MapDir",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "MapNumber",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "MapPosX",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "MapPosY",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "MasterResetCount",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "MasterResetLimit",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "MaxBP",
+            "data_type": "real",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "MaxLife",
+            "data_type": "real",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "MaxMana",
+            "data_type": "real",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "MaxShield",
+            "data_type": "real",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "Money",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "PkCount",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "PkLevel",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "PkTime",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "Quest",
+            "data_type": "varbinary",
+            "max_length": 50,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "ResetCount",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "ResetLimit",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "RuudToken",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "Shield",
+            "data_type": "real",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "Strength",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "Vitality",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Character",
+            "column_name": "cLevel",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomAttack",
+            "column_name": "Active",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomAttack",
+            "column_name": "AutoAddAgi",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomAttack",
+            "column_name": "AutoAddCmd",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomAttack",
+            "column_name": "AutoAddEne",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomAttack",
+            "column_name": "AutoAddStr",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomAttack",
+            "column_name": "AutoAddVit",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomAttack",
+            "column_name": "AutoBuff",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomAttack",
+            "column_name": "AutoReset",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomAttack",
+            "column_name": "Map",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomAttack",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomAttack",
+            "column_name": "OffPvP",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomAttack",
+            "column_name": "PosX",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomAttack",
+            "column_name": "PosY",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomAttack",
+            "column_name": "Skill",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomGift",
+            "column_name": "AccountID",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomGift",
+            "column_name": "Quantity",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomNpcQuest",
+            "column_name": "Count",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomNpcQuest",
+            "column_name": "MonsterCount",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomNpcQuest",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomNpcQuest",
+            "column_name": "Quest",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomQuest",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "CustomQuest",
+            "column_name": "Quest",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DailyBonus",
+            "column_name": "Day0",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DailyBonus",
+            "column_name": "Day1",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DailyBonus",
+            "column_name": "Day2",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DailyBonus",
+            "column_name": "Day3",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DailyBonus",
+            "column_name": "Day4",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DailyBonus",
+            "column_name": "Day5",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DailyBonus",
+            "column_name": "Day6",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DailyBonus",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "Class",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "DbVersion",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "Dexterity",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "EffectList",
+            "data_type": "varbinary",
+            "max_length": 208,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "Energy",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "Inventory",
+            "data_type": "varbinary",
+            "max_length": 3776,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "Leadership",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "Level",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "LevelUpPoint",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "Life",
+            "data_type": "real",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "MagicList",
+            "data_type": "varbinary",
+            "max_length": 180,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "Mana",
+            "data_type": "real",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "MapNumber",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "MapPosX",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "MapPosY",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "MaxLife",
+            "data_type": "real",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "MaxMana",
+            "data_type": "real",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "Quest",
+            "data_type": "varbinary",
+            "max_length": 50,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "Strength",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "DefaultClassType",
+            "column_name": "Vitality",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "EventLeoTheHelper",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "EventLeoTheHelper",
+            "column_name": "Status",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "EventSantaClaus",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "EventSantaClaus",
+            "column_name": "Status",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ExtWarehouse",
+            "column_name": "AccountID",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ExtWarehouse",
+            "column_name": "Items",
+            "data_type": "varbinary",
+            "max_length": 3840,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ExtWarehouse",
+            "column_name": "Money",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ExtWarehouse",
+            "column_name": "Number",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "FlagSystem",
+            "column_name": "ID",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "FlagSystem",
+            "column_name": "Index",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "FlagSystem",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "FlagSystem",
+            "column_name": "Time",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "FortuneWheel",
+            "column_name": "Count",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "FortuneWheel",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "FortuneWheel",
+            "column_name": "Wheel",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "GameServerInfo",
+            "column_name": "AceItemCount",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "GameServerInfo",
+            "column_name": "GremoryCount",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "GameServerInfo",
+            "column_name": "ItemCount",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "GameServerInfo",
+            "column_name": "Number",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "GameServerInfo",
+            "column_name": "ZenCount",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Gens_Duprian",
+            "column_name": "Contribution",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Gens_Duprian",
+            "column_name": "Family",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Gens_Duprian",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Gens_Duprian",
+            "column_name": "Rank",
+            "data_type": "bigint",
+            "max_length": 8,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Gens_Rank",
+            "column_name": "Contribution",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Gens_Rank",
+            "column_name": "Family",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Gens_Rank",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Gens_Reward",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Gens_Reward",
+            "column_name": "Rank",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Gens_Reward",
+            "column_name": "Status",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Gens_Varnert",
+            "column_name": "Contribution",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Gens_Varnert",
+            "column_name": "Family",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Gens_Varnert",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Gens_Varnert",
+            "column_name": "Rank",
+            "data_type": "bigint",
+            "max_length": 8,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "GremoryCase",
+            "column_name": "DurationTime",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "GremoryCase",
+            "column_name": "ExpireTime",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "GremoryCase",
+            "column_name": "ID",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "GremoryCase",
+            "column_name": "Item",
+            "data_type": "varbinary",
+            "max_length": 16,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "GremoryCase",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 11,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "GremoryCase",
+            "column_name": "Origin",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "GremoryCase",
+            "column_name": "Type",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Guild",
+            "column_name": "G_Count",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Guild",
+            "column_name": "G_Mark",
+            "data_type": "varbinary",
+            "max_length": 32,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Guild",
+            "column_name": "G_Master",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Guild",
+            "column_name": "G_Name",
+            "data_type": "varchar",
+            "max_length": 8,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Guild",
+            "column_name": "G_Notice",
+            "data_type": "varchar",
+            "max_length": 60,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Guild",
+            "column_name": "G_Rival",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Guild",
+            "column_name": "G_Score",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Guild",
+            "column_name": "G_Type",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Guild",
+            "column_name": "G_Union",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Guild",
+            "column_name": "MemberCount",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Guild",
+            "column_name": "Number",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "GuildMember",
+            "column_name": "G_Level",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "GuildMember",
+            "column_name": "G_Name",
+            "data_type": "varchar",
+            "max_length": 8,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "GuildMember",
+            "column_name": "G_Status",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "GuildMember",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "HelperData",
+            "column_name": "Data",
+            "data_type": "binary",
+            "max_length": 256,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "HelperData",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ItemLog",
+            "column_name": "Acc",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ItemLog",
+            "column_name": "ItemCode",
+            "data_type": "varbinary",
+            "max_length": 32,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ItemLog",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ItemLog",
+            "column_name": "SEQ",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ItemLog",
+            "column_name": "SN",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ItemLog",
+            "column_name": "SentDate",
+            "data_type": "smalldatetime",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ItemLog",
+            "column_name": "i380",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ItemLog",
+            "column_name": "iExt",
+            "data_type": "varchar",
+            "max_length": 500,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ItemLog",
+            "column_name": "iJh",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ItemLog",
+            "column_name": "iLuck",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ItemLog",
+            "column_name": "iLvl",
+            "data_type": "varchar",
+            "max_length": 50,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ItemLog",
+            "column_name": "iName",
+            "data_type": "varchar",
+            "max_length": 50,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ItemLog",
+            "column_name": "iSet",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ItemLog",
+            "column_name": "iSkill",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "KillLog",
+            "column_name": "Class1",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "KillLog",
+            "column_name": "Class2",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "KillLog",
+            "column_name": "DateTime",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "KillLog",
+            "column_name": "GName1",
+            "data_type": "varchar",
+            "max_length": 8,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "KillLog",
+            "column_name": "GName2",
+            "data_type": "varchar",
+            "max_length": 8,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "KillLog",
+            "column_name": "KD1",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "KillLog",
+            "column_name": "KD2",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "KillLog",
+            "column_name": "L1",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "KillLog",
+            "column_name": "L2",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "KillLog",
+            "column_name": "MR1",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "KillLog",
+            "column_name": "MR2",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "KillLog",
+            "column_name": "Name1",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "KillLog",
+            "column_name": "Name2",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "KillLog",
+            "column_name": "R1",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "KillLog",
+            "column_name": "R2",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LOG_CREDITOS",
+            "column_name": "data",
+            "data_type": "smalldatetime",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LOG_CREDITOS",
+            "column_name": "id_creditos",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LOG_CREDITOS",
+            "column_name": "ip",
+            "data_type": "char",
+            "max_length": 15,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LOG_CREDITOS",
+            "column_name": "login",
+            "data_type": "nvarchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LOG_CREDITOS",
+            "column_name": "tipo",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LOG_CREDITOS",
+            "column_name": "valor",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LockManager",
+            "column_name": "AccountID",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LockManager",
+            "column_name": "CharactersDelete",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LockManager",
+            "column_name": "CommandsUse",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LockManager",
+            "column_name": "GuildChanges",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LockManager",
+            "column_name": "JewelBank",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LockManager",
+            "column_name": "MoveItems",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LockManager",
+            "column_name": "PersonalStore",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LockManager",
+            "column_name": "ShopBuy",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LockManager",
+            "column_name": "ShopSell",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LockManager",
+            "column_name": "StatsChange",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LuckyCoin",
+            "column_name": "AccountID",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LuckyCoin",
+            "column_name": "LuckyCoin",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LuckyItem",
+            "column_name": "DurabilitySmall",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "LuckyItem",
+            "column_name": "ItemSerial",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "AccountExpireDate",
+            "data_type": "smalldatetime",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "AccountLevel",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "Bloc_Expire",
+            "data_type": "smalldatetime",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "GiftCount",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "GoldenArcherCount",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "Lock",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "addr_deta",
+            "data_type": "varchar",
+            "max_length": 50,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "addr_info",
+            "data_type": "varchar",
+            "max_length": 50,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "appl_days",
+            "data_type": "datetime",
+            "max_length": 8,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "bloc_code",
+            "data_type": "char",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "ctl1_code",
+            "data_type": "char",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "fpas_answ",
+            "data_type": "varchar",
+            "max_length": 50,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "fpas_ques",
+            "data_type": "varchar",
+            "max_length": 50,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "job__code",
+            "data_type": "char",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "mail_addr",
+            "data_type": "varchar",
+            "max_length": 50,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "mail_chek",
+            "data_type": "char",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "memb___id",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "memb__pwd",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "memb_guid",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "memb_name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "modi_days",
+            "data_type": "datetime",
+            "max_length": 8,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "out__days",
+            "data_type": "datetime",
+            "max_length": 8,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "phon_numb",
+            "data_type": "varchar",
+            "max_length": 15,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "post_code",
+            "data_type": "char",
+            "max_length": 6,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "sno__numb",
+            "data_type": "char",
+            "max_length": 18,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "tel__numb",
+            "data_type": "varchar",
+            "max_length": 20,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_INFO",
+            "column_name": "true_days",
+            "data_type": "datetime",
+            "max_length": 8,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_STAT",
+            "column_name": "ConnectStat",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_STAT",
+            "column_name": "ConnectTM",
+            "data_type": "smalldatetime",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_STAT",
+            "column_name": "DisConnectTM",
+            "data_type": "smalldatetime",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_STAT",
+            "column_name": "IP",
+            "data_type": "varchar",
+            "max_length": 15,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_STAT",
+            "column_name": "OnlineHours",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_STAT",
+            "column_name": "ServerName",
+            "data_type": "varchar",
+            "max_length": 50,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MEMB_STAT",
+            "column_name": "memb___id",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MK_Server",
+            "column_name": "recorde_on",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MK_Server",
+            "column_name": "rei_do_mk",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Marry",
+            "column_name": "MarryDate",
+            "data_type": "datetime",
+            "max_length": 8,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Marry",
+            "column_name": "Name1",
+            "data_type": "varchar",
+            "max_length": 15,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "Marry",
+            "column_name": "Name2",
+            "data_type": "varchar",
+            "max_length": 15,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MasterSkillTree",
+            "column_name": "MasterExperience",
+            "data_type": "bigint",
+            "max_length": 8,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MasterSkillTree",
+            "column_name": "MasterLevel",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MasterSkillTree",
+            "column_name": "MasterPoint",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MasterSkillTree",
+            "column_name": "MasterSkill",
+            "data_type": "varbinary",
+            "max_length": 180,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MasterSkillTree",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 50,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_DATA",
+            "column_name": "CASTLE_OCCUPY",
+            "data_type": "bit",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_DATA",
+            "column_name": "MAP_SVR_GROUP",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_DATA",
+            "column_name": "MONEY",
+            "data_type": "money",
+            "max_length": 8,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_DATA",
+            "column_name": "OWNER_GUILD",
+            "data_type": "varchar",
+            "max_length": 8,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_DATA",
+            "column_name": "SIEGE_ENDED",
+            "data_type": "bit",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_DATA",
+            "column_name": "SIEGE_END_DATE",
+            "data_type": "datetime",
+            "max_length": 8,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_DATA",
+            "column_name": "SIEGE_GUILDLIST_SETTED",
+            "data_type": "bit",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_DATA",
+            "column_name": "SIEGE_START_DATE",
+            "data_type": "datetime",
+            "max_length": 8,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_DATA",
+            "column_name": "TAX_HUNT_ZONE",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_DATA",
+            "column_name": "TAX_RATE_CHAOS",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_DATA",
+            "column_name": "TAX_RATE_STORE",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_MONEY_STATISTICS",
+            "column_name": "LOG_DATE",
+            "data_type": "datetime",
+            "max_length": 8,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_MONEY_STATISTICS",
+            "column_name": "MAP_SVR_GROUP",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_MONEY_STATISTICS",
+            "column_name": "MONEY_CHANGE",
+            "data_type": "money",
+            "max_length": 8,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_NPC",
+            "column_name": "MAP_SVR_GROUP",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_NPC",
+            "column_name": "NPC_CREATEDATE",
+            "data_type": "datetime",
+            "max_length": 8,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_NPC",
+            "column_name": "NPC_DF_LEVEL",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_NPC",
+            "column_name": "NPC_DIR",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_NPC",
+            "column_name": "NPC_HP",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_NPC",
+            "column_name": "NPC_INDEX",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_NPC",
+            "column_name": "NPC_MAXHP",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_NPC",
+            "column_name": "NPC_NUMBER",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_NPC",
+            "column_name": "NPC_RG_LEVEL",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_NPC",
+            "column_name": "NPC_X",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_NPC",
+            "column_name": "NPC_Y",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_REG_SIEGE",
+            "column_name": "IS_GIVEUP",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_REG_SIEGE",
+            "column_name": "MAP_SVR_GROUP",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_REG_SIEGE",
+            "column_name": "REG_MARKS",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_REG_SIEGE",
+            "column_name": "REG_SIEGE_GUILD",
+            "data_type": "varchar",
+            "max_length": 8,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_REG_SIEGE",
+            "column_name": "SEQ_NUM",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_SIEGE_GUILDLIST",
+            "column_name": "GUILD_ID",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_SIEGE_GUILDLIST",
+            "column_name": "GUILD_INVOLVED",
+            "data_type": "bit",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_SIEGE_GUILDLIST",
+            "column_name": "GUILD_NAME",
+            "data_type": "varchar",
+            "max_length": 8,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_SIEGE_GUILDLIST",
+            "column_name": "GUILD_SCORE",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "MuCastle_SIEGE_GUILDLIST",
+            "column_name": "MAP_SVR_GROUP",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "OptionData",
+            "column_name": "ChatWindow",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "OptionData",
+            "column_name": "Ekey",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "OptionData",
+            "column_name": "GameOption",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "OptionData",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "OptionData",
+            "column_name": "QWERLevel",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "OptionData",
+            "column_name": "Qkey",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "OptionData",
+            "column_name": "Rkey",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "OptionData",
+            "column_name": "SkillKey",
+            "data_type": "binary",
+            "max_length": 20,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "OptionData",
+            "column_name": "Wkey",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "QuestKillCount",
+            "column_name": "KillCount1",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "QuestKillCount",
+            "column_name": "KillCount2",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "QuestKillCount",
+            "column_name": "KillCount3",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "QuestKillCount",
+            "column_name": "KillCount4",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "QuestKillCount",
+            "column_name": "KillCount5",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "QuestKillCount",
+            "column_name": "MonsterClass1",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "QuestKillCount",
+            "column_name": "MonsterClass2",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "QuestKillCount",
+            "column_name": "MonsterClass3",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "QuestKillCount",
+            "column_name": "MonsterClass4",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "QuestKillCount",
+            "column_name": "MonsterClass5",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "QuestKillCount",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "QuestKillCount",
+            "column_name": "QuestIndex",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "QuestWorld",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "QuestWorld",
+            "column_name": "QuestWorldList",
+            "data_type": "varbinary",
+            "max_length": 400,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingBloodCastle",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingBloodCastle",
+            "column_name": "Score",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingBloodCastle",
+            "column_name": "Score_semanal",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingChaosCastle",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingChaosCastle",
+            "column_name": "Score",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingChaosCastle",
+            "column_name": "Score_semanal",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingDevilSquare",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingDevilSquare",
+            "column_name": "Score",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingDevilSquare",
+            "column_name": "Score_semanal",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingDuel",
+            "column_name": "LoseScore",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingDuel",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingDuel",
+            "column_name": "WinScore",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingDuel",
+            "column_name": "WinScore_semanal",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingIllusionTemple",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingIllusionTemple",
+            "column_name": "Score",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingKingGuild",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 8,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingKingGuild",
+            "column_name": "Score",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingKingGuild",
+            "column_name": "Score_semanal",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingKingPlayer",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingKingPlayer",
+            "column_name": "Score",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingKingPlayer",
+            "column_name": "Score_semanal",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingTvT",
+            "column_name": "Deads",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingTvT",
+            "column_name": "Kills",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "RankingTvT",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ResetSystem",
+            "column_name": "AutoReset",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ResetSystem",
+            "column_name": "Dexterity",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ResetSystem",
+            "column_name": "Energy",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ResetSystem",
+            "column_name": "Leadership",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ResetSystem",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ResetSystem",
+            "column_name": "PointsLeft",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ResetSystem",
+            "column_name": "Strength",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ResetSystem",
+            "column_name": "Vitality",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_CGuid",
+            "column_name": "GUID",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_CGuid",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendList",
+            "column_name": "Del",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendList",
+            "column_name": "FriendGuid",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendList",
+            "column_name": "FriendName",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendList",
+            "column_name": "GUID",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendMail",
+            "column_name": "Act",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendMail",
+            "column_name": "Dir",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendMail",
+            "column_name": "FriendName",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendMail",
+            "column_name": "GUID",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendMail",
+            "column_name": "Memo",
+            "data_type": "varbinary",
+            "max_length": 1000,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendMail",
+            "column_name": "MemoIndex",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendMail",
+            "column_name": "Photo",
+            "data_type": "binary",
+            "max_length": 18,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendMail",
+            "column_name": "Subject",
+            "data_type": "varchar",
+            "max_length": 50,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendMail",
+            "column_name": "bRead",
+            "data_type": "bit",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendMail",
+            "column_name": "wDate",
+            "data_type": "smalldatetime",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendMain",
+            "column_name": "FriendCount",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendMain",
+            "column_name": "GUID",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendMain",
+            "column_name": "MemoCount",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendMain",
+            "column_name": "MemoTotal",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_FriendMain",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_PetItem_Info",
+            "column_name": "ItemSerial",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_PetItem_Info",
+            "column_name": "Pet_Exp",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_PetItem_Info",
+            "column_name": "Pet_Level",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_WaitFriend",
+            "column_name": "FriendGuid",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_WaitFriend",
+            "column_name": "FriendName",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "T_WaitFriend",
+            "column_name": "GUID",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "WZ_CW_INFO",
+            "column_name": "CRYWOLF_OCCUFY",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "WZ_CW_INFO",
+            "column_name": "CRYWOLF_STATE",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "WZ_CW_INFO",
+            "column_name": "MAP_SVR_GROUP",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "WarehouseGuild",
+            "column_name": "DbVersion",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "WarehouseGuild",
+            "column_name": "EndUseDate",
+            "data_type": "smalldatetime",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "WarehouseGuild",
+            "column_name": "Guild",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "WarehouseGuild",
+            "column_name": "Items",
+            "data_type": "varbinary",
+            "max_length": 3840,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "WarehouseGuild",
+            "column_name": "Money",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "WarehouseGuild",
+            "column_name": "ServerCode",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "WarehouseGuild",
+            "column_name": "State",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "WarehouseGuild",
+            "column_name": "pw",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_EventEnterCount",
+            "column_name": "BloodCastle",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_EventEnterCount",
+            "column_name": "ChaosCastle",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_EventEnterCount",
+            "column_name": "DevilSquare",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_EventEnterCount",
+            "column_name": "DoppelGanger",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_EventEnterCount",
+            "column_name": "ID",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_EventEnterCount",
+            "column_name": "IlussionTemple",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_EventEnterCount",
+            "column_name": "ImperialGuardianWeek",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_EventEnterCount",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 50,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "6159",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "6174",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "6174_1",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "6174_2",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "6175",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "6175_1",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "6175_2",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "6280",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "6280_1",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "6280_2",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "6285",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "6285_1",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "6285_2",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "7181",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "7182",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "7184",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "7189",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "7190",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "7199",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "7209",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "7210",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "7211",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "7212",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "Account",
+            "data_type": "varchar",
+            "max_length": 50,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "AutoSave",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "AutoSaveCount",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_JewelStore",
+            "column_name": "AutoSaveResetTime",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_PenaltyData",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 50,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_PenaltyData",
+            "column_name": "NameType",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_PenaltyData",
+            "column_name": "Time",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_PenaltyData",
+            "column_name": "Type",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_PetInventory",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_PetInventory",
+            "column_name": "PetInventory",
+            "data_type": "varbinary",
+            "max_length": 16,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_PlayerDieLog",
+            "column_name": "Date",
+            "data_type": "datetime",
+            "max_length": 8,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_PlayerDieLog",
+            "column_name": "Map",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_PlayerDieLog",
+            "column_name": "Player1",
+            "data_type": "varchar",
+            "max_length": 50,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_PlayerDieLog",
+            "column_name": "Player2",
+            "data_type": "varchar",
+            "max_length": 50,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_PlayerDieLog",
+            "column_name": "Status",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_PlayerDieLog",
+            "column_name": "X",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_PlayerDieLog",
+            "column_name": "Y",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_QuestInfo",
+            "column_name": "Count",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_QuestInfo",
+            "column_name": "Data",
+            "data_type": "varbinary",
+            "max_length": 24,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_QuestInfo",
+            "column_name": "Date",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_QuestInfo",
+            "column_name": "ID",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_QuestInfo",
+            "column_name": "Name",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_QuestInfo",
+            "column_name": "QuestIndex",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_QuestInfo",
+            "column_name": "State",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "XTR_QuestInfo",
+            "column_name": "Type",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ZeroPanel_Logs",
+            "column_name": "contenido",
+            "data_type": "text",
+            "max_length": 16,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ZeroPanel_Logs",
+            "column_name": "hora",
+            "data_type": "text",
+            "max_length": 16,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ZeroPanel_Logs",
+            "column_name": "panel_user",
+            "data_type": "text",
+            "max_length": 16,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ZeroPanel_Staff",
+            "column_name": "panel_pass",
+            "data_type": "varchar",
+            "max_length": 20,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ZeroPanel_Staff",
+            "column_name": "panel_rango",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "ZeroPanel_Staff",
+            "column_name": "panel_user",
+            "data_type": "varchar",
+            "max_length": 15,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "warehouse",
+            "column_name": "AccountID",
+            "data_type": "varchar",
+            "max_length": 10,
+            "is_nullable": 0
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "warehouse",
+            "column_name": "DbVersion",
+            "data_type": "tinyint",
+            "max_length": 1,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "warehouse",
+            "column_name": "EndUseDate",
+            "data_type": "smalldatetime",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "warehouse",
+            "column_name": "Items",
+            "data_type": "varbinary",
+            "max_length": 3840,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "warehouse",
+            "column_name": "Money",
+            "data_type": "int",
+            "max_length": 4,
+            "is_nullable": 1
+        },
+        {
+            "schema_name": "dbo",
+            "table_name": "warehouse",
+            "column_name": "pw",
+            "data_type": "smallint",
+            "max_length": 2,
+            "is_nullable": 1
+        }
+    ]
+}

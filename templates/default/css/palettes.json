@@ -1,0 +1,11 @@
+[
+  {"id":"blue","hue":210,"mode":"original","labels":{"en":"Blue","es":"Azul","pt":"Azul"}},
+  {"id":"red","hue":0,"mode":"color","labels":{"en":"Red","es":"Rojo","pt":"Vermelho"}},
+  {"id":"purple","hue":275,"mode":"color","labels":{"en":"Purple","es":"Violeta","pt":"Roxo"}},
+  {"id":"green","hue":144,"mode":"color","labels":{"en":"Emerald","es":"Esmeralda","pt":"Esmeralda"}},
+  {"id":"teal","hue":174,"mode":"color","labels":{"en":"Teal","es":"Turquesa","pt":"Turquesa"}},
+  {"id":"gold","hue":42,"mode":"gold","labels":{"en":"Gold","es":"Dorado","pt":"Dourado"}},
+  {"id":"pink","hue":325,"mode":"color","labels":{"en":"Pink","es":"Rosa","pt":"Rosa"}},
+  {"id":"silver","hue":0,"mode":"neutral","labels":{"en":"Silver","es":"Plateado","pt":"Prata"}},
+  {"id":"navy","hue":225,"mode":"color","labels":{"en":"Navy","es":"Azul marino","pt":"Azul marinho"}}
+]

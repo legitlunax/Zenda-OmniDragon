@@ -1,0 +1,212 @@
+{
+    "profile": "muemu",
+    "enabled": true,
+    "format_verified": true,
+    "allow_unreviewed_serial_allocator": true,
+    "format_evidence": "Unsafe mode: the owner accepted this item format without a verified binary round trip. Stated by the owner: Auto-configured during installation (Unsafe Mode — unreviewed item format and serial allocator accepted by owner).",
+    "item_bytes": 16,
+    "codec": "muemu-16",
+    "disconnect_grace_seconds": 60,
+    "mappings": {
+        "account": {
+            "database": "account",
+            "schema": "dbo",
+            "table": "MEMB_INFO",
+            "key": "memb___id",
+            "blocked": "bloc_code",
+            "personal_id": "sno__numb"
+        },
+        "status": {
+            "database": "account",
+            "schema": "dbo",
+            "table": "MEMB_STAT",
+            "key": "memb___id",
+            "online": "ConnectStat",
+            "disconnected_at": "DisConnectTM"
+        },
+        "character": {
+            "database": "game",
+            "schema": "dbo",
+            "table": "Character",
+            "key": "Name",
+            "owner": "AccountID",
+            "class": "Class",
+            "level": "cLevel",
+            "reset": "ResetCount",
+            "grand_reset": "MasterResetCount",
+            "binary": "Inventory",
+            "money": "Money",
+            "blocked": "CtlCode",
+            "slots": 278,
+            "width": 8,
+            "height": 33,
+            "offset": 14
+        },
+        "warehouse": {
+            "database": "game",
+            "schema": "dbo",
+            "table": "Warehouse",
+            "key": "AccountID",
+            "binary": "Items",
+            "money": "Money",
+            "password": "pw",
+            "slots": 240,
+            "normal_slots": 120,
+            "width": 8,
+            "height": 30,
+            "offset": 0
+        },
+        "ext_warehouse": {
+            "database": "game",
+            "schema": "dbo",
+            "table": "ExtWarehouse",
+            "key": "AccountID",
+            "binary": "Items",
+            "money": "Money",
+            "password": null,
+            "number": "Number",
+            "slots": 240,
+            "normal_slots": 120,
+            "width": 8,
+            "height": 30,
+            "offset": 0,
+            "enabled": true
+        }
+    },
+    "currencies": {
+        "CHAR_ZEN": {
+            "database": "game",
+            "schema": "dbo",
+            "table": "Character",
+            "key": "Name",
+            "column": "Money",
+            "owner": "character",
+            "maximum": 2000000000,
+            "active": true,
+            "is_native": true
+        },
+        "WCOINC": {
+            "database": "game",
+            "schema": "dbo",
+            "table": "CashShopData",
+            "key": "AccountID",
+            "column": "WCoinC",
+            "owner": "account",
+            "maximum": 2000000000,
+            "active": true,
+            "credit_config": "credit:1",
+            "backend_credit_id": 1,
+            "title": "WCoinC",
+            "user_col_id": "username"
+        }
+    },
+    "serial": {
+        "schema": "dbo",
+        "procedure": "WZ_GetItemSerial",
+        "column": "ItemSerial",
+        "argument": null,
+        "bits": 32
+    },
+    "disconnect_procedure": {
+        "schema": "dbo",
+        "procedure": "WZ_DISCONNECT_MEMB"
+    },
+    "offline_activity": [],
+    "subsystems": {
+        "storage": true,
+        "economy": true,
+        "recipes": true
+    },
+    "codec_layout": [],
+    "multi_warehouse": {
+        "model": "",
+        "state_table": "",
+        "state_schema": "dbo",
+        "state_key_column": "",
+        "active_vault_column": null,
+        "vault_count_column": null,
+        "max_vaults": 5,
+        "default_unlocked": 1,
+        "chunking": {
+            "enabled": false,
+            "chunk_slots": null
+        }
+    },
+    "warehouse_extension": {
+        "supported": false,
+        "entitlement": {
+            "kind": "none",
+            "database": "game",
+            "schema": "dbo",
+            "table": "",
+            "key_column": "",
+            "value_column": "",
+            "expires_column": "",
+            "value_means": ""
+        }
+    },
+    "game_database": "Pyke",
+    "account_database": "Pyke",
+    "capabilities": {
+        "max_level": 15,
+        "max_item_level": 15,
+        "groups": 16,
+        "index_limit": 512,
+        "max_item_index": 511,
+        "serial_bytes": 4,
+        "classes": [
+            0,
+            1,
+            2,
+            3,
+            16,
+            17,
+            18,
+            19,
+            32,
+            33,
+            34,
+            35,
+            48,
+            50,
+            51,
+            64,
+            65,
+            66,
+            67,
+            80,
+            81,
+            82,
+            83,
+            96,
+            97,
+            98,
+            99
+        ],
+        "options": [
+            "skill",
+            "luck",
+            "excellent",
+            "additional",
+            "ancient",
+            "harmony",
+            "option380",
+            "sockets"
+        ],
+        "supported_options": [
+            "skill",
+            "luck",
+            "excellent",
+            "additional",
+            "ancient",
+            "harmony",
+            "option380",
+            "sockets"
+        ],
+        "write_supported": true
+    },
+    "media": {
+        "max_image_edge": 512,
+        "max_image_bytes": 262144
+    }
+}

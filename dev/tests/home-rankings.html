@@ -1,0 +1,32 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Homepage rankings pending</title><link rel="stylesheet" href="../../templates/default/css/components/home-rankings.css"></head><body>
+<article data-ranking-carousel data-ranking-mode="rankings"><header><h2 data-ranking-title>Online</h2><a data-ranking-link href="/newrankings/online/">Full ranking</a></header><section data-ranking-panel data-title="Online" data-link="/newrankings/online/" data-status="1 / 3">Online top five</section><section data-ranking-panel data-title="Resets" data-link="/newrankings/resets/" data-status="2 / 3" hidden>Reset top five</section><section data-ranking-panel data-title="Level" data-link="/newrankings/level/" data-status="3 / 3" hidden>Level top five</section><nav data-ranking-controls hidden><button data-ranking-prev>Previous</button><span data-ranking-status></span><button data-ranking-next>Next</button></nav></article>
+<article data-ranking-carousel data-ranking-mode="pages"><section data-ranking-panel data-status="1–5 / 12">Guilds 1–5</section><section data-ranking-panel data-status="6–10 / 12" hidden>Guilds 6–10</section><section data-ranking-panel data-status="11–12 / 12" hidden>Guilds 11–12</section><nav data-ranking-controls hidden><button data-ranking-prev>Previous</button><span data-ranking-status></span><button data-ranking-next>Next</button></nav></article>
+<article data-ranking-carousel data-ranking-mode="pages"><section data-ranking-panel data-status="0 / 0">Empty</section><nav data-ranking-controls hidden><button data-ranking-prev>Previous</button><span data-ranking-status></span><button data-ranking-next>Next</button></nav></article>
+<script src="../../templates/default/js/home-rankings.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    let checks=0;
+    function check(condition,label){if(!condition)throw new Error(label);++checks;}
+    function visible(card){return [...card.querySelectorAll('[data-ranking-panel]')].filter(panel=>!panel.hidden);}
+    try{
+        const cards=document.querySelectorAll('[data-ranking-carousel]'),players=cards[0],guilds=cards[1],empty=cards[2];
+        const next=card=>card.querySelector('[data-ranking-next]').click(),prev=card=>card.querySelector('[data-ranking-prev]').click();
+        check(visible(players).length===1&&!players.querySelector('nav').hidden,'Only initial ranking is visible and controls activate');
+        next(players);check(players.querySelector('[data-ranking-title]').textContent==='Resets','Next button changes ranking title');
+        check(players.querySelector('[data-ranking-link]').getAttribute('href')==='/newrankings/resets/','Full ranking link follows selected ranking');
+        check(visible(players).length===1&&visible(players)[0].textContent==='Reset top five','Next button changes top five');
+        next(players);next(players);check(players.querySelector('[data-ranking-title]').textContent==='Online','Ranking selection cycles back to first');
+        prev(players);check(players.querySelector('[data-ranking-title]').textContent==='Level','Previous ranking cycles backwards');
+        check(guilds.querySelector('[data-ranking-prev]').disabled,'Guild previous starts disabled');
+        next(guilds);check(visible(guilds)[0].textContent==='Guilds 6–10'&&guilds.querySelector('[data-ranking-status]').textContent==='6–10 / 12','Next guilds shows the next five with their range');
+        check(!guilds.querySelector('[data-ranking-prev]').disabled,'Can return to previous five');
+        next(guilds);check(visible(guilds)[0].textContent==='Guilds 11–12'&&guilds.querySelector('[data-ranking-next]').disabled,'Final partial page stops at final guild');
+        next(guilds);check(visible(guilds)[0].textContent==='Guilds 11–12','Disabled next cannot advance past final page');
+        prev(guilds);check(visible(guilds)[0].textContent==='Guilds 6–10','Previous restores earlier guild page');
+        check(empty.querySelector('[data-ranking-next]').disabled&&empty.querySelector('[data-ranking-prev]').disabled,'Empty guild rankings have no invalid navigation');
+        check(getComputedStyle(players.querySelector('[hidden]')).display==='none','Template CSS keeps inactive panels hidden');
+        document.title=`PASS: ${checks} homepage ranking interactions`;
+    }catch(error){document.title='FAIL: '+error.message;}
+});
+</script></body></html>

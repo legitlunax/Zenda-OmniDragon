@@ -1,0 +1,90 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Preferences checks pending</title></head><body><pre id="results"></pre>
+<script>
+(async () => {
+    const scope = `/dev-fixture-${Date.now()}/`;
+    const key = `mu.preferences:${scope}`;
+    const pendingKey = `${key}:pending-account`;
+    let checks = 0;
+    const colors = ['blue','red','purple','green','teal','gold','pink','silver','navy'];
+    const wait = () => new Promise(resolve => setTimeout(resolve, 60));
+    const check = (condition, label) => { if (!condition) throw new Error(label); ++checks; };
+    const scriptUrl = new URL('../../templates/default/js/preferences.js', location.href).href;
+    const cssUrls = ['muex-theme.css', 'global-blue.css', 'auth-gaming.css', 'preferences.css', 'palettes.css'].map(path => new URL(`../../templates/default/css/${path}`, location.href).href);
+    const frames = [];
+    async function frame(signedIn = '', blocked = false, defaultColor = 'blue') {
+        const iframe = document.createElement('iframe'); frames.push(iframe); document.body.append(iframe);
+        const doc = iframe.contentDocument;
+        doc.documentElement.dataset.themeColor = defaultColor;
+        doc.body.dataset.signedInAccount = signedIn;
+        doc.body.innerHTML = '<select id="mu-template-color">'+colors.map(color => `<option>${color}</option>`).join('')+'</select><span class="blue-brand-logo"><img alt="Logo"></span><section id="mu-saved-accounts" hidden><select id="mu-saved-account" data-placeholder="Choose account"></select><button id="mu-forget-account" disabled>Forget</button></section><form id="mu-login-form"><input id="webengineLogin1"><input id="webengineLogin2" type="password"><input type="checkbox" id="mu-remember-account"><small id="mu-account-storage-help" data-unavailable="Storage unavailable"></small></form><div class="zauth-form"><h1>Title</h1><button class="zauth-submit">Login</button></div>';
+        if (blocked) {
+            Object.defineProperty(iframe.contentWindow, 'localStorage', { get() { throw new Error('Storage blocked'); } });
+            Object.defineProperty(iframe.contentWindow, 'sessionStorage', { get() { throw new Error('Storage blocked'); } });
+        }
+        await Promise.all(cssUrls.map(url => new Promise((resolve, reject) => { const link = doc.createElement('link'); link.rel='stylesheet'; link.href=url; link.onload=resolve; link.onerror=reject; doc.head.append(link); })));
+        await new Promise((resolve, reject) => { const script=doc.createElement('script'); script.src=scriptUrl; script.dataset.scope=scope; script.dataset.colors=JSON.stringify(colors); script.onload=resolve; script.onerror=reject; doc.head.append(script); });
+        await wait();
+        return { doc, win: iframe.contentWindow, byId: id => doc.getElementById(id) };
+    }
+    try {
+        localStorage.setItem(key, JSON.stringify({color:'purple',accounts:['Warrior','warrior','Mage','<img src=x>'],password:'never-store-this'}));
+        const first = await frame();
+        check(first.doc.documentElement.dataset.themeColor==='purple', 'Restores color before interaction');
+        check(first.byId('mu-saved-account').options.length===3, 'Deduplicates names and rejects injected markup');
+        first.byId('webengineLogin2').value='old-password';first.byId('mu-saved-account').value='Mage';
+        first.byId('mu-saved-account').dispatchEvent(new first.win.Event('change'));
+        check(first.byId('webengineLogin1').value==='Mage' && first.byId('webengineLogin2').value==='', 'Selecting accounts fills username and clears another account password');
+        first.byId('mu-forget-account').click();
+        check(JSON.parse(localStorage.getItem(key)).accounts.join(',')==='Warrior', 'Forgets selected account');
+        check(!localStorage.getItem(key).includes('never-store-this'), 'Stored preferences whitelist excludes passwords');
+        first.byId('webengineLogin1').value='NewHero';first.byId('webengineLogin2').value='secret-password';first.byId('mu-remember-account').checked=true;
+        first.byId('mu-login-form').dispatchEvent(new first.win.Event('submit'));
+        check(sessionStorage.getItem(pendingKey)==='NewHero' && !JSON.parse(localStorage.getItem(key)).accounts.includes('NewHero'), 'Waits for successful login before saving');
+        check(!sessionStorage.getItem(pendingKey).includes('secret-password'), 'Pending account never contains password');
+        await frame('Different');
+        check(!JSON.parse(localStorage.getItem(key)).accounts.includes('NewHero'), 'Unmatched login never saves an account');
+        sessionStorage.setItem(pendingKey,'NewHero');await frame('NewHero');
+        check(JSON.parse(localStorage.getItem(key)).accounts[0]==='NewHero', 'Successful matching login saves account first');
+        check(sessionStorage.getItem(pendingKey)===null, 'Pending account consumed once');
+        const latest=await frame();
+        const seenColors=new Set();
+        for (const color of colors) {
+            latest.byId('mu-template-color').value=color;latest.byId('mu-template-color').dispatchEvent(new latest.win.Event('change'));
+            await wait();
+            const value=latest.win.getComputedStyle(latest.doc.documentElement).getPropertyValue('--gb-blue').trim();seenColors.add(value);
+            check(latest.doc.documentElement.dataset.themeColor===color && JSON.parse(localStorage.getItem(key)).color===color, `Persists ${color} palette`);
+            check(latest.win.getComputedStyle(latest.doc.querySelector('.blue-brand-logo img')).filter==='none', `Logo keeps its original colors with ${color} palette`);
+        }
+        check(seenColors.size===colors.length, 'All palettes change the rendered accent');
+        function luminance(value) {
+            const channels=value.match(/[\d.]+/g).slice(0,3).map(number=>Number(number)/255).map(number=>number<=.04045?number/12.92:Math.pow((number+.055)/1.055,2.4));
+            return channels[0]*.2126+channels[1]*.7152+channels[2]*.0722;
+        }
+        const buttonStyle=latest.win.getComputedStyle(latest.doc.querySelector('.zauth-submit'));
+        const foreground=luminance(buttonStyle.color), background=luminance(buttonStyle.backgroundColor);
+        check((Math.max(foreground,background)+.05)/(Math.min(foreground,background)+.05)>=4.5,'Login button has readable text contrast');
+        for(const removed of ['white','black','yellow','orange']) {
+            localStorage.setItem(key,JSON.stringify({color:removed,accounts:['NewHero']}));
+            const restored=await frame();
+            check(restored.doc.documentElement.dataset.themeColor==='blue'&&restored.byId('mu-saved-account').options.length===2,`Removed ${removed} palette falls back without deleting saved accounts`);
+        }
+        localStorage.setItem(key,JSON.stringify({accounts:['Warrior']}));
+        const defaultGold=await frame('',false,'gold');
+        check(defaultGold.doc.documentElement.dataset.themeColor==='gold'&&defaultGold.byId('mu-template-color').value==='gold','Administrator scheme applies when no visitor color is saved');
+        localStorage.setItem(key,JSON.stringify({color:'purple',accounts:['Warrior']}));
+        const explicit=await frame('',false,'gold');
+        check(explicit.doc.documentElement.dataset.themeColor==='purple','A saved visitor choice overrides the administrator scheme');
+        localStorage.setItem(key,JSON.stringify({color:'removed',accounts:['Warrior']}));
+        const fallback=await frame('',false,'green');
+        check(fallback.doc.documentElement.dataset.themeColor==='green','Removed visitor colors use the configured scheme');
+        const blocked=await frame('',true,'gold');
+        check(blocked.doc.documentElement.dataset.themeColor==='gold','Configured scheme also applies when browser storage is blocked');
+        check(blocked.byId('mu-remember-account').disabled && blocked.byId('mu-account-storage-help').textContent==='Storage unavailable', 'Blocked storage preserves ordinary login');
+        blocked.byId('mu-template-color').value='red';blocked.byId('mu-template-color').dispatchEvent(new blocked.win.Event('change'));
+        check(blocked.doc.documentElement.dataset.themeColor==='red','Color selector works without persistent storage');
+        document.title=`PASS: ${checks} preferences checks`;
+    } catch(error) { document.title=`FAIL: ${error.message || error}`; }
+    finally { localStorage.removeItem(key);sessionStorage.removeItem(pendingKey);frames.forEach(frame=>frame.remove()); document.getElementById('results').textContent=document.title; }
+})();
+</script></body></html>

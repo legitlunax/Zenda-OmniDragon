@@ -1,0 +1,5 @@
+/* Template-owned styles extracted from payment-checkout. */
+
+.mu-payment-checkout-style-001:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { background:#d4af37; color:var(--theme-color-000000ff,#000); border:0; padding:10px 26px; font-weight:bold; border-radius:4px; cursor:pointer; }
+.mu-payment-checkout-style-002:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:#d4af37; }
+.mu-payment-checkout-style-003:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { background:var(--theme-color-121214ff,#121214); color:var(--theme-color-ddddddff,#ddd); font-family:Tahoma,Arial,sans-serif; text-align:center; padding:60px; }

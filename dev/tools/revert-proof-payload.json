@@ -1,0 +1,95 @@
+[
+  {
+    "name": "The workspace refuses a package form that lost rows",
+    "file": "includes/commerce-core/Admin/GlobalCatalogWorkspace.php",
+    "search": [
+      "                // A package form that was cut short by the input limit would",
+      "                // save a package with fewer members than the operator wrote,",
+      "                // and would save it without saying so. It is refused before",
+      "                // anything is read, so nothing is written.",
+      "                PackageMemberPayload::assertComplete($input);"
+    ],
+    "replace": [],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "A package form that lost rows on the way in is refused"
+  },
+  {
+    "name": "The preview refuses a draft that lost rows",
+    "file": "includes/commerce-core/Admin/GlobalCatalogWorkspace.php",
+    "search": [
+      "        // The preview answers what the draft would save. A draft that lost",
+      "        // members on the way here would preview as fewer members than the",
+      "        // operator wrote, so it is refused rather than shown.",
+      "        if (strtolower(trim((string)($input['kind'] ?? 'product'))) === 'package') {",
+      "            PackageMemberPayload::assertComplete($input);",
+      "        }"
+    ],
+    "replace": [],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "A preview of a form that lost rows is refused"
+  },
+  {
+    "name": "The guard compares the declared count with the rows that arrived",
+    "file": "includes/commerce-core/Domain/Catalog/PackageMemberPayload.php",
+    "search": [
+      "        if ($declared === null) return true;",
+      "        return $received >= $declared;"
+    ],
+    "replace": [
+      "        if ($declared === null) return true;",
+      "        return true;"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "A form that lost rows on the way in did not arrive whole"
+  },
+  {
+    "name": "A declared count that is not a number is refused",
+    "file": "includes/commerce-core/Domain/Catalog/PackageMemberPayload.php",
+    "search": [
+      "        if (!preg_match('/^[0-9]{1,4}$/D', $text)) {",
+      "            throw new \\DomainException('The package member count is not a number of rows.');",
+      "        }"
+    ],
+    "replace": [],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "A count that is not a number is refused"
+  },
+  {
+    "name": "The package form declares the member rows it carries",
+    "file": "admincp/modules/commerce_core/feature/products.php",
+    "search": [
+      "                <input type=\"hidden\" name=\"member_count\" value=\"<?php echo count($catalogMemberRows); ?>\"",
+      "                    data-catalog-member-rows>"
+    ],
+    "replace": [],
+    "test": "dev/tests/admin-workspace.php",
+    "expect": "The package form declares how many member rows it carries"
+  },
+  {
+    "name": "The browser writes the declared count into the form",
+    "file": "admincp/js/commerce-catalog.js",
+    "search": [
+      "            var memberRows = $('[data-catalog-member-rows]', packageForm);",
+      "            if (memberRows) memberRows.value = String(cards.length);"
+    ],
+    "replace": [],
+    "test": "dev/tests/catalog-editor.js",
+    "runtime": "node",
+    "expect": "The package form declares the member rows it renders"
+  },
+  {
+    "name": "The browser keeps the declared count true when a row is removed",
+    "file": "admincp/js/commerce-catalog.js",
+    "search": [
+      "            var memberRows = $('[data-catalog-member-rows]', packageForm);",
+      "            if (memberRows) memberRows.value = String(cards.length);"
+    ],
+    "replace": [
+      "            var memberRows = $('[data-catalog-member-rows]', packageForm);",
+      "            if (memberRows && !memberRows.value) memberRows.value = String(cards.length);"
+    ],
+    "test": "dev/tests/catalog-editor.js",
+    "runtime": "node",
+    "expect": "The count the form carries follows the rows it renders"
+  }
+]

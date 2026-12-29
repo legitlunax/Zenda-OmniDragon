@@ -1,0 +1,562 @@
+/* ============================================================
+   OmniDragon "game" Template — Dark-Fantasy MMORPG HUD & Lexend Layer
+   Palette-agnostic via --gb-*, --theme-frame-*, --theme-color-*
+   Loaded before components/containers.css so shared frames win.
+   ============================================================ */
+
+/* ---------------- Global Lexend & Ambient Canvas ---------------- */
+body.game-template-body {
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body.game-template-body::before {
+    background:
+        radial-gradient(ellipse 85% 45% at 50% -6%, color-mix(in srgb, var(--gb-cyan) 14%, transparent), transparent 68%),
+        radial-gradient(ellipse 55% 40% at 95% 15%, color-mix(in srgb, var(--gb-blue) 12%, transparent), transparent 65%),
+        radial-gradient(ellipse 55% 35% at 8% 85%, color-mix(in srgb, var(--gb-blue) 9%, transparent), transparent 65%);
+}
+
+.game-template-body :is(h1, h2, h3, h4, h5, h6, .page-title, .section-title, .panel-title, .mu-panel-title) {
+    font-family: var(--font-display);
+}
+
+.game-template-body :is(button, input, select, textarea, .btn, .badge, .table th) {
+    font-family: var(--font-body);
+}
+
+.game-template-body :is(.game-hud-pill > strong, .gb-welcome-online-heading > strong, .gb-events-grid time b, .gb-ranking-value, .ev-clock strong, .ev-body time b, .nr-rank, .ma-balance strong, .cp-points-budget output, .cp-current-stats b, .commerce-summary-total > strong, .commerce-wallet-item strong, .workshop-chance strong) {
+    font-variant-numeric: tabular-nums;
+}
+
+/* ---------------- Card & Panel Headers ---------------- */
+.game-template-body .gb-home-card {
+    border-radius: 10px;
+    background: linear-gradient(155deg, color-mix(in srgb, var(--gb-panel-2) 86%, var(--gb-bg)), color-mix(in srgb, var(--gb-bg) 96%, var(--gb-panel)));
+}
+
+.game-template-body .gb-home-card > header,
+.game-template-body .panel-heading,
+.game-template-body .mu-panel-heading {
+    position: relative;
+    border-bottom-color: color-mix(in srgb, var(--gb-cyan) 24%, var(--gb-line));
+    background: linear-gradient(90deg, color-mix(in srgb, var(--gb-blue) 16%, var(--gb-panel-2)), color-mix(in srgb, var(--gb-panel) 94%, transparent));
+}
+
+.game-template-body .gb-home-card > header h2 {
+    gap: 10px;
+    font-size: 11.5px;
+    letter-spacing: .08em;
+}
+
+.game-template-body .gb-home-card > header h2 i {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border: 1px solid color-mix(in srgb, var(--gb-cyan) 34%, var(--gb-line));
+    border-radius: 7px;
+    background: linear-gradient(145deg, color-mix(in srgb, var(--gb-blue) 22%, var(--gb-panel-2)), var(--gb-bg));
+    color: var(--gb-cyan);
+    font-size: 12px;
+    box-shadow: 0 0 12px color-mix(in srgb, var(--gb-cyan) 18%, transparent);
+}
+
+.game-template-body .gb-home-card > header > a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border: 1px solid color-mix(in srgb, var(--gb-cyan) 24%, var(--gb-line));
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--gb-bg) 78%, transparent);
+    color: var(--gb-text) !important;
+    font-family: var(--font-display);
+    font-size: 8.5px;
+    transition: border-color .18s ease, background .18s ease, color .18s ease;
+}
+
+.game-template-body .gb-home-card > header > a:hover {
+    border-color: var(--gb-cyan);
+    background: color-mix(in srgb, var(--gb-blue) 22%, var(--gb-panel-2));
+    color: var(--gb-cyan) !important;
+}
+
+/* ---------------- Community Callout ---------------- */
+.game-template-body .gb-community {
+    border-radius: 10px;
+    background:
+        radial-gradient(circle at 0 50%, color-mix(in srgb, var(--gb-cyan) 16%, transparent), transparent 48%),
+        linear-gradient(140deg, color-mix(in srgb, var(--gb-blue) 18%, var(--gb-panel-2)), var(--gb-panel));
+}
+
+.game-template-body .gb-community > i {
+    border: 1px solid color-mix(in srgb, var(--gb-cyan) 32%, var(--gb-line));
+    box-shadow: 0 0 16px color-mix(in srgb, var(--gb-blue) 26%, transparent);
+}
+
+.game-template-body .gb-community a {
+    border-radius: 7px;
+    font-family: var(--font-display);
+    font-size: 9px;
+    letter-spacing: .1em;
+    transition: filter .18s ease, transform .18s ease;
+}
+
+.game-template-body .gb-community a:hover {
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+}
+
+/* ---------------- Systems Section & Page Titles ---------------- */
+.game-template-body .gb-systems-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid color-mix(in srgb, var(--gb-cyan) 26%, var(--gb-line));
+}
+
+.game-template-body .gb-systems-heading h2 {
+    position: relative;
+    padding-left: 14px;
+    font-size: 20px;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+.game-template-body .gb-systems-heading h2::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 3px;
+    bottom: 3px;
+    width: 4px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, var(--gb-cyan), var(--gb-blue));
+    box-shadow: 0 0 12px color-mix(in srgb, var(--gb-cyan) 50%, transparent);
+}
+
+.game-template-body .page-title {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding-left: 14px;
+    letter-spacing: .03em;
+    text-transform: uppercase;
+}
+
+.game-template-body .page-title::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 3px;
+    bottom: 3px;
+    width: 4px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, var(--gb-cyan), var(--gb-blue));
+    box-shadow: 0 0 10px color-mix(in srgb, var(--gb-cyan) 45%, transparent);
+}
+
+/* ---------------- Inner Page Hero Banners ---------------- */
+.game-template-body :is(.zi-hero, .nr-hero, .ev-hero, .ma-hero, .cs-hero, .dg-hero, .workshop-hero, .commerce-hero) {
+    border-radius: 12px;
+}
+
+/* ---------------- Downloads (.dg-*) ---------------- */
+.game-template-body .dg-hero {
+    background:
+        radial-gradient(ellipse 65% 85% at 90% 20%, color-mix(in srgb, var(--gb-cyan) 16%, transparent), transparent 64%),
+        linear-gradient(135deg, color-mix(in srgb, var(--gb-blue) 14%, var(--gb-panel-2)), var(--gb-panel));
+}
+
+.game-template-body .dg-nav a {
+    border-radius: 10px;
+    background: linear-gradient(145deg, color-mix(in srgb, var(--gb-panel-2) 86%, var(--gb-bg)), var(--gb-panel));
+    transition: border-color .2s ease, transform .2s ease, background .2s ease;
+}
+
+.game-template-body .dg-nav a:hover {
+    transform: translateY(-2px);
+    border-color: color-mix(in srgb, var(--gb-cyan) 50%, transparent);
+    background: linear-gradient(145deg, color-mix(in srgb, var(--gb-blue) 16%, var(--gb-panel-2)), var(--gb-panel-2));
+}
+
+.game-template-body .dg-nav b {
+    border: 1px solid color-mix(in srgb, var(--gb-cyan) 30%, var(--gb-line));
+    background: color-mix(in srgb, var(--gb-blue) 14%, var(--gb-bg));
+    color: var(--gb-cyan);
+    font-family: var(--font-mono);
+}
+
+.game-template-body .dg-card {
+    border-radius: 12px;
+    background: linear-gradient(155deg, color-mix(in srgb, var(--gb-panel-2) 80%, var(--gb-bg)), var(--gb-panel));
+    box-shadow: inset 0 1px 0 color-mix(in srgb, var(--theme-color-ffffffff, #fff) 8%, transparent);
+    transition: transform .2s ease, border-color .2s ease;
+}
+
+.game-template-body .dg-card:hover {
+    transform: translateY(-3px);
+    border-color: color-mix(in srgb, var(--gb-cyan) 52%, transparent);
+}
+
+.game-template-body .dg-card-glyph {
+    border-color: color-mix(in srgb, var(--gb-cyan) 32%, var(--gb-line));
+    background: linear-gradient(145deg, color-mix(in srgb, var(--gb-blue) 22%, var(--gb-panel-2)), var(--gb-bg));
+    box-shadow: 0 0 14px color-mix(in srgb, var(--gb-cyan) 18%, transparent);
+}
+
+.game-template-body .dg-download {
+    border-radius: 8px;
+    border-color: color-mix(in srgb, var(--gb-cyan) 55%, var(--gb-blue));
+    background: linear-gradient(135deg, var(--gb-blue) 0%, color-mix(in srgb, var(--gb-blue) 60%, var(--gb-cyan)) 100%);
+    color: var(--theme-button-text, var(--theme-color-ffffffff, #fff)) !important;
+    font-family: var(--font-display);
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    transition: filter .18s ease, transform .18s ease;
+}
+
+.game-template-body .dg-download:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+}
+
+.game-template-body .dg-download .dg-external {
+    color: inherit;
+    opacity: .85;
+}
+
+/* ---------------- Server Info & Chaos Machine (.zi-*) ---------------- */
+.game-template-body .zi-hero aside {
+    border-color: color-mix(in srgb, var(--gb-cyan) 38%, var(--gb-line));
+    border-radius: 10px;
+    background: linear-gradient(155deg, color-mix(in srgb, var(--gb-blue) 18%, var(--gb-panel-2)), color-mix(in srgb, var(--gb-bg) 90%, transparent));
+    box-shadow: inset 0 1px 0 color-mix(in srgb, var(--theme-color-ffffffff, #fff) 10%, transparent), 0 10px 26px var(--theme-color-00000059, rgba(0,0,0,.35));
+}
+
+.game-template-body .zi-tabs {
+    border-radius: 10px;
+    border-color: color-mix(in srgb, var(--gb-cyan) 24%, var(--gb-line));
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.game-template-body .zi-tabs button {
+    font-family: var(--font-display);
+    border-radius: 7px;
+}
+
+.game-template-body .zi-stats article,
+.game-template-body .zi-card,
+.game-template-body .zi-systems article {
+    border-radius: 10px;
+    transition: border-color .2s ease, transform .2s ease;
+}
+
+.game-template-body .zi-stats article:hover,
+.game-template-body .zi-systems article:hover {
+    transform: translateY(-2px);
+    border-color: color-mix(in srgb, var(--gb-cyan) 48%, transparent);
+}
+
+.game-template-body .zi-card > header {
+    border-bottom-color: color-mix(in srgb, var(--gb-cyan) 20%, var(--gb-line));
+    background: linear-gradient(90deg, color-mix(in srgb, var(--gb-blue) 14%, var(--gb-panel-2)), transparent);
+}
+
+.game-template-body .zi-vip div {
+    border-radius: 8px;
+    border-color: color-mix(in srgb, var(--gb-cyan) 22%, var(--gb-line));
+    background: linear-gradient(150deg, color-mix(in srgb, var(--gb-panel-2) 72%, transparent), var(--gb-bg));
+}
+
+.game-template-body .zi-mix-feature,
+.game-template-body .zi-mix-group {
+    border-radius: 10px;
+}
+
+/* ---------------- Events Calendar (.ev-*) ---------------- */
+.game-template-body .ev-card {
+    border-radius: 11px;
+}
+
+.game-template-body .ev-card .ev-art {
+    transition: transform .38s cubic-bezier(.22, 1, .36, 1);
+}
+
+.game-template-body .ev-card:hover .ev-art {
+    transform: scale(1.04);
+}
+
+.game-template-body .ev-clock {
+    border-radius: 10px;
+    border-color: color-mix(in srgb, var(--gb-cyan) 34%, var(--gb-line));
+    background: linear-gradient(150deg, color-mix(in srgb, var(--gb-blue) 16%, var(--gb-panel-2)), color-mix(in srgb, var(--gb-bg) 88%, transparent));
+}
+
+.game-template-body .ev-legend a {
+    font-family: var(--font-display);
+    border-color: color-mix(in srgb, var(--gb-cyan) 22%, var(--gb-line));
+    transition: border-color .18s ease, background .18s ease, color .18s ease, transform .18s ease;
+}
+
+.game-template-body .ev-legend a:hover,
+.game-template-body .ev-legend a.is-selected {
+    transform: translateY(-1px);
+    background: linear-gradient(135deg, color-mix(in srgb, var(--gb-blue) 22%, var(--gb-panel-2)), var(--gb-panel-2));
+}
+
+/* ---------------- Rankings & Guild Center (.nr-*) ---------------- */
+.game-template-body .nr-nav,
+.game-template-body .nr-table-shell,
+.game-template-body .nr-champion,
+.game-template-body .nr-index-card,
+.game-template-body .nr-guild-directory,
+.game-template-body .nr-guild-panel,
+.game-template-body .nr-guild-welcome,
+.game-template-body .nr-guild-how {
+    border-radius: 11px;
+}
+
+.game-template-body .nr-nav a {
+    font-family: var(--font-display);
+    border-radius: 7px;
+}
+
+.game-template-body .nr-rank {
+    box-shadow: inset 0 1px 0 color-mix(in srgb, var(--theme-color-ffffffff, #fff) 8%, transparent);
+}
+
+.game-template-body .nr-page .rankings-table thead th {
+    font-family: var(--font-display);
+    letter-spacing: .1em;
+}
+
+.game-template-body .nr-page .rankings-table tbody tr:hover {
+    background: color-mix(in srgb, var(--gb-blue) 12%, transparent) !important;
+}
+
+.game-template-body .nr-guild-stats > div {
+    border-radius: 10px;
+    border-color: color-mix(in srgb, var(--gb-cyan) 22%, var(--gb-line));
+    background: linear-gradient(145deg, color-mix(in srgb, var(--gb-panel-2) 86%, var(--gb-bg)), var(--gb-panel));
+}
+
+/* ---------------- Authentication (.zauth) ---------------- */
+.game-template-body .zauth {
+    border-radius: 16px;
+}
+
+.game-template-body .zauth-form {
+    background: linear-gradient(155deg, color-mix(in srgb, var(--gb-blue) 10%, var(--gb-panel-2)), var(--gb-bg));
+}
+
+.game-template-body .zauth-control {
+    border-radius: 8px;
+    border-color: color-mix(in srgb, var(--gb-cyan) 24%, var(--gb-line));
+    background: var(--gb-bg);
+}
+
+.game-template-body .zauth-control:focus-within {
+    border-color: var(--gb-cyan);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--gb-cyan) 18%, transparent);
+}
+
+.game-template-body .zauth-features b {
+    border-radius: 999px;
+    border-color: color-mix(in srgb, var(--gb-cyan) 32%, var(--gb-line));
+    background: color-mix(in srgb, var(--gb-panel) 84%, transparent);
+    font-family: var(--font-display);
+}
+
+.game-template-body .zauth-submit {
+    border-radius: 8px !important;
+    font-family: var(--font-display) !important;
+}
+
+/* ---------------- UserCP, Character Panel & MyAccount (.cp-*, .ma-*) ---------------- */
+.game-template-body .ucp-hub-nav {
+    border-radius: 10px;
+    border-color: color-mix(in srgb, var(--gb-cyan) 24%, var(--gb-line));
+}
+
+.game-template-body .ucp-hub-link {
+    border-radius: 7px;
+    font-family: var(--font-display);
+}
+
+.game-template-body .character-summary,
+.game-template-body .cp-service-menu,
+.game-template-body .character-action,
+.game-template-body .cp-points-budget {
+    border-radius: 10px;
+}
+
+.game-template-body .character-action > header {
+    border-bottom-color: color-mix(in srgb, var(--gb-cyan) 20%, var(--gb-line));
+    background: linear-gradient(90deg, color-mix(in srgb, var(--gb-blue) 14%, var(--gb-panel-2)), transparent);
+}
+
+.game-template-body .cp-service-link {
+    border-radius: 7px;
+    font-family: var(--font-display);
+}
+
+.game-template-body .ma-panel {
+    border-radius: 10px;
+}
+
+.game-template-body .ma-balance {
+    border-radius: 8px;
+    background: linear-gradient(155deg, color-mix(in srgb, var(--gb-panel-2) 72%, var(--gb-bg)), var(--gb-bg));
+    transition: border-color .18s ease, transform .18s ease;
+}
+
+.game-template-body .ma-balance:hover {
+    transform: translateY(-2px);
+    border-color: color-mix(in srgb, var(--gb-cyan) 45%, transparent);
+}
+
+.game-template-body .ma-action {
+    border-radius: 8px;
+    transition: background .18s ease, border-color .18s ease, transform .18s ease;
+}
+
+.game-template-body .ma-action:hover {
+    transform: translateX(2px);
+}
+
+/* ---------------- Commerce, Webshop & Workshop (.commerce-*, .workshop-*) ---------------- */
+.game-template-body .commerce-wallet,
+.game-template-body .commerce-summary,
+.game-template-body .commerce-history,
+.game-template-body .commerce-product-inner,
+.game-template-body .workshop-panel,
+.game-template-body .workshop-recipe-card {
+    border-radius: 11px;
+}
+
+.game-template-body .commerce-wallet-item {
+    border-radius: 8px;
+}
+
+.game-template-body .workshop-tab,
+.game-template-body .workshop-button,
+.game-template-body .commerce-cta {
+    border-radius: 8px;
+    font-family: var(--font-display);
+}
+
+/* ---------------- BattlePass (.muex-battlepass) ---------------- */
+.game-template-body .muex-battlepass .bp-section-heading h2 {
+    position: relative;
+    padding-left: 14px;
+    text-transform: uppercase;
+    letter-spacing: .03em;
+}
+
+.game-template-body .muex-battlepass .bp-section-heading h2::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 3px;
+    bottom: 3px;
+    width: 4px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, var(--gb-cyan), var(--gb-blue));
+    box-shadow: 0 0 10px color-mix(in srgb, var(--gb-cyan) 45%, transparent);
+}
+
+.game-template-body .muex-battlepass :is(
+    .bp-hero,
+    .bp-card,
+    .bp-rail-shell,
+    .bp-altar-workspace,
+    .bp-altar-aside,
+    .bp-history-wrap,
+    .bp-rule-card
+) {
+    border-radius: 11px;
+}
+
+.game-template-body .muex-battlepass .bp-subnav {
+    border-color: color-mix(in srgb, var(--gb-cyan) 28%, var(--gb-line));
+}
+
+.game-template-body .muex-battlepass :is(.bp-card, .bp-rule-card, .source-card, .tier-reward):hover:not(:disabled) {
+    box-shadow: 0 0 18px color-mix(in srgb, var(--gb-cyan) 14%, transparent), 0 10px 24px rgba(0, 0, 0, .28);
+}
+
+.game-template-body .muex-battlepass .tier-reward.premium:hover {
+    box-shadow: 0 0 18px rgba(241, 191, 112, .18), 0 10px 24px rgba(0, 0, 0, .28);
+}
+
+/* ---------------- Footer Refinement ---------------- */
+.game-template-body .footer {
+    border-top-color: color-mix(in srgb, var(--gb-cyan) 24%, var(--gb-line)) !important;
+    background:
+        radial-gradient(ellipse 60% 45% at 50% 0, color-mix(in srgb, var(--gb-blue) 16%, transparent), transparent 70%),
+        linear-gradient(180deg, color-mix(in srgb, var(--gb-panel) 94%, var(--gb-bg)), var(--gb-bg)) !important;
+}
+
+.game-template-body .zf-brand,
+.game-template-body .zf nav,
+.game-template-body .zf-bottom {
+    border-radius: 11px;
+    background: linear-gradient(155deg, color-mix(in srgb, var(--gb-panel-2) 72%, var(--gb-panel)), var(--gb-panel));
+}
+
+.game-template-body .zf-brand > a:first-child span {
+    border-color: color-mix(in srgb, var(--gb-cyan) 32%, var(--gb-line));
+    background: linear-gradient(145deg, color-mix(in srgb, var(--gb-blue) 22%, var(--gb-panel-2)), var(--gb-bg));
+}
+
+.game-template-body .zf nav h3 i {
+    border-color: color-mix(in srgb, var(--gb-cyan) 30%, var(--gb-line));
+    background: color-mix(in srgb, var(--gb-blue) 16%, var(--gb-bg));
+}
+
+/* ---------------- Reduced Motion & Mobile ---------------- */
+@media (max-width: 600px) {
+    .game-template-body .gb-systems-heading h2,
+    .game-template-body .page-title {
+        font-size: 17px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .game-template-body :is(
+        .gb-home-card > header > a,
+        .gb-community a,
+        .dg-nav a,
+        .dg-card,
+        .dg-download,
+        .zi-stats article,
+        .zi-systems article,
+        .ev-card .ev-art,
+        .ev-legend a,
+        .ma-balance,
+        .ma-action
+    ) {
+        transition: none;
+    }
+    .game-template-body :is(
+        .gb-community a,
+        .dg-nav a,
+        .dg-card,
+        .dg-download,
+        .zi-stats article,
+        .zi-systems article,
+        .ev-card:hover .ev-art,
+        .ev-legend a,
+        .ma-balance,
+        .ma-action
+    ):hover {
+        transform: none;
+    }
+}

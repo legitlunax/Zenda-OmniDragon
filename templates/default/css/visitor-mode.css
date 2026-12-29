@@ -1,0 +1,10 @@
+.visitor-mode{max-width:1200px;margin:0 auto 28px;color:var(--gb-text,var(--theme-color-e1effbff,#e1effb));border:1px solid var(--gb-line,var(--theme-color-293e58ff,#293e58));border-radius:16px;background:var(--gb-panel,var(--theme-color-101e31ff,#101e31));overflow:hidden}
+.visitor-hero{display:flex;align-items:center;gap:22px;padding:32px;background:linear-gradient(120deg,var(--theme-color-38bdf81f,rgba(56,189,248,.12)),transparent)}
+.visitor-emblem{display:grid;place-items:center;flex-shrink:0;width:72px;height:72px;font-size:30px;border-radius:18px;background:var(--theme-color-38bdf81f,rgba(56,189,248,.12));color:var(--gb-cyan,var(--theme-color-70caffff,#70caff))}
+.visitor-badge{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--gb-cyan,var(--theme-color-70caffff,#70caff))}
+.visitor-mode h1{margin:8px 0 10px;font-size:30px;color:inherit}.visitor-mode p{margin:0;line-height:1.7;color:var(--gb-muted,var(--theme-color-9eb3caff,#9eb3ca))}
+.visitor-notice{display:flex;align-items:center;gap:14px;margin:0 28px 24px;padding:16px;border:1px solid var(--gb-line,var(--theme-color-293e58ff,#293e58));border-radius:10px;background:var(--theme-color-0000001f,rgba(0,0,0,.12))}
+.visitor-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:0 28px 28px}
+.visitor-features article{padding:22px;border:1px solid var(--gb-line,var(--theme-color-293e58ff,#293e58));border-radius:12px;min-width:0}.visitor-mode h2{margin:0 0 10px;font-size:17px;line-height:1.4;color:inherit}
+.visitor-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:24px 28px;border-top:1px solid var(--gb-line,var(--theme-color-293e58ff,#293e58))}.visitor-actions>div{flex:1 1 260px}.visitor-actions .btn{white-space:normal}
+@media(max-width:760px){.visitor-features{grid-template-columns:1fr}.visitor-hero{padding:24px 20px;align-items:flex-start;gap:14px}.visitor-emblem{width:48px;height:48px;font-size:22px}.visitor-mode h1{font-size:24px}.visitor-notice{margin:0 20px 20px}.visitor-features{padding:0 20px 20px}.visitor-actions{padding:20px}}

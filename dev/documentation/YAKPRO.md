@@ -1,0 +1,13 @@
+# YAK Pro code protection
+
+New packages use YAK Pro 3.0.0 (commit 96cb73bbdd3021ed498543215e3b12e8860311c0), with PHP-Parser 5.6.2 (commit 3a454ca033b9e06b63282ce19562e892747449bb). Both are installed under license/private/commercial/tools/yakpro-po, including PHP-Parser in its PHP-Parser subdirectory. References: https://github.com/pk-fr/yakpro-po and https://github.com/nikic/PHP-Parser.
+
+The owner adapter prepares isolated PHP-only copies, inserts the license gate after declarations and inside namespaces, and runs the upstream CLI. Inline HTML becomes equivalent echo statements. YAK Pro obfuscates strings and if/loop control flow. Variables, functions, classes, properties and namespaces keep their names because the CMS shares include scope and uses dynamic loading/callbacks. Statement shuffling is disabled. Original application files remain editable and unchanged.
+
+Generated PHP runs directly in PHP. YAK Pro and PHP-Parser are build-time dependencies, not runtime dependencies; neither belongs in customer ZIPs. The owner CLI uses its existing PHP configuration with json/tokenizer enabled. No native loader, Composer install, PATH change, php.ini modification or Apache configuration change is required for the new protection workflow.
+
+Offline Ed25519 domain licensing retains the existing format and signing key. The ZIP bundles sodium_compat 1.23.0 and random_compat 9.99.100, their source/autoloaders and licenses, under includes/backend/vendor. Sodium is used when already available; otherwise verification uses the bundled PHP implementation. random_compat's PHP 7+ release uses the built-in random_bytes/random_int functions. No online activation or download is required.
+
+Build validation checks the frozen manifest, every backend application class and bundled dependency hash, PHP compilation of every protected output, real execution semantics, payment-runtime autoloading, domain gates, installer schemas and AdminCP filesystem dependencies. ZIP entries are rehashed; license/runtime files are extracted to an isolated folder and executed in a fresh PHP -n process without PHPBolt, native Sodium, YAK Pro or PHP-Parser. Runtime library omissions block publication.
+
+Obfuscation makes code harder to understand, but the server operator can still modify or reverse-engineer it. PHP-only signing cannot promise secure in-memory erasure; the owner worker is short-lived and avoids exposing keys in process arguments or error output. Existing PHPBolt packages retain their historical requirements and must be regenerated to use YAK Pro. Linux, real MSSQL and payment-provider execution require separate deployment verification.

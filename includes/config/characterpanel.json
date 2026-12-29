@@ -1,0 +1,298 @@
+{
+    "active": true,
+    "actions": {
+        "addstats": {
+            "active": true,
+            "zen_cost": 0,
+            "credit_config": 0,
+            "credit_cost": 0,
+            "required_level": 1,
+            "max_stats": 32767,
+            "minimum_limit": 1
+        },
+        "resetstats": {
+            "active": true,
+            "zen_cost": 0,
+            "credit_config": 0,
+            "credit_cost": 0
+        },
+        "reset": {
+            "active": false,
+            "zen_cost": 1000000,
+            "credit_config": 0,
+            "credit_cost": 0,
+            "required_level": 350,
+            "maximum_resets": 9999,
+            "keep_stats": false,
+            "points_reward": 700,
+            "multiply_points": true,
+            "clear_inventory": false,
+            "revert_class": false,
+            "reward_config": 0,
+            "reward_credits": 0
+        },
+        "clearpk": {
+            "active": true,
+            "zen_cost": 1000000,
+            "credit_config": 0,
+            "credit_cost": 0
+        },
+        "unstick": {
+            "active": true,
+            "zen_cost": 0,
+            "credit_config": 0,
+            "credit_cost": 0,
+            "map": 0,
+            "x": 125,
+            "y": 125
+        },
+        "grandreset": {
+            "active": true,
+            "zen_cost": 50000000,
+            "required_level": 400,
+            "required_resets": 1000,
+            "keep_stats": true,
+            "points_reward": 0,
+            "multiply_points": false,
+            "reward_config": 1,
+            "reward_credits": 150
+        },
+        "rename": {
+            "credit_config": 0,
+            "active": true,
+            "credit_cost": 0,
+            "zen_cost": 50000000
+        },
+        "classchange": {
+            "credit_config": 0,
+            "active": true,
+            "credit_cost": 0,
+            "zen_cost": 50000000
+        },
+        "clearskilltree": {
+            "active": false,
+            "zen_cost": 1000001,
+            "credit_config": 0,
+            "credit_cost": 0,
+            "required_level": 400,
+            "required_master_level": 1
+        }
+    },
+    "classchange": {
+        "equipment_slots": 12,
+        "allowed_classes": [
+            0,
+            16,
+            32,
+            48
+        ],
+        "item_bytes": 16,
+        "inventory_bytes": 3776
+    },
+    "rename_references": [
+        [
+            "CustomAchievementsCount",
+            "Name"
+        ],
+        [
+            "CustomAchievementsLevel",
+            "Name"
+        ],
+        [
+            "CustomAchievementsUser",
+            "Name"
+        ],
+        [
+            "CustomAttack",
+            "Name"
+        ],
+        [
+            "CustomAttackOffline",
+            "Name"
+        ],
+        [
+            "CustomBattlePassData",
+            "Name"
+        ],
+        [
+            "CustomBattlePassReward",
+            "Name"
+        ],
+        [
+            "CustomChat",
+            "Name"
+        ],
+        [
+            "CustomCommandDelay",
+            "Name"
+        ],
+        [
+            "CustomFlag",
+            "Name"
+        ],
+        [
+            "CustomNpcQuest",
+            "Name"
+        ],
+        [
+            "CustomQuest",
+            "Name"
+        ],
+        [
+            "CustomSkin",
+            "Name"
+        ],
+        [
+            "CustomStore",
+            "Name"
+        ],
+        [
+            "CustomStoreOffline",
+            "Name"
+        ],
+        [
+            "EventEntryCount",
+            "Name"
+        ],
+        [
+            "EventLeoTheHelper",
+            "Name"
+        ],
+        [
+            "EventSantaClaus",
+            "Name"
+        ],
+        [
+            "Gens_Duprian",
+            "Name"
+        ],
+        [
+            "Gens_Rank",
+            "Name"
+        ],
+        [
+            "Gens_Reward",
+            "Name"
+        ],
+        [
+            "Gens_Varnert",
+            "Name"
+        ],
+        [
+            "GremoryCase",
+            "Name"
+        ],
+        [
+            "GuildMember",
+            "Name"
+        ],
+        [
+            "HelperData",
+            "Name"
+        ],
+        [
+            "MasterSkillTree",
+            "Name"
+        ],
+        [
+            "OptionData",
+            "Name"
+        ],
+        [
+            "PShopItemValue",
+            "Name"
+        ],
+        [
+            "QuestKillCount",
+            "Name"
+        ],
+        [
+            "QuestWorld",
+            "Name"
+        ],
+        [
+            "RankingBattleRoyale",
+            "Name"
+        ],
+        [
+            "RankingBloodCastle",
+            "Name"
+        ],
+        [
+            "RankingCastleSiegeKills",
+            "Name"
+        ],
+        [
+            "RankingCastleSiegeTime",
+            "Name"
+        ],
+        [
+            "RankingChaosCastle",
+            "Name"
+        ],
+        [
+            "RankingDemonGuardian",
+            "Name"
+        ],
+        [
+            "RankingDevilSquare",
+            "Name"
+        ],
+        [
+            "RankingDuel",
+            "Name"
+        ],
+        [
+            "RankingIllusionTemple",
+            "Name"
+        ],
+        [
+            "RankingKingGuild",
+            "Name"
+        ],
+        [
+            "RankingKingPlayer",
+            "Name"
+        ],
+        [
+            "RankingPvpChampionship",
+            "Name"
+        ],
+        [
+            "RankingTvT",
+            "Name"
+        ],
+        [
+            "T_CGuid",
+            "Name"
+        ],
+        [
+            "T_FriendMain",
+            "Name"
+        ],
+        [
+            "T_FriendList",
+            "FriendName"
+        ],
+        [
+            "T_FriendMail",
+            "FriendName"
+        ],
+        [
+            "T_WaitFriend",
+            "FriendName"
+        ],
+        [
+            "Guild",
+            "G_Master"
+        ],
+        [
+            "ZendaWeb_GUILD_REQUESTS",
+            "CharacterName"
+        ],
+        [
+            "ZendaWeb_GUILD_CHAT",
+            "CharacterName"
+        ]
+    ]
+}

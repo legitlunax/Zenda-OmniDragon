@@ -1,0 +1,159 @@
+[
+  {
+    "name": "The market falls back to ZEN again",
+    "file": "includes/commerce-core/Domain/Market/MarketService.php",
+    "search": [
+      "        $declared = $this->config['allowed_currencies'];",
+      "        try {",
+      "            $narrowed = (new CurrencyCatalog($this->adapter->currencies()->definitions()))->narrow($declared);",
+      "            $this->config['allowed_currencies'] = $narrowed['allowed'];",
+      "            $this->refusedCurrencies = $narrowed['refused'];",
+      "        } catch (\\Throwable $error) {",
+      "            $this->currencyFailure = 'the commerce currency registry could not be read';",
+      "            $this->config['allowed_currencies'] = [];",
+      "        }"
+    ],
+    "replace": [
+      "        if ($this->config['allowed_currencies'] === null) {",
+      "            $activeCurrencies = [];",
+      "            try {",
+      "                $activeCurrencies = array_keys((new CurrencyCatalog($this->adapter->currencies()->definitions()))->active());",
+      "            } catch (\\Throwable $error) {}",
+      "            if (empty($activeCurrencies)) {",
+      "                $activeCurrencies = ['ZEN'];",
+      "            }",
+      "            $this->config['allowed_currencies'] = $activeCurrencies;",
+      "        }"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "A registry with no active currency leaves the market unavailable."
+  },
+  {
+    "name": "The market stops refusing to price without a currency",
+    "file": "includes/commerce-core/Domain/Market/MarketService.php",
+    "search": [
+      "        $this->assertEnabled();",
+      "        $this->assertPricable();",
+      "        Sql::account($sellerAccount);"
+    ],
+    "replace": [
+      "        $this->assertEnabled();",
+      "        Sql::account($sellerAccount);"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "The refusal says the market is unavailable, and not that the currency is unauthorized."
+  },
+  {
+    "name": "The market's configuration owner stops refusing an unknown setting",
+    "file": "includes/commerce-core/Config/MarketSettings.php",
+    "search": [
+      "        $unknown = array_diff(array_keys($config), array_keys(self::DEFAULTS), ['allowed_currencies']);",
+      "        if ($unknown) {",
+      "            throw new \\DomainException('Unknown Player Item Market setting: '.implode(', ', $unknown).'.');",
+      "        }"
+    ],
+    "replace": [
+      "        $unknown = [];"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "An unknown market setting is refused instead of being ignored"
+  },
+  {
+    "name": "The market stops validating the configuration it is given",
+    "file": "includes/commerce-core/Domain/Market/MarketService.php",
+    "search": [
+      "        $this->config = MarketSettings::validate($config);"
+    ],
+    "replace": [
+      "        $this->config = array_merge(MarketSettings::defaults(), $config, ['allowed_currencies' => $config['allowed_currencies'] ?? null]);"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "The market refuses a configuration it does not understand"
+  },
+  {
+    "name": "The market's declaration wins outright again",
+    "file": "includes/commerce-core/Domain/Market/MarketService.php",
+    "search": [
+      "        $declared = $this->config['allowed_currencies'];",
+      "        try {",
+      "            $narrowed = (new CurrencyCatalog($this->adapter->currencies()->definitions()))->narrow($declared);",
+      "            $this->config['allowed_currencies'] = $narrowed['allowed'];",
+      "            $this->refusedCurrencies = $narrowed['refused'];",
+      "        } catch (\\Throwable $error) {",
+      "            $this->currencyFailure = 'the commerce currency registry could not be read';",
+      "            $this->config['allowed_currencies'] = [];",
+      "        }"
+    ],
+    "replace": [
+      "        $declared = $this->config['allowed_currencies'];",
+      "        try {",
+      "            $active = array_keys((new CurrencyCatalog($this->adapter->currencies()->definitions()))->active());",
+      "            $this->config['allowed_currencies'] = $declared === null ? $active : $declared;",
+      "            $this->refusedCurrencies = [];",
+      "        } catch (\\Throwable $error) {",
+      "            $this->currencyFailure = 'the commerce currency registry could not be read';",
+      "            $this->config['allowed_currencies'] = [];",
+      "        }"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "A declaration never widens the registry"
+  },
+  {
+    "name": "The market stops naming the currency the registry refused",
+    "file": "includes/commerce-core/Domain/Market/MarketService.php",
+    "search": [
+      "        if ($this->currencyFailure === null && $this->config['allowed_currencies'] === []) {",
+      "            $this->currencyFailure = $this->refusedCurrencies === []",
+      "                ? 'no commerce currency is available'",
+      "                : 'the declared price currencies are not active in the commerce currency registry: '.implode(', ', $this->refusedCurrencies);",
+      "        }"
+    ],
+    "replace": [
+      "        if ($this->currencyFailure === null && $this->config['allowed_currencies'] === []) {",
+      "            $this->currencyFailure = 'no commerce currency is available';",
+      "        }"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "The refusal names the declared currency the registry did not allow."
+  },
+  {
+    "name": "The market stops refusing a currency the registry never heard of",
+    "file": "includes/commerce-core/Domain/Economy/CurrencyCatalog.php",
+    "search": [
+      "            if (in_array($code, $active, true)) {",
+      "                if (!in_array($code, $allowed, true)) {",
+      "                    $allowed[] = $code;",
+      "                }",
+      "                continue;",
+      "            }"
+    ],
+    "replace": [
+      "            if (in_array($code, $active, true) || !isset($this->registry[$code])) {",
+      "                if (!in_array($code, $allowed, true)) {",
+      "                    $allowed[] = $code;",
+      "                }",
+      "                continue;",
+      "            }"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "A declaration naming an unknown currency leaves the market unavailable."
+  },
+  {
+    "name": "The currency registry stops being the ceiling",
+    "file": "includes/commerce-core/Domain/Economy/CurrencyCatalog.php",
+    "search": [
+      "        $active = array_keys($this->active());",
+      "        if ($declared === null) {",
+      "            return ['allowed' => $active, 'refused' => []];",
+      "        }"
+    ],
+    "replace": [
+      "        $active = array_keys($this->registry);",
+      "        if ($declared === null) {",
+      "            return ['allowed' => $active, 'refused' => []];",
+      "        }"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "A registry with no active currency leaves the market unavailable."
+  }
+]

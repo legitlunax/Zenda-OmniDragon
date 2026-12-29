@@ -1,0 +1,22 @@
+
+	<!--
+		body {
+			background: var(--theme-color-ffffffff,#ffffff);
+			font-family: Arial, Helvetica, sans-serif;
+			color: var(--theme-color-333333ff,#333333);
+			margin: 0px;
+			padding: 0px;
+			min-width: 600px;
+		}
+		.errorHead {
+			text-align: center;
+			background: var(--theme-color-176093ff,#176093);
+			padding: 100px 0px 10px 0px;
+		}
+		.errorContent {
+			width: 600px;
+			padding: 20px;
+			margin: 0px auto;
+		}
+	-->
+	

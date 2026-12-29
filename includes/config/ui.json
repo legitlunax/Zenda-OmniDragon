@@ -1,0 +1,348 @@
+{
+    "version": 1,
+    "footer_icons": {
+        "explore": "fa-compass",
+        "account": "fa-shield-halved",
+        "community": "fa-users",
+        "legal": "fa-scale-balanced"
+    },
+    "event_category_icons": {
+        "all": "fa-layer-group",
+        "event": "fa-shield-halved",
+        "invasion": "fa-dragon",
+        "boss": "fa-crown"
+    },
+    "nav_glow": {
+        "enabled": true,
+        "palette": [
+            "#4ac7ff",
+            "#a78bfa",
+            "#34d399",
+            "#fbbf24",
+            "#fb7185",
+            "#22d3ee",
+            "#f97316",
+            "#a3e635",
+            "#f472b6",
+            "#38bdf8"
+        ]
+    },
+    "info_tabs": {
+        "overview": {
+            "icon": "fa-shield-halved"
+        },
+        "progress": {
+            "icon": "fa-arrow-trend-up"
+        },
+        "systems": {
+            "icon": "fa-gears"
+        },
+        "mixes": {
+            "icon": "fa-flask"
+        },
+        "commands": {
+            "icon": "fa-terminal"
+        },
+        "maps": {
+            "icon": "fa-map"
+        },
+        "events": {
+            "icon": "fa-calendar-days"
+        }
+    },
+    "download_sections": [
+        {
+            "enabled": "show_apk_downloads",
+            "type": 4,
+            "id": "android",
+            "title": "android",
+            "info": "androidInfo",
+            "icon": "fa-brands fa-android"
+        },
+        {
+            "enabled": "show_client_downloads",
+            "type": 1,
+            "id": "client",
+            "title": "pc",
+            "info": "clientInfo",
+            "icon": "fa-solid fa-gamepad"
+        },
+        {
+            "enabled": "show_patch_downloads",
+            "type": 2,
+            "id": "patches",
+            "title": "patch",
+            "info": "patchInfo",
+            "icon": "fa-solid fa-arrows-rotate"
+        },
+        {
+            "enabled": "show_tool_downloads",
+            "type": 3,
+            "id": "tools",
+            "title": "tool",
+            "info": "toolInfo",
+            "icon": "fa-solid fa-screwdriver-wrench"
+        }
+    ],
+    "item_tooltip": {
+        "item": "Item",
+        "durability": "Durability: [",
+        "harmony": "[Jewel of Harmony] ",
+        "serial": "Serial: "
+    },
+    "commerce": {
+        "gateway_icons": {
+            "stripe": "fa-brands fa-stripe",
+            "xsolla": "fa-solid fa-credit-card",
+            "paymentwall": "fa-solid fa-credit-card",
+            "paypal": "fa-brands fa-paypal",
+            "mercadopago": "fa-solid fa-handshake",
+            "tebex": "fa-solid fa-basket-shopping",
+            "test": "fa-solid fa-flask"
+        },
+        "coin_icons": {
+            "wcoinc": "fa-coins",
+            "wcoinp": "fa-gem",
+            "goblinpoint": "fa-dragon",
+            "ruud": "fa-fire-flame-simple"
+        },
+        "vip_tiers": {
+            "1": "VIP Bronze",
+            "2": "VIP Silver",
+            "3": "VIP Gold"
+        },
+        "vote_tabs": {
+            "voting": "fa-check-to-slot",
+            "sharing": "fa-share-nodes",
+            "exchanging": "fa-gift",
+            "discord": "fa-brands fa-discord"
+        }
+    },
+    "market": {
+        "tabs": {
+            "browse": {
+                "label": "Browse",
+                "subtitle": "Characters for sale",
+                "icon": "fa-magnifying-glass"
+            },
+            "sell": {
+                "label": "Sell",
+                "subtitle": "Manage your listings",
+                "icon": "fa-tag"
+            },
+            "history": {
+                "label": "History",
+                "subtitle": "Sales and purchases",
+                "icon": "fa-clock-rotate-left"
+            }
+        },
+        "stat_labels": {
+            "cLevel": "Level",
+            "ResetCount": "Resets",
+            "MasterResetCount": "Grand Resets",
+            "Strength": "Strength",
+            "Dexterity": "Agility",
+            "Vitality": "Vitality",
+            "Energy": "Energy",
+            "Leadership": "Command",
+            "Money": "Zen"
+        }
+    },
+    "route_stylesheets": {
+        "battlepass": [
+            "battlepass.css"
+        ],
+        "character": [
+            "profile-rankings.css",
+            "player-profile.css",
+            "item-market.css",
+            "character-armory.css"
+        ],
+        "character-market": [
+            "character-market.css",
+            "item-market.css",
+            "character-armory.css"
+        ],
+        "news": [
+            "components/news-list.css"
+        ],
+        "login": [
+            "auth-gaming.css"
+        ],
+        "register": [
+            "auth-gaming.css"
+        ],
+        "downloads": [
+            "downloads-gaming.css"
+        ],
+        "info": [
+            "event-calendar.css"
+        ],
+        "events": [
+            "event-calendar.css"
+        ],
+        "castlesiege": [
+            "newrankings.css"
+        ],
+        "profile-player": [
+            "item-market.css",
+            "character-armory.css",
+            "profile-rankings.css",
+            "player-profile.css"
+        ],
+        "profile-guild": [
+            "profile-rankings.css"
+        ],
+        "rankings": [
+            "newrankings.css"
+        ],
+        "newrankings": [
+            "newrankings.css"
+        ],
+        "usercp-character": [
+            "characterpanel.css",
+            "character-picker.css",
+            "character-market.css",
+            "gift-code.css"
+        ],
+        "usercp-myaccount": [
+            "characterpanel.css",
+            "character-picker.css",
+            "character-market.css",
+            "myaccounts.css",
+            "gift-code.css"
+        ],
+        "lottery": [
+            "lottery.css"
+        ],
+        "usercp-giftcode": [
+            "components/usercp-myaccount.css",
+            "gift-code.css"
+        ],
+        "usercp-guilds": [
+            "guilds.css",
+            "character-picker.css"
+        ],
+        "usercp-vipshop": [
+            "commerce.css"
+        ],
+        "usercp-voteshop": [
+            "commerce.css",
+            "social-shares.css"
+        ],
+        "usercp-itemmarket": [
+            "commerce.css",
+            "item-market.css"
+        ],
+        "usercp-workshop": [
+            "workshop.css",
+            "commerce.css",
+            "item-market.css"
+        ],
+        "workshop": [
+            "workshop.css",
+            "commerce.css",
+            "item-market.css"
+        ],
+        "market": [
+            "commerce.css",
+            "item-market.css"
+        ],
+        "usercp-warehouse": [
+            "commerce.css",
+            "item-market.css"
+        ],
+        "warehouse": [
+            "commerce.css",
+            "item-market.css"
+        ],
+        "usercp-webshop": [
+            "commerce.css",
+            "item-market.css"
+        ],
+        "webshop": [
+            "commerce.css",
+            "item-market.css"
+        ],
+        "tos": [
+            "legal-blue.css"
+        ],
+        "privacy": [
+            "legal-blue.css"
+        ],
+        "refunds": [
+            "legal-blue.css"
+        ],
+        "rules": [
+            "legal-blue.css"
+        ]
+    },
+    "home_stylesheets": [
+        "components/home-events.css",
+        "components/home-new-players.css",
+        "components/home-news.css",
+        "components/home-rankings.css",
+        "components/home-systems.css"
+    ],
+    "hero_copy": {
+        "workshop": {
+            "eyebrow": "CHAOS WORKSHOP",
+            "title": "The Item Workshop",
+            "lead": "Choose your recipe. Bring your materials. Forge what comes next.",
+            "storage": "Warehouse in & out",
+            "recipes": "Recipes",
+            "workbench": "Workbench",
+            "latest_result": "Latest result",
+            "recipe_loaded": "Recipe loaded",
+            "market": "Player market"
+        },
+        "webshop": {
+            "badge": "CommerceCore Dynamic Webshop",
+            "title": "Armory & Custom Item Webshop",
+            "lead": "Browse weapons, armor sets, jewel bundles, or forge custom items with live MU Online tooltip previews and multi-vault atomic delivery.",
+            "visitor": "Visitor Mode",
+            "visitor_hint": "Log in to purchase items",
+            "online": "Account Online",
+            "online_hint": "Disconnect from game server before purchasing",
+            "ready": "Ready for Delivery",
+            "ready_hint": "Offline verified \u00b7 CAS multi-vault active",
+            "vault_fallback": "Primary Vault #0"
+        },
+        "warehouse": {
+            "badge": "Account Warehouse",
+            "title": "Main Account Warehouse",
+            "lead": "Inspect your main warehouse in real time, click any item for full authentic MU Online attributes, or make it the active in-game warehouse.",
+            "online": "Account Online",
+            "online_hint": "Disconnect to switch active vault",
+            "offline": "Account Offline",
+            "offline_hint": "Active Vault: #"
+        }
+    },
+    "workshop_copy": {
+        "eyebrow": "THE RECIPE BOOK",
+        "title": "What will you forge?",
+        "lead": "Inspect an item to see its stats. Open a recipe to prepare it at the Workbench.",
+        "latest": "View latest result",
+        "empty_title": "The forge is waiting",
+        "empty_lead": "No Workshop recipes are available yet.",
+        "search_label": "Search recipes",
+        "search_placeholder": "Find a recipe or item...",
+        "category_label": "Recipe category",
+        "all_recipes": "All recipes",
+        "recipes": "recipes",
+        "no_match": "No recipes match your search.",
+        "materials_only": "Materials only",
+        "base_chance": "base chance",
+        "default_type": "Workshop recipe",
+        "ingredient": "ingredient requirement",
+        "output": "possible output",
+        "pending_title": "Mix awaiting confirmation",
+        "pending_lead": "Recover the original result before starting another mix with those items.",
+        "pending_action": "Recover pending mix",
+        "success_chance": "success chance"
+    },
+    "logo_default_size": [
+        1983,
+        793
+    ]
+}

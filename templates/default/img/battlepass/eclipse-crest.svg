@@ -1,0 +1,301 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" fill="none" role="img" aria-label="BattlePass Logo">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@800;900&amp;display=swap');
+      .bp-logo-main {
+        font-family: 'Cinzel', 'Cinzel Decorative', 'Trajan Pro', 'Georgia', serif;
+        font-weight: 900;
+        text-anchor: middle;
+      }
+      .bp-logo-sub {
+        font-family: 'Cinzel', 'Trajan Pro', 'Verdana', sans-serif;
+        font-weight: 800;
+        text-anchor: middle;
+      }
+    </style>
+
+    <!-- Glowing auras -->
+    <radialGradient id="bgCyanAura" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#42c7ee" stop-opacity="0.45"/>
+      <stop offset="35%" stop-color="#197a9c" stop-opacity="0.2"/>
+      <stop offset="70%" stop-color="#0e3752" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#07111e" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="bgGoldAura" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#ffe394" stop-opacity="0.4"/>
+      <stop offset="40%" stop-color="#d49a37" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#915814" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="gemCyan" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#e8fdff"/>
+      <stop offset="30%" stop-color="#55dcff"/>
+      <stop offset="70%" stop-color="#1493c4"/>
+      <stop offset="100%" stop-color="#043c57"/>
+    </radialGradient>
+
+    <radialGradient id="gemRuby" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ffe4e4"/>
+      <stop offset="30%" stop-color="#ff4757"/>
+      <stop offset="70%" stop-color="#b31224"/>
+      <stop offset="100%" stop-color="#4d030c"/>
+    </radialGradient>
+
+    <!-- Metallic Gold Gradients -->
+    <linearGradient id="goldLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffce8"/>
+      <stop offset="22%" stop-color="#ffdf88"/>
+      <stop offset="50%" stop-color="#e5a943"/>
+      <stop offset="78%" stop-color="#9a5f18"/>
+      <stop offset="100%" stop-color="#ffdb7e"/>
+    </linearGradient>
+
+    <linearGradient id="goldHori" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8a5314"/>
+      <stop offset="20%" stop-color="#f5cb6c"/>
+      <stop offset="50%" stop-color="#fff8db"/>
+      <stop offset="80%" stop-color="#f5cb6c"/>
+      <stop offset="100%" stop-color="#8a5314"/>
+    </linearGradient>
+
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#543615"/>
+      <stop offset="50%" stop-color="#2a1906"/>
+      <stop offset="100%" stop-color="#150b02"/>
+    </linearGradient>
+
+    <!-- Blade & Steel Gradients -->
+    <linearGradient id="steelBlade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="30%" stop-color="#bce8ff"/>
+      <stop offset="65%" stop-color="#4a8dae"/>
+      <stop offset="100%" stop-color="#173449"/>
+    </linearGradient>
+
+    <!-- Shield Background -->
+    <linearGradient id="shieldBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#13263b"/>
+      <stop offset="45%" stop-color="#0a1726"/>
+      <stop offset="100%" stop-color="#040a12"/>
+    </linearGradient>
+
+    <!-- 3D Text Face Gold -->
+    <linearGradient id="textGoldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="12%" stop-color="#fff7d6"/>
+      <stop offset="38%" stop-color="#fed679"/>
+      <stop offset="58%" stop-color="#d68f27"/>
+      <stop offset="78%" stop-color="#8a4d0f"/>
+      <stop offset="88%" stop-color="#f6be59"/>
+      <stop offset="100%" stop-color="#fff0ba"/>
+    </linearGradient>
+
+    <linearGradient id="textPassGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="18%" stop-color="#e3f8ff"/>
+      <stop offset="42%" stop-color="#73d9f7"/>
+      <stop offset="68%" stop-color="#1f8cb5"/>
+      <stop offset="88%" stop-color="#0d4761"/>
+      <stop offset="100%" stop-color="#6ee0ff"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+
+    <filter id="hardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.85"/>
+    </filter>
+
+    <filter id="bannerShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000000" flood-opacity="0.9"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient Glow Backdrops -->
+  <circle cx="450" cy="225" r="320" fill="url(#bgCyanAura)"/>
+  <circle cx="450" cy="210" r="230" fill="url(#bgGoldAura)"/>
+
+  <!-- Back Energy Rings & Sacred Geometry -->
+  <g opacity="0.35" filter="url(#softGlow)">
+    <circle cx="450" cy="215" r="185" stroke="#ffe299" stroke-width="2" stroke-dasharray="6 14"/>
+    <circle cx="450" cy="215" r="165" stroke="#42c7ee" stroke-width="1.5"/>
+    <circle cx="450" cy="215" r="135" stroke="#ffe299" stroke-width="1" stroke-dasharray="2 8"/>
+    <!-- Compass Rays -->
+    <line x1="450" y1="20" x2="450" y2="410" stroke="#ffd67a" stroke-width="1.5" stroke-opacity="0.5"/>
+    <line x1="255" y1="215" x2="645" y2="215" stroke="#ffd67a" stroke-width="1.5" stroke-opacity="0.5"/>
+    <line x1="312" y1="77" x2="588" y2="353" stroke="#42c7ee" stroke-width="1" stroke-opacity="0.3"/>
+    <line x1="588" y1="77" x2="312" y2="353" stroke="#42c7ee" stroke-width="1" stroke-opacity="0.3"/>
+  </g>
+
+  <!-- Crossed Archangel Swords Behind Shield -->
+  <g id="crossedSwords" filter="url(#hardShadow)">
+    <!-- Sword Left-to-Right -->
+    <g transform="rotate(40 450 215)">
+      <path d="M446 35 L454 35 L454 370 L450 395 L446 370 Z" fill="url(#steelBlade)" stroke="#ffd77a" stroke-width="1.5"/>
+      <path d="M450 35 L450 370" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.8"/>
+      <!-- Crossguard -->
+      <path d="M415 110 L485 110 L488 120 L450 126 L412 120 Z" fill="url(#goldHori)" stroke="#ffd77a" stroke-width="1.5"/>
+      <circle cx="450" cy="118" r="5" fill="url(#gemCyan)"/>
+      <!-- Pommel & Hilt -->
+      <rect x="446" y="70" width="8" height="40" fill="#301f0c" stroke="#d69a3a" stroke-width="1"/>
+      <polygon points="450,55 458,68 442,68" fill="url(#goldLight)"/>
+    </g>
+    <!-- Sword Right-to-Left -->
+    <g transform="rotate(-40 450 215)">
+      <path d="M446 35 L454 35 L454 370 L450 395 L446 370 Z" fill="url(#steelBlade)" stroke="#ffd77a" stroke-width="1.5"/>
+      <path d="M450 35 L450 370" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.8"/>
+      <!-- Crossguard -->
+      <path d="M415 110 L485 110 L488 120 L450 126 L412 120 Z" fill="url(#goldHori)" stroke="#ffd77a" stroke-width="1.5"/>
+      <circle cx="450" cy="118" r="5" fill="url(#gemCyan)"/>
+      <!-- Pommel & Hilt -->
+      <rect x="446" y="70" width="8" height="40" fill="#301f0c" stroke="#d69a3a" stroke-width="1"/>
+      <polygon points="450,55 458,68 442,68" fill="url(#goldLight)"/>
+    </g>
+  </g>
+
+  <!-- Epic MU Angelic & Dragon Wings -->
+  <g id="epicWings" filter="url(#hardShadow)">
+    <!-- LEFT WING -->
+    <!-- Primary Outer Feathers -->
+    <path d="M400 200 C340 100 220 50 80 75 C105 130 145 175 220 210 C150 200 105 215 50 245 C80 280 135 310 230 315 C170 325 125 350 90 390 C160 410 260 380 340 330 C375 305 395 260 400 200 Z"
+          fill="#1c140d" stroke="url(#goldLight)" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- Wing Inner Layer & Shading -->
+    <path d="M380 205 C330 125 240 85 125 100 C155 145 195 180 255 210 C190 205 150 225 100 255 C130 285 185 305 260 310 C200 325 160 350 135 380 C190 395 270 370 335 325 Z"
+          fill="url(#goldDark)" opacity="0.85"/>
+    <!-- Feather Ribs / Gold Trim Accents -->
+    <path d="M125 100 C210 145 300 180 375 215" stroke="url(#goldLight)" stroke-width="3" fill="none" opacity="0.9"/>
+    <path d="M100 255 C175 265 265 285 345 295" stroke="url(#goldLight)" stroke-width="2.5" fill="none" opacity="0.8"/>
+    <path d="M135 380 C205 375 275 355 330 325" stroke="url(#goldLight)" stroke-width="2" fill="none" opacity="0.75"/>
+    <path d="M220 210 C280 235 340 255 385 270" stroke="#ffd980" stroke-width="1.8" fill="none" opacity="0.6"/>
+
+    <!-- RIGHT WING (Symmetric Mirror) -->
+    <!-- Primary Outer Feathers -->
+    <path d="M500 200 C560 100 680 50 820 75 C795 130 755 175 680 210 C750 200 795 215 850 245 C820 280 765 310 670 315 C730 325 775 350 810 390 C740 410 640 380 560 330 C525 305 505 260 500 200 Z"
+          fill="#1c140d" stroke="url(#goldLight)" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- Wing Inner Layer & Shading -->
+    <path d="M520 205 C570 125 660 85 775 100 C745 145 705 180 645 210 C710 205 750 225 800 255 C770 285 715 305 640 310 C700 325 740 350 765 380 C710 395 630 370 565 325 Z"
+          fill="url(#goldDark)" opacity="0.85"/>
+    <!-- Feather Ribs / Gold Trim Accents -->
+    <path d="M775 100 C690 145 600 180 525 215" stroke="url(#goldLight)" stroke-width="3" fill="none" opacity="0.9"/>
+    <path d="M800 255 C725 265 635 285 555 295" stroke="url(#goldLight)" stroke-width="2.5" fill="none" opacity="0.8"/>
+    <path d="M765 380 C695 375 625 355 570 325" stroke="url(#goldLight)" stroke-width="2" fill="none" opacity="0.75"/>
+    <path d="M680 210 C620 235 560 255 515 270" stroke="#ffd980" stroke-width="1.8" fill="none" opacity="0.6"/>
+  </g>
+
+  <!-- Central Heraldic MU Shield -->
+  <g id="mainShield" filter="url(#hardShadow)">
+    <!-- Outer Gold Bevel Rim -->
+    <path d="M340 70 L560 70 L555 190 C550 270 480 340 450 365 C420 340 350 270 345 190 Z"
+          fill="url(#goldDark)" stroke="url(#goldLight)" stroke-width="7" stroke-linejoin="round"/>
+
+    <!-- Inner Shield Body -->
+    <path d="M352 82 L548 82 L543 188 C538 258 475 322 450 346 C425 322 362 258 357 188 Z"
+          fill="url(#shieldBg)" stroke="url(#goldHori)" stroke-width="3"/>
+
+    <!-- Shield Inlay Highlights & Mystical Runes -->
+    <path d="M450 85 L450 338" stroke="#42c7ee" stroke-width="2" stroke-opacity="0.4" stroke-dasharray="8 6"/>
+    <path d="M365 140 Q450 170 535 140" stroke="#42c7ee" stroke-width="2" stroke-opacity="0.3" fill="none"/>
+
+    <!-- Center Sigil Diamond -->
+    <polygon points="450,135 480,165 450,195 420,165" fill="#082338" stroke="url(#goldLight)" stroke-width="2.5"/>
+    <polygon points="450,142 473,165 450,188 427,165" fill="url(#gemCyan)"/>
+    <circle cx="450" cy="165" r="4" fill="#ffffff" filter="url(#softGlow)"/>
+
+    <!-- Corner Rivets / Studs -->
+    <circle cx="360" cy="88" r="4" fill="url(#goldLight)"/>
+    <circle cx="540" cy="88" r="4" fill="url(#goldLight)"/>
+    <circle cx="450" cy="336" r="4" fill="url(#goldLight)"/>
+  </g>
+
+  <!-- Top Crown / Dragon Crest -->
+  <g id="topCrest" filter="url(#hardShadow)">
+    <path d="M380 72 L410 40 L450 62 L490 40 L520 72 Z" fill="url(#goldDark)" stroke="url(#goldLight)" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M395 70 L415 50 L450 66 L485 50 L505 70 Z" fill="url(#goldHori)"/>
+    <!-- Center Crown Gem -->
+    <circle cx="450" cy="52" r="7" fill="url(#gemRuby)" stroke="#ffe5a3" stroke-width="2"/>
+    <circle cx="450" cy="50" r="2.5" fill="#ffffff"/>
+    <circle cx="415" cy="58" r="3.5" fill="url(#gemCyan)"/>
+    <circle cx="485" cy="58" r="3.5" fill="url(#gemCyan)"/>
+  </g>
+
+  <!-- ================================================================= -->
+  <!-- GRAND BATTLEPASS TYPOGRAPHY PLATFORM & 3D LETTERS                  -->
+  <!-- ================================================================= -->
+
+  <!-- Top Banner Ribbon: "SEASON I • SACRIFICE" -->
+  <g id="topRibbon" filter="url(#bannerShadow)">
+    <!-- Metal Plaque Base -->
+    <path d="M310 240 L590 240 L575 264 L325 264 Z" fill="#0c1724" stroke="url(#goldLight)" stroke-width="2"/>
+    <text x="450" y="257" class="bp-logo-sub" font-size="12" letter-spacing="7" fill="#ffe299">SEASON I <tspan fill="#42c7ee">◆</tspan> MU ONLINE</text>
+  </g>
+
+  <!-- Central Heavy Metal Plaque Backing the BIG Words -->
+  <g id="textBacking" filter="url(#hardShadow)">
+    <!-- Base Plate -->
+    <path d="M120 345 L160 270 L740 270 L780 345 L740 420 L160 420 Z"
+          fill="#060c14" stroke="url(#goldLight)" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M135 345 L170 280 L730 280 L765 345 L730 410 L170 410 Z"
+          fill="url(#shieldBg)" stroke="url(#goldDark)" stroke-width="2"/>
+    <!-- Plaque Side Bolt Accents -->
+    <polygon points="155,345 165,335 175,345 165,355" fill="url(#gemCyan)" stroke="#ffffff" stroke-width="1"/>
+    <polygon points="745,345 735,335 725,345 735,355" fill="url(#gemCyan)" stroke="#ffffff" stroke-width="1"/>
+    <!-- Plaque Horizontal Borders -->
+    <line x1="170" y1="284" x2="730" y2="284" stroke="url(#goldHori)" stroke-width="2"/>
+    <line x1="170" y1="406" x2="730" y2="406" stroke="url(#goldHori)" stroke-width="2"/>
+  </g>
+
+  <!-- ======================================================= -->
+  <!-- THE WORDS "BATTLEPASS" IN IMMENSE 3D BEVELED METALLIC   -->
+  <!-- ======================================================= -->
+  <g id="bigWordsBattlePass" filter="url(#bannerShadow)">
+    <!-- 3D Extrusion Layer 4 (Deepest Shadow) -->
+    <text x="450" y="380" class="bp-logo-main" font-size="94" letter-spacing="4" fill="#020406" stroke="#000000" stroke-width="18" stroke-linejoin="round">BATTLEPASS</text>
+    <text x="450" y="378" class="bp-logo-main" font-size="94" letter-spacing="4" fill="#150a02" stroke="#150a02" stroke-width="14" stroke-linejoin="round">BATTLEPASS</text>
+
+    <!-- 3D Extrusion Layer 3 (Dark Bronze Bevel) -->
+    <text x="450" y="375" class="bp-logo-main" font-size="94" letter-spacing="4" fill="#4d2c08" stroke="#4d2c08" stroke-width="10" stroke-linejoin="round">BATTLEPASS</text>
+    <text x="450" y="372" class="bp-logo-main" font-size="94" letter-spacing="4" fill="#824b0f">BATTLEPASS</text>
+
+    <!-- 3D Extrusion Layer 2 (Warm Gold Transition) -->
+    <text x="450" y="369" class="bp-logo-main" font-size="94" letter-spacing="4" fill="#bd761c">BATTLEPASS</text>
+    <text x="450" y="366" class="bp-logo-main" font-size="94" letter-spacing="4" fill="#f0ab37">BATTLEPASS</text>
+
+    <!-- Main Front Face (Radiant Multi-stop Gold Gradient with Cyan Core Split) -->
+    <text x="450" y="364" class="bp-logo-main" font-size="94" letter-spacing="4" fill="url(#textGoldGrad)" stroke="#1a0f03" stroke-width="3">BATTLEPASS</text>
+
+    <!-- Specular Highlight Overlay (Thin crisp white/light gold sheen) -->
+    <text x="450" y="364" class="bp-logo-main" font-size="94" letter-spacing="4" fill="none" stroke="#fffceb" stroke-width="1.6" stroke-opacity="0.75" stroke-dasharray="12 18">BATTLEPASS</text>
+  </g>
+
+  <!-- Lower Pedestal / Ribbon: "ALTAR OF ASCENSION" -->
+  <g id="lowerPedestal" filter="url(#bannerShadow)">
+    <!-- Winged Base Ribbon -->
+    <path d="M250 435 L650 435 L625 465 L275 465 Z" fill="#091420" stroke="url(#goldLight)" stroke-width="2.5"/>
+    <!-- Left Ribbon Tip -->
+    <polygon points="250,435 275,465 230,465 242,450 230,435" fill="url(#goldDark)" stroke="url(#goldLight)" stroke-width="1.5"/>
+    <!-- Right Ribbon Tip -->
+    <polygon points="650,435 625,465 670,465 658,450 670,435" fill="url(#goldDark)" stroke="url(#goldLight)" stroke-width="1.5"/>
+
+    <!-- Ribbon Subtext -->
+    <text x="450" y="456" class="bp-logo-sub" font-size="13" letter-spacing="8" fill="#42c7ee">ALTAR OF SACRIFICE</text>
+    <!-- Flanking Star Diamonds -->
+    <polygon points="295,450 300,443 305,450 300,457" fill="url(#goldLight)"/>
+    <polygon points="605,450 600,443 595,450 600,457" fill="url(#goldLight)"/>
+  </g>
+
+  <!-- Corner Sparkles / Specular Stars -->
+  <g fill="#ffffff" filter="url(#softGlow)" opacity="0.9">
+    <!-- Star on left B -->
+    <path d="M210 325 Q210 335 200 335 Q210 335 210 345 Q210 335 220 335 Q210 335 210 325 Z"/>
+    <!-- Star on central crest gem -->
+    <path d="M450 120 Q450 128 442 128 Q450 128 450 136 Q450 128 458 128 Q450 128 450 120 Z"/>
+    <!-- Star on right S -->
+    <path d="M700 330 Q700 340 690 340 Q700 340 700 350 Q700 340 710 340 Q700 340 700 330 Z"/>
+    <!-- Star on top crown -->
+    <path d="M450 38 Q450 44 444 44 Q450 44 450 50 Q450 44 456 44 Q450 44 450 38 Z"/>
+  </g>
+</svg>

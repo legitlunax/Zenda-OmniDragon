@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 210" fill="none">
+  <defs><linearGradient id="edge" x1="30" y1="15" x2="160" y2="200" gradientUnits="userSpaceOnUse"><stop stop-color="#a7e6ff"/><stop offset=".5" stop-color="#168cff"/><stop offset="1" stop-color="#315ca8"/></linearGradient><radialGradient id="glow"><stop stop-color="#168cff" stop-opacity=".32"/><stop offset="1" stop-color="#168cff" stop-opacity="0"/></radialGradient></defs>
+  <ellipse cx="95" cy="110" rx="94" ry="99" fill="url(#glow)"/>
+  <path d="M95 13 160 37v59c0 47-27 78-65 104-38-26-65-57-65-104V37z" fill="#091321" stroke="url(#edge)" stroke-width="3"/>
+  <path d="M95 28 147 47v49c0 38-21 64-52 87-31-23-52-49-52-87V47z" fill="#0d1a2b" stroke="#4ac7ff" stroke-opacity=".38"/>
+  <path d="m65 69 7 27h46l7-27-19 12-11-20-11 20z" fill="url(#edge)"/>
+  <path d="M71 104h48" stroke="#a7e6ff" stroke-width="3"/>
+  <circle cx="95" cy="126" r="11" stroke="url(#edge)" stroke-width="4"/>
+  <path d="M95 137v24m0-7h11m-11-8h8" stroke="url(#edge)" stroke-width="4" stroke-linecap="round"/>
+  <path d="m15 90 10 12-10 12m160-24-10 12 10 12M82 8l13-5 13 5" stroke="#4ac7ff" stroke-opacity=".5" stroke-width="2"/>
+</svg>

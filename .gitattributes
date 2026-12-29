@@ -1,0 +1,12 @@
+# Line endings are a packaging detail, not part of a reviewed source's content.
+#
+# The Commerce Core maintainer CLI and installer compare these reviewed
+# migrations by digest. Keep them LF in every checkout so the checksummed bytes
+# never depend on a contributor's core.autocrlf setting.
+includes/backend/src/Database/Universal/Commerce/Migrations/001_core.sql text eol=lf
+includes/backend/src/Database/Universal/Commerce/Migrations/002_item_market.sql text eol=lf
+
+# This source tree stores some files with CRLF. A carriage return at the end of
+# a line is part of that content, not trailing whitespace, so the whitespace
+# check must not report it as a defect.
+* whitespace=cr-at-eol

@@ -1,0 +1,796 @@
+{
+    "version": 1,
+    "fields": {
+        "max_level": {
+            "label": "Maximum level",
+            "type": "int",
+            "default": 400
+        },
+        "connections": {
+            "label": "Connections per IP",
+            "type": "int",
+            "default": 10
+        },
+        "pvp": {
+            "label": "PvP / PK",
+            "type": "bool",
+            "default": true
+        },
+        "self_defense": {
+            "label": "Self Defense",
+            "type": "text",
+            "default": "30 sec"
+        },
+        "reset_level": {
+            "label": "In-game reset level",
+            "type": "text",
+            "default": "350 / VIP 300"
+        },
+        "reset_cost": {
+            "label": "In-game reset cost",
+            "type": "text",
+            "default": "1,000,000 / VIP 200,000 Zen"
+        },
+        "reset_points": {
+            "label": "Points per in-game reset",
+            "type": "text",
+            "default": "700"
+        },
+        "reset_start": {
+            "label": "Level after in-game reset",
+            "type": "text",
+            "default": "1"
+        },
+        "reset_skills": {
+            "label": "Keep skills after in-game reset",
+            "type": "bool",
+            "default": true
+        },
+        "auto_reset": {
+            "label": "Auto reset",
+            "type": "bool",
+            "default": true
+        },
+        "guild_level": {
+            "label": "Guild creation level",
+            "type": "text",
+            "default": "100"
+        },
+        "guild_extended": {
+            "label": "Extended guild members",
+            "type": "text",
+            "default": "80"
+        },
+        "guild_alliances": {
+            "label": "Alliance limit",
+            "type": "text",
+            "default": "5"
+        },
+        "guild_war": {
+            "label": "Guild War requirements",
+            "type": "text",
+            "default": "10 online \u00b7 10 points"
+        },
+        "battle_masters": {
+            "label": "Battle Masters",
+            "type": "text",
+            "default": "3"
+        },
+        "guild_buff": {
+            "label": "Guild Buff",
+            "type": "text",
+            "default": "3+ members"
+        },
+        "class_level": {
+            "label": "Base class creation level",
+            "type": "int",
+            "default": 1
+        }
+    },
+    "tables": {
+        "commands": {
+            "label": "Commands",
+            "columns": {
+                "command": {
+                    "label": "Command",
+                    "type": "text"
+                }
+            },
+            "locale_columns": true
+        },
+        "maps": {
+            "label": "Map destinations",
+            "columns": {
+                "name": {
+                    "label": "Destination",
+                    "type": "text"
+                },
+                "level": {
+                    "label": "Required level",
+                    "type": "int"
+                },
+                "zen": {
+                    "label": "Zen cost",
+                    "type": "int"
+                }
+            }
+        },
+        "mixes": {
+            "label": "Chaos Machine",
+            "columns": {
+                "name": {
+                    "label": "Recipe",
+                    "type": "text"
+                },
+                "rate": {
+                    "label": "Success %",
+                    "type": "percent"
+                },
+                "group": {
+                    "label": "Group",
+                    "type": "group"
+                }
+            }
+        },
+        "vip": {
+            "label": "VIP progression",
+            "columns": {
+                "name": {
+                    "label": "Plan",
+                    "type": "text"
+                },
+                "exp": {
+                    "label": "Experience",
+                    "type": "text"
+                },
+                "drop": {
+                    "label": "Drop",
+                    "type": "text"
+                },
+                "zen": {
+                    "label": "Zen",
+                    "type": "text"
+                }
+            }
+        },
+        "systems": {
+            "label": "Game systems",
+            "columns": {
+                "name": {
+                    "label": "System",
+                    "type": "text"
+                },
+                "enabled": {
+                    "label": "Available",
+                    "type": "bool"
+                }
+            }
+        },
+        "footer": {
+            "label": "Footer links",
+            "columns": {
+                "section": {
+                    "label": "Section",
+                    "type": "section"
+                },
+                "link": {
+                    "label": "Destination",
+                    "type": "link"
+                }
+            }
+        },
+        "promotions": {
+            "label": "Promotional text",
+            "columns": {
+                "locale": {
+                    "label": "Language",
+                    "type": "locale"
+                },
+                "area": {
+                    "label": "Text",
+                    "type": "area"
+                },
+                "text": {
+                    "label": "Content",
+                    "type": "text"
+                }
+            }
+        }
+    },
+    "links": {
+        "home": {
+            "route": "",
+            "label": "Home"
+        },
+        "info": {
+            "route": "info",
+            "label": "Server information"
+        },
+        "downloads": {
+            "route": "downloads",
+            "label": "Downloads"
+        },
+        "events": {
+            "route": "info?tab=events",
+            "label": "Event calendar"
+        },
+        "rankings": {
+            "route": "rankings/",
+            "label": "Rankings"
+        },
+        "guilds": {
+            "route": "rankings/top-guilds/",
+            "label": "Guild center"
+        },
+        "register": {
+            "route": "register",
+            "label": "Create account"
+        },
+        "login": {
+            "route": "login",
+            "label": "Login"
+        },
+        "my": {
+            "route": "usercp/myaccount",
+            "label": "My account"
+        },
+        "characters": {
+            "route": "usercp/myaccount",
+            "label": "Characters"
+        },
+        "vip": {
+            "route": "usercp/vipshop",
+            "label": "VIP Store"
+        },
+        "support": {
+            "route": "usercp/supporttickets",
+            "label": "Support tickets"
+        },
+        "discord": {
+            "route": "",
+            "label": "Discord"
+        },
+        "terms": {
+            "route": "tos",
+            "label": "Terms of Service"
+        },
+        "privacy": {
+            "route": "privacy",
+            "label": "Privacy Policy"
+        },
+        "refunds": {
+            "route": "refunds",
+            "label": "Refund Policy"
+        },
+        "rules": {
+            "route": "rules",
+            "label": "Server Rules"
+        }
+    },
+    "cards": {
+        "vip": {
+            "icon": "fa-gem",
+            "route": "usercp/vipshop",
+            "label": "VIP Store"
+        },
+        "support": {
+            "icon": "fa-headset",
+            "route": "usercp/supporttickets",
+            "label": "Support tickets"
+        },
+        "vote": {
+            "icon": "fa-check-to-slot",
+            "route": "usercp/voteshop",
+            "label": "Community Rewards"
+        },
+        "calendar": {
+            "icon": "fa-calendar",
+            "route": "info?tab=events",
+            "label": "Event calendar"
+        },
+        "rankings_system": {
+            "icon": "fa-trophy",
+            "route": "rankings/",
+            "label": "Rankings"
+        },
+        "guilds_panel": {
+            "icon": "fa-users",
+            "route": "usercp/guilds",
+            "label": "Guilds panel"
+        }
+    },
+    "promotion_areas": {
+        "hero_heading": {
+            "group": "home",
+            "key": "hero_heading",
+            "label": "Homepage hero heading (GlobalMu)"
+        },
+        "hero_text": {
+            "group": "home",
+            "key": "hero_text",
+            "label": "Homepage hero description (GlobalMu)"
+        },
+        "footer_tag": {
+            "group": "footer",
+            "key": "tag",
+            "label": "Footer tagline"
+        },
+        "community_heading": {
+            "group": "home",
+            "key": "community",
+            "label": "Community heading"
+        },
+        "community_text": {
+            "group": "systems",
+            "key": "discord_text",
+            "label": "Community description"
+        },
+        "community_action": {
+            "group": "systems",
+            "key": "discord_action",
+            "label": "Community button"
+        },
+        "systems_title": {
+            "group": "systems",
+            "key": "title",
+            "label": "Homepage systems heading"
+        },
+        "card_vip_title": {
+            "group": "systems",
+            "key": "vip",
+            "label": "VIP Store title"
+        },
+        "card_vip_description": {
+            "group": "systems",
+            "key": "vip_desc",
+            "label": "VIP Store description"
+        },
+        "card_support_title": {
+            "group": "systems",
+            "key": "support",
+            "label": "Support tickets title"
+        },
+        "card_support_description": {
+            "group": "systems",
+            "key": "support_desc",
+            "label": "Support tickets description"
+        },
+        "card_vote_title": {
+            "group": "systems",
+            "key": "vote",
+            "label": "Community Rewards title"
+        },
+        "card_vote_description": {
+            "group": "systems",
+            "key": "vote_desc",
+            "label": "Community Rewards description"
+        },
+        "card_calendar_title": {
+            "group": "systems",
+            "key": "calendar",
+            "label": "Event calendar title"
+        },
+        "card_calendar_description": {
+            "group": "systems",
+            "key": "calendar_desc",
+            "label": "Event calendar description"
+        },
+        "card_rankings_system_title": {
+            "group": "systems",
+            "key": "rankings_system",
+            "label": "Rankings title"
+        },
+        "card_rankings_system_description": {
+            "group": "systems",
+            "key": "rankings_desc",
+            "label": "Rankings description"
+        },
+        "card_guilds_panel_title": {
+            "group": "systems",
+            "key": "guilds_panel",
+            "label": "Guilds panel title"
+        },
+        "card_guilds_panel_description": {
+            "group": "systems",
+            "key": "guilds_desc",
+            "label": "Guilds panel description"
+        }
+    },
+    "availability": {
+        "modules": {
+            "vip": "usercp/vipshop",
+            "support": "usercp/supporttickets",
+            "vote": "usercp/voteshop",
+            "characters": "usercp/myaccount",
+            "guilds": "newrankings",
+            "guilds_panel": "usercp/guilds",
+            "events": "events",
+            "calendar": "events",
+            "register": "register",
+            "downloads": "downloads",
+            "rankings": "newrankings",
+            "rankings_system": "newrankings"
+        },
+        "json": {
+            "vip": "vipshop",
+            "support": "supporttickets",
+            "vote": "voteshop",
+            "guilds": "guilds",
+            "guilds_panel": "guilds",
+            "characters": "characterpanel",
+            "events": "events",
+            "calendar": "events"
+        },
+        "xml": {
+            "downloads": "downloads",
+            "register": "register",
+            "login": "login",
+            "rankings": "newrankings",
+            "rankings_system": "newrankings"
+        },
+        "routes": {
+            "vip": "vipshop",
+            "support": "supporttickets",
+            "vote": "voteshop",
+            "characters": "character",
+            "guilds_panel": "guilds"
+        }
+    },
+    "datasets": {
+        "commands": [
+            {
+                "command": "/move [map]"
+            },
+            {
+                "command": "/post [message]"
+            },
+            {
+                "command": "/reset [auto]"
+            },
+            {
+                "command": "/f \u00b7 /a \u00b7 /v \u00b7 /e [points]"
+            },
+            {
+                "command": "/re [on|off|auto]"
+            },
+            {
+                "command": "/readd"
+            },
+            {
+                "command": "/bau [number]"
+            },
+            {
+                "command": "/clearinv"
+            },
+            {
+                "command": "/store \u00b7 /offstore"
+            },
+            {
+                "command": "/attack \u00b7 /offattack"
+            },
+            {
+                "command": "/lock \u00b7 /unlock [password]"
+            },
+            {
+                "command": "/setparty \u00b7 /joinparty [password]"
+            },
+            {
+                "command": "/quest"
+            },
+            {
+                "command": "/top [type]"
+            }
+        ],
+        "maps": [
+            {
+                "name": "Stadium",
+                "level": 100,
+                "zen": 200000
+            },
+            {
+                "name": "Lorencia",
+                "level": 1,
+                "zen": 0
+            },
+            {
+                "name": "Noria",
+                "level": 10,
+                "zen": 20000
+            },
+            {
+                "name": "Devias",
+                "level": 20,
+                "zen": 20000
+            },
+            {
+                "name": "Dungeon",
+                "level": 30,
+                "zen": 30000
+            },
+            {
+                "name": "Lost Tower",
+                "level": 50,
+                "zen": 50000
+            },
+            {
+                "name": "Atlans",
+                "level": 70,
+                "zen": 40000
+            },
+            {
+                "name": "Arena",
+                "level": 100,
+                "zen": 20000
+            },
+            {
+                "name": "Tarkan",
+                "level": 140,
+                "zen": 80000
+            },
+            {
+                "name": "Icarus",
+                "level": 140,
+                "zen": 10000
+            },
+            {
+                "name": "Icarus2",
+                "level": 140,
+                "zen": 100000
+            },
+            {
+                "name": "Aida",
+                "level": 150,
+                "zen": 100000
+            },
+            {
+                "name": "Exile",
+                "level": 150,
+                "zen": 100000
+            },
+            {
+                "name": "Daredevil",
+                "level": 150,
+                "zen": 100000
+            },
+            {
+                "name": "Land of Trials",
+                "level": 150,
+                "zen": 100000
+            },
+            {
+                "name": "Raklion",
+                "level": 200,
+                "zen": 15000
+            },
+            {
+                "name": "Kalima",
+                "level": 150,
+                "zen": 1000000
+            },
+            {
+                "name": "Chaos Castle",
+                "level": 150,
+                "zen": 1000000
+            },
+            {
+                "name": "Arena VIP",
+                "level": 100,
+                "zen": 20000
+            },
+            {
+                "name": "Boss VIP",
+                "level": 400,
+                "zen": 20000
+            }
+        ],
+        "mixes": [
+            {
+                "group": "upgrade",
+                "name": "ChaosMix +9 to +15 (Normal)",
+                "rate": 50,
+                "icon": "fa-hammer"
+            },
+            {
+                "group": "upgrade",
+                "name": "ChaosMix +9 to +15 (VIP Bronze)",
+                "rate": 60,
+                "icon": "fa-medal"
+            },
+            {
+                "group": "upgrade",
+                "name": "ChaosMix +9 to +15 (VIP Silver)",
+                "rate": 65,
+                "icon": "fa-medal"
+            },
+            {
+                "group": "upgrade",
+                "name": "ChaosMix +9 to +15 (VIP Gold)",
+                "rate": 70,
+                "icon": "fa-crown"
+            },
+            {
+                "group": "equipment",
+                "name": "Chaos Item",
+                "rate": 90,
+                "icon": "fa-wand-magic-sparkles"
+            },
+            {
+                "group": "equipment",
+                "name": "First Wings",
+                "rate": 100,
+                "icon": "fa-feather-pointed"
+            },
+            {
+                "group": "equipment",
+                "name": "Second Wings",
+                "rate": 80,
+                "icon": "fa-feather-pointed"
+            },
+            {
+                "group": "equipment",
+                "name": "Third Wings",
+                "rate": 80,
+                "icon": "fa-feather-pointed"
+            },
+            {
+                "group": "materials",
+                "name": "Condor Feather",
+                "rate": 70,
+                "icon": "fa-feather"
+            },
+            {
+                "group": "materials",
+                "name": "Dinorant",
+                "rate": 70,
+                "icon": "fa-horse"
+            },
+            {
+                "group": "materials",
+                "name": "Event Invitations",
+                "rate": 80,
+                "icon": "fa-scroll"
+            },
+            {
+                "group": "materials",
+                "name": "Jewel of Soul",
+                "rate": 65,
+                "icon": "fa-gem"
+            },
+            {
+                "group": "materials",
+                "name": "Jewel of Life",
+                "rate": 65,
+                "icon": "fa-heart"
+            }
+        ],
+        "mix_groups": {
+            "upgrade": {
+                "icon": "fa-arrow-up-right-dots",
+                "tone": "amber"
+            },
+            "equipment": {
+                "icon": "fa-shield-halved",
+                "tone": "violet"
+            },
+            "materials": {
+                "icon": "fa-gem",
+                "tone": "cyan"
+            }
+        },
+        "vip": [
+            {
+                "name": "Bronze",
+                "exp": "120x",
+                "drop": "40%",
+                "zen": "150%"
+            },
+            {
+                "name": "Silver",
+                "exp": "130x",
+                "drop": "50%",
+                "zen": "200%"
+            },
+            {
+                "name": "Gold",
+                "exp": "150x",
+                "drop": "60%",
+                "zen": "250%"
+            }
+        ],
+        "systems": [
+            {
+                "name": "MU Helper",
+                "enabled": true,
+                "icon": "fa-robot"
+            },
+            {
+                "name": "Offline Attack",
+                "enabled": true,
+                "icon": "fa-moon"
+            },
+            {
+                "name": "Offline Store",
+                "enabled": true,
+                "icon": "fa-store"
+            },
+            {
+                "name": "Personal Store + Coins",
+                "enabled": true,
+                "icon": "fa-coins"
+            },
+            {
+                "name": "Duel System",
+                "enabled": true,
+                "icon": "fa-khanda"
+            },
+            {
+                "name": "Gens System",
+                "enabled": false,
+                "icon": "fa-flag"
+            },
+            {
+                "name": "SD System",
+                "enabled": false,
+                "icon": "fa-shield"
+            },
+            {
+                "name": "Cash Shop",
+                "enabled": true,
+                "icon": "fa-cart-shopping"
+            },
+            {
+                "name": "Custom Quests",
+                "enabled": true,
+                "icon": "fa-scroll"
+            },
+            {
+                "name": "Battle Royale",
+                "enabled": true,
+                "icon": "fa-skull"
+            },
+            {
+                "name": "Guild vs Guild",
+                "enabled": true,
+                "icon": "fa-people-group"
+            },
+            {
+                "name": "Item Bank",
+                "enabled": true,
+                "icon": "fa-vault"
+            }
+        ],
+        "footer_groups": {
+            "explore": [
+                "home",
+                "info",
+                "downloads",
+                "events",
+                "rankings",
+                "guilds"
+            ],
+            "account": [
+                "register",
+                "login",
+                "my",
+                "characters",
+                "vip"
+            ],
+            "community": [
+                "support",
+                "discord"
+            ],
+            "legal": [
+                "terms",
+                "privacy",
+                "refunds",
+                "rules"
+            ]
+        },
+        "news_limit": 4,
+        "default_cards": [
+            "vip",
+            "support",
+            "vote"
+        ]
+    }
+}

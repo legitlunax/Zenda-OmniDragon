@@ -1,0 +1,25 @@
+{
+  "order_id": 100001,
+  "status": "new",
+  "content": {
+    "price": {
+      "amount": "10.00",
+      "amount_without_discount": "10.00",
+      "currency": "USD"
+    },
+    "is_free": false,
+    "items": [
+      {
+        "sku": "webengine_wcoin_1000",
+        "quantity": 1,
+        "is_free": false,
+        "price": {
+          "amount": "10.00",
+          "amount_without_discount": "10.00",
+          "currency": "USD"
+        }
+      }
+    ]
+  }
+}
+

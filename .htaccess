@@ -1,0 +1,72 @@
+RewriteEngine on
+Options -Indexes
+
+# ==============================================================================
+# Enterprise Performance: Compression & Client-Side Caching Engine
+# ==============================================================================
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript
+    AddOutputFilterByType DEFLATE application/javascript application/x-javascript application/json
+    AddOutputFilterByType DEFLATE application/xml application/xhtml+xml application/rss+xml
+    AddOutputFilterByType DEFLATE image/svg+xml font/ttf font/otf application/vnd.ms-fontobject
+</IfModule>
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresDefault "access plus 1 month"
+    ExpiresByType text/css "access plus 1 year"
+    ExpiresByType application/javascript "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType font/woff "access plus 1 year"
+    ExpiresByType application/json "access plus 0 seconds"
+</IfModule>
+
+<IfModule mod_headers.c>
+    <FilesMatch "\.(ico|jpe?g|png|gif|webp|svg|css|js|woff2?|ttf)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+        Header unset ETag
+    </FilesMatch>
+    <FilesMatch "\.(php|html?)$">
+        Header set Cache-Control "no-cache, no-store, must-revalidate"
+        Header set Pragma "no-cache"
+        Header set Expires 0
+    </FilesMatch>
+    <Files "guildmark.php">
+        Header set Cache-Control "public, max-age=604800, immutable"
+        Header unset Pragma
+        Header unset Expires
+    </Files>
+</IfModule>
+
+RewriteRule ^\.git(?:/|$) - [F,L,NC]
+<FilesMatch "(?i)^(?:\.gitignore|\.gitattributes|\.ignore|\.cursorignore|\.aiignore|\.geminiignore|AGENTS\.md|CLAUDE\.md|PROJECT\.md|VERSION|workspace\.ps1|Workspace\.cmd|Website\.code-workspace)$">
+    Require all denied
+</FilesMatch>
+RewriteRule ^newrankings(/.*)?$ rankings$1 [R=301,L,NE]
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+RewriteRule ^character-market/?$ index.php?page=character-market [QSA,L]
+RewriteRule ^character/([A-Za-z0-9_]{4,10})/?$ index.php?page=character&name=$1 [QSA,L]
+RewriteRule ^(?:dev|tests)(?:/|$) - [F,L,NC]
+RewriteRule ^license/generated(?:/|$) - [F,L,NC]
+RewriteRule ^license/private(?:/|$) - [F,L,NC]
+RewriteRule ^documentation(?:/|$) - [F,L,NC]
+<FilesMatch "(?i)\.lic$">
+    Require all denied
+</FilesMatch>
+<FilesMatch "(?i)\.(log|sql|lock|bak|env)$">
+    Require all denied
+</FilesMatch>
+RewriteRule ^api/v1(?:/.*)?$ api/v1/index.php [QSA,L]
+RewriteRule ^api/(?:user|webshop)(?:/.*)?$ api/v1/index.php [QSA,L]
+RewriteRule ^tebex/(?:vipshop/)?webhook(?:/index\.php)?/?$ api/payments/tebex-webhook.php [QSA,L,NC]
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+RewriteRule ^([a-zA-Z0-9]+)/([a-zA-Z0-9-]+)/([a-zA-Z0-9\/]+)/?$ index.php?page=$1&subpage=$2&request=$3 [QSA]
+RewriteRule ^([a-zA-Z0-9]+)/([a-zA-Z0-9-]+)/?$ index.php?page=$1&subpage=$2 [QSA]
+RewriteRule ^([a-zA-Z0-9]+)/?$ index.php?page=$1 [QSA]

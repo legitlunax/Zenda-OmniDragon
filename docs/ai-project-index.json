@@ -1,0 +1,1708 @@
+{
+    "generated_at": "2026-11-21T13:22:14+00:00",
+    "workspace": "C:/xampp/htdocs",
+    "generator": "dev/tools/ai-project-index.php",
+    "taxonomy": "dev/tools/ai-project-domains.php",
+    "map": "docs/AI_FAST_MAP.md",
+    "counts": {
+        "domains": 29,
+        "unit_suite_files": 171,
+        "portable_unit_suites": 167,
+        "external_schema_suites": 4,
+        "offline_fixtures": 342,
+        "offline_plan_fixtures": 107,
+        "backend_source_files": 478
+    },
+    "surfaces": {
+        "public pages": 66,
+        "administration modules": 90,
+        "administration helpers": 39,
+        "API endpoints": 31,
+        "backend source files": 478,
+        "templates": 64,
+        "stylesheets": 81,
+        "scripts": 28,
+        "retired forwarders": 141
+    },
+    "verification": {
+        "portable_baseline": "C:\\xampp\\php\\php.exe tests\\CommerceCore\\run.php --portable --keep-going",
+        "compat_gate": "C:\\xampp\\php\\php.exe dev\\fast.php compat",
+        "targeted": "C:\\xampp\\php\\php.exe dev\\fast.php test <keyword>",
+        "unit_filtered": "C:\\xampp\\php\\php.exe dev\\fast.php unit <keyword>",
+        "lint": "C:\\xampp\\php\\php.exe dev\\fast.php lint",
+        "full_verify": "C:\\xampp\\php\\php.exe dev\\verify.php",
+        "browser": "npx playwright test --reporter=line",
+        "palette_rebuild": "C:\\xampp\\php\\php.exe dev\\tools\\template-frames.php default && C:\\xampp\\php\\php.exe dev\\tools\\template-palettes.php default",
+        "external_schema_suites": [
+            "CrossDatabaseUniversalCompatibilityTest.php",
+            "RankingSchemaTest.php",
+            "UniversalCompatibilityDashboardTest.php",
+            "UniversalSdkTest.php"
+        ]
+    },
+    "domains": [
+        {
+            "id": "account-access",
+            "title": "Accounts, access and recovery",
+            "summary": "Login, registration, recovery, verification, the player control panel and the session security of the website.",
+            "public": [
+                "modules/login.php",
+                "modules/register.php",
+                "modules/logout.php",
+                "modules/forgotpassword.php",
+                "modules/verifyemail.php",
+                "modules/usercp.php",
+                "modules/myaccount.php",
+                "modules/usercp/myaccount.php",
+                "modules/usercp/myemail.php",
+                "modules/usercp/mypassword.php",
+                "modules/usercp/characters.php",
+                "modules/usercp/character.php",
+                "modules/usercp/buychar.php",
+                "modules/usercp/sellchar.php",
+                "modules/usercp/buyzen.php",
+                "modules/usercp/venderpj.php",
+                "modules/usercp/marketpj.php"
+            ],
+            "admin": [
+                "admincp/modules/accountservices.php",
+                "admincp/modules/newregistrations.php",
+                "admincp/modules/usercp.php",
+                "admincp/modules/mconfig/buyzen.php",
+                "admincp/modules/mconfig/myaccount.php",
+                "admincp/modules/mconfig/myemail.php",
+                "admincp/modules/mconfig/mypassword.php",
+                "admincp/modules/mconfig/reset.php",
+                "admincp/modules/mconfig/resetstats.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Account/AccountReadRepository.php",
+                "includes/backend/src/Account/AtomicRecoveryRepository.php",
+                "includes/backend/src/Account/CallableConnectionHistoryReadRepository.php",
+                "includes/backend/src/Account/ConnectionHistoryReadRepository.php",
+                "includes/backend/src/Account/CredentialCreationException.php",
+                "includes/backend/src/Account/CredentialQueries.php",
+                "includes/backend/src/Account/CreditReadRepository.php",
+                "includes/backend/src/Account/Dashboard.php",
+                "includes/backend/src/Account/GiftCharacterRequiredException.php",
+                "includes/backend/src/Account/GiftCodes.php",
+                "includes/backend/src/Account/LegacyAccountReadRepository.php",
+                "includes/backend/src/Account/LegacyCreditReadRepository.php",
+                "includes/backend/src/Account/LegacyLoginRepository.php",
+                "includes/backend/src/Account/LegacyRecoveryRepository.php",
+                "includes/backend/src/Account/LegacyWorkflowMailer.php",
+                "includes/backend/src/Account/LegacyWorkflowRepository.php",
+                "includes/backend/src/Account/LoginCredentials.php",
+                "includes/backend/src/Account/LoginException.php",
+                "includes/backend/src/Account/LoginRepository.php",
+                "includes/backend/src/Account/LoginSqlGateway.php",
+                "includes/backend/src/Account/NormalizedConnectionHistoryReadRepository.php",
+                "includes/backend/src/Account/RecoveryException.php",
+                "includes/backend/src/Account/RecoveryFlow.php",
+                "includes/backend/src/Account/RecoveryRepository.php",
+                "includes/backend/src/Account/SqlConnectionHistoryReadRepository.php",
+                "includes/backend/src/Account/SqlLoginAttempts.php",
+                "includes/backend/src/Account/SqlLoginRepository.php",
+                "includes/backend/src/Account/SqlRecoveryRepository.php",
+                "includes/backend/src/Account/UniversalConnectionHistoryReadRepository.php",
+                "includes/backend/src/Account/UniversalCreditReadRepository.php",
+                "includes/backend/src/Account/WorkflowFactory.php",
+                "includes/backend/src/Account/WorkflowMailer.php",
+                "includes/backend/src/Account/WorkflowRepository.php",
+                "includes/backend/src/Account/Workflows.php",
+                "includes/backend/src/Security/AdminElevation.php",
+                "includes/backend/src/Security/AdminPin.php",
+                "includes/backend/src/Security/AdminPolicy.php",
+                "includes/backend/src/Security/AdminRequest.php",
+                "includes/backend/src/Security/NewsContent.php",
+                "includes/backend/src/Security/PluginManifest.php",
+                "includes/backend/src/Security/RateLimiter.php",
+                "includes/backend/src/Security/Session.php",
+                "includes/backend/src/Security/SessionIdentity.php",
+                "includes/backend/src/Modules/LoginRoutes.php",
+                "includes/backend/src/Modules/RecoveryRoutes.php",
+                "includes/backend/src/Omniversal/Accounts.php"
+            ],
+            "views": [
+                "templates/default/inc/account/dashboard.php",
+                "templates/default/inc/account/characters.php",
+                "templates/default/inc/account/helpers.php",
+                "templates/default/css/components/usercp-myaccount.css",
+                "templates/default/css/auth-gaming.css",
+                "templates/default/js/auth-session.js"
+            ],
+            "unit_suites": [],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/AdminMaintenanceTest.php",
+                "tests/CommerceCore/Unit/SdkEntryPointOwnershipTest.php",
+                "tests/CommerceCore/Unit/SdkItemMechanismOwnershipTest.php",
+                "tests/CommerceCore/Unit/UniversalSiteSdkTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/account-workflows.php",
+                "dev/tests/account-workflow-composition.php",
+                "dev/tests/account-workflow-controllers.php",
+                "dev/tests/account-workflow-repositories.php",
+                "dev/tests/account-dashboard.php",
+                "dev/tests/admin-security.php",
+                "dev/tests/sessions.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test account",
+                "unit": null
+            },
+            "docs": []
+        },
+        {
+            "id": "webshop",
+            "title": "Webshop",
+            "summary": "The storefront: catalogue packages, bundles, single items, the custom item maker, checkout and multi-vault delivery.",
+            "public": [
+                "modules/usercp/webshop.php",
+                "modules/webshop.php"
+            ],
+            "admin": [
+                "admincp/modules/commerce_core/webshop.php",
+                "admincp/modules/webshop.php",
+                "admincp/modules/commerce_core/feature/products.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Commerce/Application/WebshopApplication.php",
+                "includes/backend/src/Commerce/Domain/Webshop/CategoryIcon.php",
+                "includes/backend/src/Commerce/Domain/Webshop/ItemPackageService.php",
+                "includes/backend/src/Commerce/Domain/Webshop/LegacyCatalogAdoption.php",
+                "includes/backend/src/Commerce/Domain/Webshop/ProfileCatalog.php",
+                "includes/backend/src/Commerce/Domain/Webshop/SaleConfiguration.php",
+                "includes/backend/src/Commerce/Domain/Webshop/WebshopCatalogService.php",
+                "includes/backend/src/Commerce/Domain/Webshop/WebshopListings.php",
+                "includes/backend/src/Commerce/Domain/Webshop/WebshopService.php",
+                "includes/backend/src/Commerce/Config/WebshopSettings.php",
+                "includes/backend/src/Omniversal/Commerce.php"
+            ],
+            "views": [
+                "templates/default/inc/webshop.php",
+                "templates/default/inc/webshop-wallet.php",
+                "templates/default/inc/commerce/store.php",
+                "templates/default/inc/commerce/catalog.php",
+                "templates/default/inc/commerce/checkout.php",
+                "templates/default/css/commerce.css"
+            ],
+            "unit_suites": [
+                "tests/CommerceCore/Unit/WebshopIntegerTest.php",
+                "tests/CommerceCore/Unit/WebshopPlainSaleTest.php",
+                "tests/CommerceCore/Unit/WebshopProfileCatalogTest.php",
+                "tests/CommerceCore/Unit/WebshopUnificationTest.php"
+            ],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/AdminMaintenanceTest.php",
+                "tests/CommerceCore/Unit/ApplicationContractTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/webshop-multiwarehouse.php",
+                "dev/tests/webshop-checkout-ui.js",
+                "dev/tests/sdk-surface-compatibility.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test webshop",
+                "unit": "C:\\xampp\\php\\php.exe dev\\fast.php unit webshop"
+            },
+            "docs": [
+                "docs/SDK_SURFACE_COMPATIBILITY_2026_10_30.md"
+            ]
+        },
+        {
+            "id": "item-market",
+            "title": "Player Item Market",
+            "summary": "Peer to peer item listings, escrow storage, seller withdrawal and idempotent purchases.",
+            "public": [
+                "modules/usercp/itemmarket.php",
+                "modules/market.php"
+            ],
+            "admin": [
+                "admincp/modules/commerce_core/market.php",
+                "admincp/modules/playermarket.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Commerce/Application/MarketApplication.php",
+                "includes/backend/src/Commerce/Domain/Market/ItemVocabulary.php",
+                "includes/backend/src/Commerce/Domain/Market/MarketService.php",
+                "includes/backend/src/Commerce/Config/MarketSettings.php"
+            ],
+            "views": [
+                "templates/default/inc/item-market.php",
+                "templates/default/inc/market/activity-table.php",
+                "templates/default/inc/market/browse.php",
+                "templates/default/inc/market/history.php",
+                "templates/default/inc/market/sell.php",
+                "templates/default/css/item-market.css",
+                "templates/default/js/item-market.js"
+            ],
+            "unit_suites": [],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/AdminMaintenanceTest.php",
+                "tests/CommerceCore/Unit/ApplicationContractTest.php",
+                "tests/CommerceCore/Unit/ItemsTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/market-page-request.php",
+                "dev/tests/item-market-ui.js",
+                "dev/tests/sdk-surface-compatibility.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test market",
+                "unit": null
+            },
+            "docs": [
+                "docs/SDK_SURFACE_COMPATIBILITY_2026_10_30.md"
+            ]
+        },
+        {
+            "id": "workshop",
+            "title": "Workshop",
+            "summary": "Upgrade and crafting recipes, material matching, success and failure rules and the forge preview.",
+            "public": [
+                "modules/usercp/workshop.php",
+                "modules/workshop.php"
+            ],
+            "admin": [
+                "admincp/modules/commerce_core/recipes.php",
+                "admincp/modules/workshop.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Commerce/WorkshopPage.php",
+                "includes/backend/src/Commerce/WorkshopPresenter.php",
+                "includes/backend/src/Commerce/Application/WorkshopApplication.php",
+                "includes/backend/src/Commerce/Domain/Recipes/RecipeEngineService.php",
+                "includes/backend/src/Commerce/Domain/Recipes/RecipeRewardRules.php",
+                "includes/backend/src/Commerce/Domain/Recipes/Templates/Season6Templates.php",
+                "includes/backend/src/Commerce/Domain/Recipes/WorkshopService.php"
+            ],
+            "views": [
+                "templates/default/inc/workshop.php",
+                "templates/default/inc/workshop/item-card.php",
+                "templates/default/inc/workshop/mix-selector.php",
+                "templates/default/inc/workshop/receipt.php",
+                "templates/default/inc/workshop/recipes.php",
+                "templates/default/inc/workshop/workbench.php",
+                "templates/default/css/workshop.css",
+                "admincp/js/commerce-recipes.js"
+            ],
+            "unit_suites": [
+                "tests/CommerceCore/Unit/WorkshopExecutionTest.php",
+                "tests/CommerceCore/Unit/WorkshopPresentationTest.php",
+                "tests/CommerceCore/Unit/WorkshopTest.php"
+            ],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/AdminMaintenanceTest.php",
+                "tests/CommerceCore/Unit/ApplicationContractTest.php",
+                "tests/CommerceCore/Unit/ItemsTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/workshop-page.php",
+                "dev/tests/workshop-ui.js",
+                "dev/tests/recipe-builder.js"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test workshop",
+                "unit": "C:\\xampp\\php\\php.exe dev\\fast.php unit workshop"
+            },
+            "docs": [
+                "docs/SDK_SURFACE_COMPATIBILITY_2026_10_30.md"
+            ]
+        },
+        {
+            "id": "character-market-armory",
+            "title": "Character Market and Armory",
+            "summary": "Selling a character with a full equipment snapshot, and the public armory that shows it.",
+            "public": [
+                "modules/character-market.php",
+                "modules/character.php"
+            ],
+            "admin": [
+                "admincp/modules/marketchar.php",
+                "admincp/modules/character.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Character/Market.php",
+                "includes/backend/src/Character/Armory.php",
+                "includes/backend/src/Character/PublicArmory.php",
+                "includes/backend/src/Character/InventorySnapshot.php"
+            ],
+            "views": [
+                "templates/default/inc/character-exchange.php",
+                "templates/default/inc/character-profile-armory.php",
+                "templates/default/inc/armory-inspection.php",
+                "templates/default/css/character-exchange.css",
+                "templates/default/css/character-armory.css"
+            ],
+            "unit_suites": [],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/SdkEntryPointOwnershipTest.php",
+                "tests/CommerceCore/Unit/SdkItemMechanismOwnershipTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/gift-market.php",
+                "dev/tests/character-market-profiles.php",
+                "dev/tests/character-market-snapshots.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test character-market",
+                "unit": null
+            },
+            "docs": []
+        },
+        {
+            "id": "character-services",
+            "title": "Character services",
+            "summary": "Reset, grand reset, class change, clear PK, unstick and the stat services that mutate a character.",
+            "public": [
+                "modules/usercp/reset.php",
+                "modules/usercp/resetstats.php",
+                "modules/usercp/renamecharacter.php",
+                "modules/usercp/clearpk.php",
+                "modules/usercp/changeclass.php",
+                "modules/usercp/unstick.php",
+                "modules/usercp/dies.php",
+                "modules/usercp/clearskilltree.php",
+                "modules/usercp/addstats.php"
+            ],
+            "admin": [
+                "admincp/modules/grandreset.php",
+                "admincp/modules/mconfig/addstats.php",
+                "admincp/modules/mconfig/clearpk.php",
+                "admincp/modules/mconfig/clearskilltree.php",
+                "admincp/modules/mconfig/unstick.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Character/ServiceRepository.php",
+                "includes/backend/src/Game/CharacterLimits.php",
+                "includes/backend/src/Game/Features.php",
+                "includes/backend/src/Modules/GameModule.php"
+            ],
+            "views": [
+                "templates/default/inc/character-services.php",
+                "templates/default/inc/character-picker.php",
+                "templates/default/css/characterpanel.css",
+                "templates/default/css/character-picker.css"
+            ],
+            "unit_suites": [
+                "tests/CommerceCore/Unit/OmniDragonDraftCharacterServicesTest.php"
+            ],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/ApiGatewayTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/character-services.php",
+                "dev/tests/character-server-adapters.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test character-services",
+                "unit": "C:\\xampp\\php\\php.exe dev\\fast.php unit character-services"
+            },
+            "docs": []
+        },
+        {
+            "id": "guilds",
+            "title": "Guilds",
+            "summary": "Guild listings, membership, the public guild profile and the cross-profile guild schema.",
+            "public": [
+                "modules/guilds.php",
+                "modules/usercp/guilds.php",
+                "modules/profile/guild.php"
+            ],
+            "admin": [
+                "admincp/modules/guilds.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/classes/class.guilds.php",
+                "includes/backend/src/Database/Universal/GuildSchemaAdapter.php",
+                "includes/backend/src/Omniversal/Guilds.php"
+            ],
+            "views": [
+                "templates/default/css/guilds.css",
+                "templates/default/js/guilds.js",
+                "templates/default/css/components/usercp-guilds.css",
+                "templates/default/css/components/profile-guild.css"
+            ],
+            "unit_suites": [
+                "tests/CommerceCore/Unit/GuildSchemaAdapterTest.php"
+            ],
+            "related_unit_suites": [],
+            "offline_fixtures": [
+                "dev/tests/guilds.php",
+                "dev/tests/guilds-language.php",
+                "dev/tests/guilds-website-settings.php",
+                "dev/tests/home-guilds.php",
+                "dev/tests/guilds-ui.js"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test guilds",
+                "unit": "C:\\xampp\\php\\php.exe dev\\fast.php unit guilds"
+            },
+            "docs": []
+        },
+        {
+            "id": "rankings-honor",
+            "title": "Rankings and Hall of Honor",
+            "summary": "The ranking tables, the home ticker, the Hall of Honor and the ranking administration.",
+            "public": [
+                "modules/rankings.php",
+                "modules/newrankings.php"
+            ],
+            "admin": [
+                "admincp/modules/newrankings_manager.php",
+                "admincp/modules/rankings_manager.php",
+                "admincp/modules/mconfig/rankings.php",
+                "admincp/modules/mconfig/newrankings.php",
+                "admincp/modules/mconfig/halloffame.php",
+                "admincp/modules/mconfig/hallofhonor.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/classes/class.newrankings.php",
+                "includes/backend/src/Rankings/Renderer.php",
+                "includes/backend/src/Rankings/Visibility.php",
+                "includes/backend/src/PublicSite/HomeRankings.php",
+                "includes/backend/src/PublicSite/RankingTicker.php",
+                "includes/backend/src/Game/RankingPresets.php",
+                "includes/backend/src/Omniversal/Rankings.php"
+            ],
+            "views": [
+                "templates/default/inc/modules/home-rankings.php",
+                "templates/default/inc/ranking-ticker.php",
+                "templates/default/css/newrankings.css",
+                "templates/default/css/ranking-ticker.css",
+                "templates/default/css/components/home-rankings.css"
+            ],
+            "unit_suites": [],
+            "related_unit_suites": [],
+            "offline_fixtures": [
+                "dev/tests/newrankings-cache.php",
+                "dev/tests/ranking-rendering.php",
+                "dev/tests/ranking-ticker.php",
+                "dev/tests/ranking-ticker-render.php",
+                "dev/tests/hall-of-honor.php",
+                "dev/tests/ranking-public-links.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test ranking",
+                "unit": null
+            },
+            "docs": []
+        },
+        {
+            "id": "vip-votes-gifts",
+            "title": "VIP, votes and gift codes",
+            "summary": "The VIP shop, the vote exchange, the community points and the gift codes that redeem them.",
+            "public": [
+                "modules/usercp/vipshop.php",
+                "modules/vipshop.php",
+                "modules/usercp/voteshop.php",
+                "modules/voteshop.php",
+                "modules/usercp/vote.php",
+                "modules/usercp/giftcode.php",
+                "modules/giftcode.php"
+            ],
+            "admin": [
+                "admincp/modules/vipshop.php",
+                "admincp/modules/voteshop.php",
+                "admincp/modules/vipconfigs.php",
+                "admincp/modules/creditsconfigs.php",
+                "admincp/modules/topvotes.php",
+                "admincp/modules/giftcodes.php",
+                "admincp/modules/mconfig/vote.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Commerce/VipConfiguration.php",
+                "includes/backend/src/Commerce/VipPerks.php",
+                "includes/backend/src/Commerce/ConfiguredRewardGateway.php",
+                "includes/backend/src/Account/GiftCodes.php",
+                "includes/backend/src/Omniversal/VipSettings.php",
+                "includes/backend/src/Omniversal/Voting.php"
+            ],
+            "views": [
+                "templates/default/inc/account/gift-code.php",
+                "templates/default/inc/commerce/vote.php",
+                "templates/default/css/commerce.css",
+                "templates/default/css/gift-code.css",
+                "templates/default/css/components/usercp-vipshop.css",
+                "templates/default/js/vote-exchange-tabs.js"
+            ],
+            "unit_suites": [],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/AdminMaintenanceTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/commerce.php",
+                "dev/tests/vip-perks.php",
+                "dev/tests/vote-exchange-tabs.php",
+                "dev/tests/gift-redemption-request.php",
+                "dev/tests/social-sharing.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test vip",
+                "unit": null
+            },
+            "docs": []
+        },
+        {
+            "id": "lottery-siege",
+            "title": "Lottery and Castle Siege",
+            "summary": "The prize lottery and the native Castle Siege registration and synchronisation.",
+            "public": [
+                "modules/lottery.php",
+                "modules/usercp/lottery.php",
+                "modules/castlesiege.php",
+                "modules/castlesiege/view.php"
+            ],
+            "admin": [
+                "admincp/modules/lottery.php",
+                "admincp/modules/mconfig/castlesiege.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Lottery/ConfiguredRewards.php",
+                "includes/backend/src/Lottery/Repository.php",
+                "includes/backend/src/Lottery/RewardGateway.php",
+                "includes/backend/src/Lottery/Rules.php",
+                "includes/backend/src/Lottery/Service.php",
+                "includes/backend/src/Lottery/SqlRepository.php",
+                "includes/backend/src/CastleSiege/ConfiguredRewards.php",
+                "includes/backend/src/CastleSiege/Copy.php",
+                "includes/backend/src/CastleSiege/Repository.php",
+                "includes/backend/src/CastleSiege/RewardGateway.php",
+                "includes/backend/src/CastleSiege/RosterUnavailable.php",
+                "includes/backend/src/CastleSiege/Rules.php",
+                "includes/backend/src/CastleSiege/Service.php",
+                "includes/backend/src/CastleSiege/Settings.php",
+                "includes/backend/src/CastleSiege/SqlRepository.php",
+                "includes/backend/src/Omniversal/Lottery.php",
+                "includes/backend/src/Omniversal/CastleSiege.php"
+            ],
+            "views": [
+                "templates/default/inc/lottery.php",
+                "templates/default/inc/account/lottery.php",
+                "templates/default/inc/account/lottery-award.php",
+                "templates/default/css/lottery.css",
+                "templates/default/css/components/castlesiege.css",
+                "templates/default/js/lottery.js"
+            ],
+            "unit_suites": [],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/AdminMaintenanceTest.php",
+                "tests/CommerceCore/Unit/ApplicationContractTest.php",
+                "tests/CommerceCore/Unit/ItemsTest.php",
+                "tests/CommerceCore/Unit/SdkArtworkOwnershipTest.php",
+                "tests/CommerceCore/Unit/SdkEntryPointOwnershipTest.php",
+                "tests/CommerceCore/Unit/SdkMediaPersistenceTest.php",
+                "tests/CommerceCore/Unit/UniversalPersistenceBoundaryTest.php",
+                "tests/CommerceCore/Unit/UniversalSiteSdkTest.php",
+                "tests/CommerceCore/Unit/WebshopUnificationTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/lottery.php",
+                "dev/tests/lottery-ui.php",
+                "dev/tests/castlesiege-profiles.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test lottery",
+                "unit": null
+            },
+            "docs": []
+        },
+        {
+            "id": "warehouse-inventory",
+            "title": "Warehouse and inventory",
+            "summary": "The player warehouse, the vaults, the extension entitlement and the two readers that agree on them.",
+            "public": [
+                "modules/usercp/warehouse.php",
+                "modules/warehouse.php",
+                "modules/profile/player.php"
+            ],
+            "admin": [],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Commerce/ItemVaults.php",
+                "includes/backend/src/Commerce/Domain/Storage/GridMapService.php",
+                "includes/backend/src/Commerce/Domain/Storage/MultiWarehouseService.php",
+                "includes/backend/src/Commerce/Domain/Storage/StorageService.php",
+                "includes/backend/src/Commerce/Domain/Storage/WarehouseAccess.php",
+                "includes/backend/src/Commerce/Config/ModuleActivation.php",
+                "includes/backend/src/Omniversal/PlayerStorage.php",
+                "includes/backend/src/Omniversal/Storage/PublishedContainerGeometry.php",
+                "includes/backend/src/Omniversal/Items/PublishedItemFormat.php",
+                "includes/backend/src/Omniversal/Accounts/OfflineProof.php"
+            ],
+            "views": [
+                "templates/default/inc/warehouse.php",
+                "templates/default/css/characterpanel.css"
+            ],
+            "unit_suites": [],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/SdkSurfaceCompatibilityTest.php",
+                "tests/CommerceCore/Unit/UniversalPersistenceBoundaryTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/universal-warehouse-container.php",
+                "dev/tests/storage-reader-agreement.php",
+                "dev/tests/storage-geometry-authority.php",
+                "dev/tests/warehouse-main-warehouse-page.php",
+                "dev/tests/warehouse-module-links.php",
+                "dev/tests/player-profile-page.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test warehouse",
+                "unit": null
+            },
+            "docs": [
+                "docs/SDK_STORAGE_GEOMETRY_AUTHORITY_2026_10_30.md",
+                "docs/SDK_STORAGE_READER_AGREEMENT_2026_10_30.md"
+            ]
+        },
+        {
+            "id": "events",
+            "title": "Events and Season Passes",
+            "summary": "The event calendar, seasonal battle passes, event administration and the weekly score events.",
+            "public": [
+                "modules/events.php",
+                "modules/battlepass.php"
+            ],
+            "admin": [
+                "admincp/modules/events.php",
+                "admincp/modules/battlepass.php",
+                "admincp/modules/commerce_core/battlepass.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Omniversal/Events.php",
+                "includes/backend/src/Modules/EventsModule.php",
+                "includes/backend/src/PublicSite/HomeEvents.php",
+                "includes/backend/src/Commerce/Config/BattlePassSettings.php",
+                "includes/backend/src/Commerce/Contracts/BattlePassApplicationInterface.php",
+                "includes/backend/src/Commerce/Application/BattlePassApplication.php",
+                "includes/backend/src/Commerce/Domain/BattlePass/BattlePassService.php",
+                "includes/backend/src/Database/Universal/Commerce/Persistence/BattlePassSchema.php"
+            ],
+            "views": [
+                "templates/default/inc/events/calendar.php",
+                "templates/default/css/event-calendar.css",
+                "templates/default/css/components/home-events.css",
+                "templates/default/js/event-calendar.js",
+                "templates/default/inc/battlepass.php",
+                "templates/default/css/battlepass.css",
+                "templates/default/js/battlepass.js"
+            ],
+            "unit_suites": [],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/SdkEntryPointOwnershipTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/events.php",
+                "dev/tests/events-state.php",
+                "dev/tests/event-ranking-presets.php",
+                "dev/tests/battlepass.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test events",
+                "unit": null
+            },
+            "docs": []
+        },
+        {
+            "id": "news-content",
+            "title": "News, downloads and site content",
+            "summary": "The news, the download catalogue, the legal pages and the site copy that the public shell renders.",
+            "public": [
+                "modules/news.php",
+                "modules/downloads.php",
+                "modules/info.php",
+                "modules/contact.php",
+                "modules/privacy.php",
+                "modules/rules.php",
+                "modules/tos.php",
+                "modules/refunds.php",
+                "modules/language/switch.php"
+            ],
+            "admin": [
+                "admincp/modules/addnews.php",
+                "admincp/modules/editnews.php",
+                "admincp/modules/managenews.php",
+                "admincp/modules/newssettings.php",
+                "admincp/modules/publiccontent.php",
+                "admincp/modules/website_settings.php",
+                "admincp/modules/website_branding.php",
+                "admincp/modules/emaildelivery.php",
+                "admincp/modules/addnewstranslation.php",
+                "admincp/modules/editnewstranslation.php",
+                "admincp/modules/phrases.php",
+                "admincp/modules/mconfig/contact.php",
+                "admincp/modules/mconfig/downloads.php",
+                "admincp/modules/mconfig/email.php",
+                "admincp/modules/mconfig/forgotpassword.php",
+                "admincp/modules/mconfig/login.php",
+                "admincp/modules/mconfig/news.php",
+                "admincp/modules/mconfig/register.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/PublicSite/Content.php",
+                "includes/backend/src/PublicSite/HomeNews.php",
+                "includes/backend/src/PublicSite/ArticleImages.php",
+                "includes/backend/src/PublicSite/DownloadCatalog.php",
+                "includes/backend/src/PublicSite/Copy.php",
+                "includes/backend/src/PublicSite/Branding.php",
+                "includes/backend/src/PublicSite/Languages.php",
+                "includes/backend/src/Omniversal/NewsSettings.php",
+                "includes/backend/src/Omniversal/DownloadSettings.php"
+            ],
+            "views": [
+                "templates/default/inc/site-copy.php",
+                "templates/default/inc/modules/home-news.php",
+                "templates/default/inc/modules/home.php",
+                "templates/default/css/downloads-gaming.css",
+                "templates/default/css/legal-blue.css"
+            ],
+            "unit_suites": [],
+            "related_unit_suites": [],
+            "offline_fixtures": [
+                "dev/tests/content-identity-portability.php",
+                "dev/tests/seo.php",
+                "dev/tests/seo-http.php",
+                "dev/tests/admin-news-content.php",
+                "dev/tests/admin-extra-config.php",
+                "dev/tests/news-article-images.php",
+                "dev/tests/public-origin.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test news",
+                "unit": null
+            },
+            "docs": []
+        },
+        {
+            "id": "support",
+            "title": "Support tickets",
+            "summary": "The player support tickets and the administration that answers them.",
+            "public": [
+                "modules/usercp/supporttickets.php",
+                "modules/supporttickets.php"
+            ],
+            "admin": [
+                "admincp/modules/supporttickets.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Support/ErrorHandler.php",
+                "includes/backend/src/Support/Logger.php",
+                "includes/backend/src/Support/RequestContext.php",
+                "includes/backend/src/Support/SafePath.php",
+                "includes/backend/src/Omniversal/Support.php",
+                "includes/classes/class.supporttickets.php"
+            ],
+            "views": [
+                "templates/default/inc/supporttickets/page.php",
+                "templates/default/css/components/usercp-supporttickets.css",
+                "templates/default/js/supporttickets.js"
+            ],
+            "unit_suites": [
+                "tests/CommerceCore/Unit/SupportTicketsCompatibilityTest.php"
+            ],
+            "related_unit_suites": [],
+            "offline_fixtures": [
+                "dev/tests/support-interface.php",
+                "dev/tests/supporttickets-redirects.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test support",
+                "unit": "C:\\xampp\\php\\php.exe dev\\fast.php unit support"
+            },
+            "docs": []
+        },
+        {
+            "id": "social-sharing-discord",
+            "title": "Social sharing and Discord",
+            "summary": "The share buttons, the community points they grant and the Discord account link.",
+            "public": [],
+            "admin": [
+                "admincp/modules/socialshares.php",
+                "admincp/modules/discordlink.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/SocialSharing/Campaigns.php",
+                "includes/backend/src/SocialSharing/Cooldown.php",
+                "includes/backend/src/SocialSharing/Rewards.php",
+                "includes/backend/src/Discord/Client.php",
+                "includes/backend/src/Discord/LinkFlow.php",
+                "includes/backend/src/Discord/Links.php",
+                "includes/backend/src/Discord/Settings.php",
+                "includes/backend/src/Omniversal/SocialSharing.php",
+                "includes/backend/src/Omniversal/Discord.php",
+                "includes/backend/src/Modules/SocialSharingModule.php",
+                "includes/backend/src/Modules/DiscordLinkModule.php"
+            ],
+            "views": [
+                "templates/default/inc/commerce/social-shares.php",
+                "templates/default/inc/commerce/discord-link.php",
+                "templates/default/inc/profiles/discord.php",
+                "templates/default/css/social-shares.css"
+            ],
+            "unit_suites": [],
+            "related_unit_suites": [],
+            "offline_fixtures": [
+                "dev/tests/social-sharing.php",
+                "dev/tests/discord-link.php",
+                "dev/tests/discord-link-web.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test discord",
+                "unit": null
+            },
+            "docs": []
+        },
+        {
+            "id": "payments",
+            "title": "Payments and checkout",
+            "summary": "The payment gateways, their webhooks, the checkout pages and the Hall of Honor purchases.",
+            "public": [],
+            "admin": [
+                "admincp/modules/connection_settings.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Payments/CallbackUrls.php",
+                "includes/backend/src/Payments/Endpoint.php",
+                "includes/backend/src/Payments/HallOfHonor.php",
+                "includes/backend/src/Payments/MercadoPago/Client.php",
+                "includes/backend/src/Payments/PayPal/Gateway.php",
+                "includes/backend/src/Payments/Runtime.php",
+                "includes/backend/src/Payments/Stripe/Gateway.php",
+                "includes/backend/src/Payments/Stripe/Service.php",
+                "includes/backend/src/Payments/Xsolla/AdminSettings.php",
+                "includes/backend/src/Payments/Xsolla/CheckoutException.php",
+                "includes/backend/src/Payments/Xsolla/Client.php",
+                "includes/backend/src/Payments/Xsolla/Protocol.php",
+                "includes/backend/src/Payments/Xsolla/Service.php",
+                "includes/backend/src/Payments/Xsolla/Settings.php",
+                "includes/backend/src/Payments/Xsolla/WebhookException.php",
+                "includes/backend/src/Omniversal/Payments.php",
+                "includes/backend/src/Payments/HallOfHonor.php"
+            ],
+            "views": [
+                "templates/default/inc/commerce/checkout.php",
+                "templates/default/inc/commerce/stripe-checkout.php",
+                "templates/default/inc/commerce/xsolla-checkout.php",
+                "templates/default/inc/commerce/paymentwall-email.php",
+                "templates/default/css/components/payment-checkout.css"
+            ],
+            "unit_suites": [],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/ApplicationContractTest.php",
+                "tests/CommerceCore/Unit/ItemsTest.php",
+                "tests/CommerceCore/Unit/SdkArtworkOwnershipTest.php",
+                "tests/CommerceCore/Unit/SdkItemMechanismOwnershipTest.php",
+                "tests/CommerceCore/Unit/SdkTrustedItemContractsTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/stripe.php",
+                "dev/tests/paypal.php",
+                "dev/tests/mercadopago-webhook.php",
+                "dev/tests/payments-http.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test payments",
+                "unit": null
+            },
+            "docs": []
+        },
+        {
+            "id": "api-v1",
+            "title": "OmniDragon API",
+            "summary": "The versioned JSON API, its policy, the session guard and the legacy JSON endpoints.",
+            "public": [],
+            "admin": [
+                "admincp/inc/backend-api.php"
+            ],
+            "api": [
+                "api/v1/index.php",
+                "api/index.php",
+                "api/bootstrap.php",
+                "api/online.php",
+                "api/version.php",
+                "api/servertime.php",
+                "api/guildmark.php",
+                "api/cron.php",
+                "api/castlesiege.php"
+            ],
+            "backend": [
+                "includes/backend/src/Omniversal/ApiPolicy.php",
+                "includes/backend/src/Http/Exception.php",
+                "includes/backend/src/Http/OpenApi.php",
+                "includes/backend/src/Http/Request.php",
+                "includes/backend/src/Http/Response.php",
+                "includes/backend/src/Http/Router.php",
+                "includes/backend/src/Http/Url.php",
+                "includes/backend/src/Commerce/Api/ApiGuard.php",
+                "includes/backend/src/Commerce/Api/BoundGateway.php",
+                "includes/backend/src/Commerce/Api/CatalogGateway.php",
+                "includes/backend/src/Commerce/Api/CommerceCoreAPI.php",
+                "includes/backend/src/Commerce/Api/CommerceCoreException.php",
+                "includes/backend/src/Commerce/Api/CommerceFailure.php",
+                "includes/backend/src/Commerce/Api/CurrencyGateway.php",
+                "includes/backend/src/Commerce/Api/CurrencyGatewayInterface.php",
+                "includes/backend/src/Commerce/Api/GiftCodeGateway.php",
+                "includes/backend/src/Commerce/Api/InventoryGateway.php",
+                "includes/backend/src/Commerce/Api/ItemGateway.php",
+                "includes/backend/src/Commerce/Api/LotteryGateway.php",
+                "includes/backend/src/Commerce/Api/RewardsGateway.php",
+                "includes/backend/src/Commerce/Api/StoreGateway.php",
+                "includes/backend/src/Commerce/Api/TranslatesWalletReferences.php"
+            ],
+            "views": [],
+            "unit_suites": [],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/ApplicationContractTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/backend-api-commerce.php",
+                "dev/tests/legacy-api-diagnostics.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test api",
+                "unit": null
+            },
+            "docs": [
+                "docs/BACKEND_API_MIGRATION.md"
+            ]
+        },
+        {
+            "id": "omniversal-sdk",
+            "title": "Omniversal SDK",
+            "summary": "The one mechanism authority every working mechanism of the website is reached through.",
+            "public": [],
+            "admin": [
+                "admincp/inc/omnidragon.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Omniversal/Accounts.php",
+                "includes/backend/src/Omniversal/Accounts/OfflineProof.php",
+                "includes/backend/src/Omniversal/AccountsInterface.php",
+                "includes/backend/src/Omniversal/ApiPolicy.php",
+                "includes/backend/src/Omniversal/ApiPolicyInterface.php",
+                "includes/backend/src/Omniversal/CastleSiege.php",
+                "includes/backend/src/Omniversal/CastleSiegeInterface.php",
+                "includes/backend/src/Omniversal/Characters.php",
+                "includes/backend/src/Omniversal/CharactersInterface.php",
+                "includes/backend/src/Omniversal/Commerce.php",
+                "includes/backend/src/Omniversal/Commerce/CommerceMode.php",
+                "includes/backend/src/Omniversal/Commerce/CommerceReadiness.php",
+                "includes/backend/src/Omniversal/CommerceInterface.php",
+                "includes/backend/src/Omniversal/CurrencyDefinitions.php",
+                "includes/backend/src/Omniversal/CurrencyDefinitionsInterface.php",
+                "includes/backend/src/Omniversal/Discord.php",
+                "includes/backend/src/Omniversal/DiscordInterface.php",
+                "includes/backend/src/Omniversal/DownloadSettings.php",
+                "includes/backend/src/Omniversal/DownloadSettingsInterface.php",
+                "includes/backend/src/Omniversal/EmailSettings.php",
+                "includes/backend/src/Omniversal/EmailSettingsInterface.php",
+                "includes/backend/src/Omniversal/Events.php",
+                "includes/backend/src/Omniversal/EventsInterface.php",
+                "includes/backend/src/Omniversal/Guilds.php",
+                "includes/backend/src/Omniversal/GuildsInterface.php",
+                "includes/backend/src/Omniversal/ItemCommerceInterface.php",
+                "includes/backend/src/Omniversal/ItemVaultsInterface.php",
+                "includes/backend/src/Omniversal/Items/Hex10ByteCodec.php",
+                "includes/backend/src/Omniversal/Items/Hex16ByteCodec.php",
+                "includes/backend/src/Omniversal/Items/Hex25ByteCodec.php",
+                "includes/backend/src/Omniversal/Items/Hex32ByteCodec.php",
+                "includes/backend/src/Omniversal/Items/ItemCodecCatalog.php",
+                "includes/backend/src/Omniversal/Items/ItemCodecInterface.php",
+                "includes/backend/src/Omniversal/Items/ItemFields.php",
+                "includes/backend/src/Omniversal/Items/PublishedItemFormat.php",
+                "includes/backend/src/Omniversal/Lottery.php",
+                "includes/backend/src/Omniversal/LotteryInterface.php",
+                "includes/backend/src/Omniversal/MailSender.php",
+                "includes/backend/src/Omniversal/MailSenderInterface.php",
+                "includes/backend/src/Omniversal/MappedOverviewReads.php",
+                "includes/backend/src/Omniversal/NewsContent.php",
+                "includes/backend/src/Omniversal/NewsContentInterface.php",
+                "includes/backend/src/Omniversal/NewsSettings.php",
+                "includes/backend/src/Omniversal/NewsSettingsInterface.php",
+                "includes/backend/src/Omniversal/OmniversalSdk.php",
+                "includes/backend/src/Omniversal/OmniversalSdkInterface.php",
+                "includes/backend/src/Omniversal/OverviewCountsInterface.php",
+                "includes/backend/src/Omniversal/OverviewDirectoryInterface.php",
+                "includes/backend/src/Omniversal/Payments.php",
+                "includes/backend/src/Omniversal/PaymentsInterface.php",
+                "includes/backend/src/Omniversal/PlayerCurrencyAdjustment.php",
+                "includes/backend/src/Omniversal/PlayerCurrencyAdjustmentInterface.php",
+                "includes/backend/src/Omniversal/PlayerCurrencyDirectory.php",
+                "includes/backend/src/Omniversal/PlayerCurrencyDirectoryInterface.php",
+                "includes/backend/src/Omniversal/PlayerDirectory.php",
+                "includes/backend/src/Omniversal/PlayerDirectoryInterface.php",
+                "includes/backend/src/Omniversal/PlayerEditor.php",
+                "includes/backend/src/Omniversal/PlayerEditorInterface.php",
+                "includes/backend/src/Omniversal/PlayerModeration.php",
+                "includes/backend/src/Omniversal/PlayerModerationInterface.php",
+                "includes/backend/src/Omniversal/PlayerStorage.php",
+                "includes/backend/src/Omniversal/PlayerStorageInterface.php",
+                "includes/backend/src/Omniversal/PlayerVisual.php",
+                "includes/backend/src/Omniversal/PlayerVisualInterface.php",
+                "includes/backend/src/Omniversal/PublicProfiles.php",
+                "includes/backend/src/Omniversal/PublicProfilesInterface.php",
+                "includes/backend/src/Omniversal/PublicSite.php",
+                "includes/backend/src/Omniversal/PublicSiteInterface.php",
+                "includes/backend/src/Omniversal/RankingSettings.php",
+                "includes/backend/src/Omniversal/RankingSettingsInterface.php",
+                "includes/backend/src/Omniversal/Rankings.php",
+                "includes/backend/src/Omniversal/RankingsInterface.php",
+                "includes/backend/src/Omniversal/SchemaCatalog.php",
+                "includes/backend/src/Omniversal/SchemaCatalogInterface.php",
+                "includes/backend/src/Omniversal/ServerModes.php",
+                "includes/backend/src/Omniversal/ServerModesInterface.php",
+                "includes/backend/src/Omniversal/SocialSharing.php",
+                "includes/backend/src/Omniversal/SocialSharingInterface.php",
+                "includes/backend/src/Omniversal/Storage/GridMapService.php",
+                "includes/backend/src/Omniversal/Storage/PublishedContainerGeometry.php",
+                "includes/backend/src/Omniversal/Support.php",
+                "includes/backend/src/Omniversal/SupportInterface.php",
+                "includes/backend/src/Omniversal/VipSettings.php",
+                "includes/backend/src/Omniversal/VipSettingsInterface.php",
+                "includes/backend/src/Omniversal/Voting.php",
+                "includes/backend/src/Omniversal/VotingInterface.php",
+                "includes/backend/src/Omniversal/WebsiteSettings.php",
+                "includes/backend/src/Omniversal/WebsiteSettingsInterface.php"
+            ],
+            "views": [],
+            "unit_suites": [
+                "tests/CommerceCore/Unit/OmniversalSdkTest.php"
+            ],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/OmniversalPlayerDirectoryTest.php",
+                "tests/CommerceCore/Unit/OmniversalPlayerEditorTest.php",
+                "tests/CommerceCore/Unit/SdkArtworkOwnershipTest.php",
+                "tests/CommerceCore/Unit/SdkSurfaceCompatibilityTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/sdk-commerce-independent.php",
+                "dev/tests/sdk-entry-point.php",
+                "dev/tests/sdk-commerce-setup.php",
+                "dev/tests/omniversal-mechanisms.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test omniversal",
+                "unit": "C:\\xampp\\php\\php.exe dev\\fast.php unit omniversal"
+            },
+            "docs": [
+                "docs/OMNIVERSAL_SDK.md",
+                "docs/UNIVERSAL_SDK.md",
+                "docs/SDK_ENTRY_POINT_2026_10_30.md",
+                "docs/SDK_AI_PROJECT_MAP_2026_10_30.md",
+                "docs/AI_HANDOVER.md"
+            ]
+        },
+        {
+            "id": "universal-database",
+            "title": "Universal database layer",
+            "summary": "Discovery, semantic mapping, capability detection, storage and the item codec framework.",
+            "public": [],
+            "admin": [
+                "admincp/modules/backend.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Database/Universal/AccountSlotAdapter.php",
+                "includes/backend/src/Database/Universal/AdapterRegistry.php",
+                "includes/backend/src/Database/Universal/CapabilityDetector.php",
+                "includes/backend/src/Database/Universal/CapabilityRegistry.php",
+                "includes/backend/src/Database/Universal/CharacterRowNormalizer.php",
+                "includes/backend/src/Database/Universal/CommandGateway.php",
+                "includes/backend/src/Database/Universal/CommandGatewayInterface.php",
+                "includes/backend/src/Database/Universal/Commerce/AbstractMssqlAdapter.php",
+                "includes/backend/src/Database/Universal/Commerce/AdapterFactory.php",
+                "includes/backend/src/Database/Universal/Commerce/CommerceCandidate.php",
+                "includes/backend/src/Database/Universal/Commerce/CommerceGatewayFactory.php",
+                "includes/backend/src/Database/Universal/Commerce/CommerceNotConfiguredException.php",
+                "includes/backend/src/Database/Universal/Commerce/CommerceSetup.php",
+                "includes/backend/src/Database/Universal/Commerce/Contracts/AccountRepositoryInterface.php",
+                "includes/backend/src/Database/Universal/Commerce/Contracts/CharacterRepositoryInterface.php",
+                "includes/backend/src/Database/Universal/Commerce/Contracts/CurrencyProviderInterface.php",
+                "includes/backend/src/Database/Universal/Commerce/Contracts/DatabaseAdapterInterface.php",
+                "includes/backend/src/Database/Universal/Commerce/Contracts/ItemSerialProviderInterface.php",
+                "includes/backend/src/Database/Universal/Commerce/Contracts/OnlineStatusVerifierInterface.php",
+                "includes/backend/src/Database/Universal/Commerce/Contracts/SqlConnectionInterface.php",
+                "includes/backend/src/Database/Universal/Commerce/Contracts/StorageContainerInterface.php",
+                "includes/backend/src/Database/Universal/Commerce/Diagnostics/ApprovalReview.php",
+                "includes/backend/src/Database/Universal/Commerce/Diagnostics/DatabaseCompatibilityValidator.php",
+                "includes/backend/src/Database/Universal/Commerce/Diagnostics/SchemaAutoDetector.php",
+                "includes/backend/src/Database/Universal/Commerce/Diagnostics/SchemaDiagnosticService.php",
+                "includes/backend/src/Database/Universal/Commerce/Diagnostics/SerialAutoContract.php",
+                "includes/backend/src/Database/Universal/Commerce/MappingValidator.php",
+                "includes/backend/src/Database/Universal/Commerce/Migrations/Migrator.php",
+                "includes/backend/src/Database/Universal/Commerce/MssqlAccountRepository.php",
+                "includes/backend/src/Database/Universal/Commerce/MssqlCharacterRepository.php",
+                "includes/backend/src/Database/Universal/Commerce/MssqlCurrencyProvider.php",
+                "includes/backend/src/Database/Universal/Commerce/MssqlGateway.php",
+                "includes/backend/src/Database/Universal/Commerce/MssqlItemSerialProvider.php",
+                "includes/backend/src/Database/Universal/Commerce/MssqlOnlineStatusVerifier.php",
+                "includes/backend/src/Database/Universal/Commerce/MssqlStorageContainer.php",
+                "includes/backend/src/Database/Universal/Commerce/NativeSqlsrvConnection.php",
+                "includes/backend/src/Database/Universal/Commerce/ParameterBindings.php",
+                "includes/backend/src/Database/Universal/Commerce/PdoMssqlConnection.php",
+                "includes/backend/src/Database/Universal/Commerce/Persistence/Audit.php",
+                "includes/backend/src/Database/Universal/Commerce/Persistence/BattlePassSchema.php",
+                "includes/backend/src/Database/Universal/Commerce/Persistence/CatalogRepository.php",
+                "includes/backend/src/Database/Universal/Commerce/Persistence/CoreSchema.php",
+                "includes/backend/src/Database/Universal/Commerce/Persistence/DatabaseOperationException.php",
+                "includes/backend/src/Database/Universal/Commerce/Persistence/EconomyRepository.php",
+                "includes/backend/src/Database/Universal/Commerce/Persistence/EscrowRepository.php",
+                "includes/backend/src/Database/Universal/Commerce/Persistence/GlobalCatalogSchema.php",
+                "includes/backend/src/Database/Universal/Commerce/Persistence/MaintenanceRepository.php",
+                "includes/backend/src/Database/Universal/Commerce/Persistence/MediaRepository.php",
+                "includes/backend/src/Database/Universal/Commerce/Persistence/RecipeRepository.php",
+                "includes/backend/src/Database/Universal/Commerce/Persistence/SettingsRepository.php",
+                "includes/backend/src/Database/Universal/Commerce/Persistence/Sql.php",
+                "includes/backend/src/Database/Universal/Commerce/Persistence/WebshopSchema.php",
+                "includes/backend/src/Database/Universal/Commerce/Presets.php",
+                "includes/backend/src/Database/Universal/Commerce/ProfileVocabulary.php",
+                "includes/backend/src/Database/Universal/Commerce/Profiles/Custom/CustomMssqlAdapter.php",
+                "includes/backend/src/Database/Universal/Commerce/Profiles/Kayito97k/Kayito97kAdapter.php",
+                "includes/backend/src/Database/Universal/Commerce/Profiles/MuDevs/MuDevsAdapter.php",
+                "includes/backend/src/Database/Universal/Commerce/Profiles/MuEmu/MuEmuAdapter.php",
+                "includes/backend/src/Database/Universal/Commerce/Profiles/SpkMobile/SpkMobileAdapter.php",
+                "includes/backend/src/Database/Universal/Commerce/Resources/codec-layouts.php",
+                "includes/backend/src/Database/Universal/Commerce/Resources/serial-allocators.php",
+                "includes/backend/src/Database/Universal/Commerce/Resources/webshop-seeds.php",
+                "includes/backend/src/Database/Universal/Commerce/SqlIdentifier.php",
+                "includes/backend/src/Database/Universal/Commerce/TrustedItemContracts.php",
+                "includes/backend/src/Database/Universal/CommerceCoreFusion.php",
+                "includes/backend/src/Database/Universal/CompatibilityAdapterInterface.php",
+                "includes/backend/src/Database/Universal/CompatibilityDashboard.php",
+                "includes/backend/src/Database/Universal/ConnectionHistoryReaderInterface.php",
+                "includes/backend/src/Database/Universal/CurrencyMap.php",
+                "includes/backend/src/Database/Universal/DiscoveryEngine.php",
+                "includes/backend/src/Database/Universal/GameData.php",
+                "includes/backend/src/Database/Universal/GameDataInterface.php",
+                "includes/backend/src/Database/Universal/GameDataTransaction.php",
+                "includes/backend/src/Database/Universal/GameDataWriterInterface.php",
+                "includes/backend/src/Database/Universal/GuildSchemaAdapter.php",
+                "includes/backend/src/Database/Universal/ItemCodecFramework.php",
+                "includes/backend/src/Database/Universal/LegacyConnectionHistoryReader.php",
+                "includes/backend/src/Database/Universal/ReviewedMapping.php",
+                "includes/backend/src/Database/Universal/SchemaCache.php",
+                "includes/backend/src/Database/Universal/SemanticMapper.php",
+                "includes/backend/src/Database/Universal/StorageInterface.php",
+                "includes/backend/src/Database/Universal/TaskGatewayInterface.php",
+                "includes/backend/src/Database/Universal/Tasks/Scheduler.php",
+                "includes/backend/src/Database/Universal/Tasks/TaskRepository.php",
+                "includes/backend/src/Database/Universal/TwoTierConcurrencyEngine.php",
+                "includes/backend/src/Database/Universal/UniversalDataAccess.php",
+                "includes/backend/src/Database/Universal/UniversalDataAccessInterface.php",
+                "includes/backend/src/Database/Universal/UniversalDatabaseManager.php",
+                "includes/backend/src/Database/Universal/UniversalModuleTrait.php",
+                "includes/backend/src/Database/Universal/UniversalMutationGateway.php",
+                "includes/backend/src/Database/Universal/UniversalSdk.php",
+                "includes/backend/src/Database/Universal/UniversalSdkInterface.php",
+                "includes/backend/src/Database/Universal/UniversalStorageEngine.php",
+                "includes/backend/src/Database/Universal/WorldData.php",
+                "includes/backend/src/Database/Universal/WorldDataInterface.php"
+            ],
+            "views": [],
+            "unit_suites": [],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/SdkEntryPointOwnershipTest.php",
+                "tests/CommerceCore/Unit/SdkItemMechanismOwnershipTest.php",
+                "tests/CommerceCore/Unit/SdkSurfaceCompatibilityTest.php",
+                "tests/CommerceCore/Unit/SdkTrustedItemContractsTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/universal-database-core.php",
+                "dev/tests/draft-cache-binding.php",
+                "dev/tests/currency-vocabulary-unification.php",
+                "dev/tests/database-diagnostics.php",
+                "dev/tests/evidence-cache-ownership.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test universal",
+                "unit": null
+            },
+            "docs": [
+                "docs/UNIVERSAL_SDK.md"
+            ]
+        },
+        {
+            "id": "server-modes-draft",
+            "title": "Server modes and the universal draft",
+            "summary": "The server profiles, the reviewed and activated universal draft that is the sole compatibility authority.",
+            "public": [],
+            "admin": [
+                "admincp/inc/server-mode.php",
+                "admincp/inc/autodraft.php",
+                "install/lib/SetupAutodraft.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Game/ServerModes.php",
+                "includes/backend/src/Game/AutoDraftRuntime.php",
+                "includes/backend/src/Game/UniversalDraftCreator.php",
+                "includes/backend/src/Game/PublishedAuthority.php",
+                "includes/backend/src/Game/CharacterClasses.php",
+                "includes/backend/src/Omniversal/ServerModes.php",
+                "includes/backend/src/Config/Repository.php"
+            ],
+            "views": [
+                "admincp/css/components/admin-configuration.css"
+            ],
+            "unit_suites": [],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/UniversalSiteSdkTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/server-mode-admin.php",
+                "dev/tests/autodraft-runtime.php",
+                "dev/tests/autoconfigure-unsafe-mode.php",
+                "dev/tests/draft-cache-binding.php",
+                "dev/tests/currency-vocabulary-unification.php",
+                "dev/tests/commerce-readiness.php",
+                "dev/tests/character-class-vocabulary.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test server-mode",
+                "unit": null
+            },
+            "docs": [
+                "docs/SDK_UNIVERSAL_DRAFT_CONSOLE_2026_10_30.md",
+                "docs/SDK_EVIDENCE_CACHE_OWNERSHIP_2026_10_30.md"
+            ]
+        },
+        {
+            "id": "admin-control-center",
+            "title": "OmniDragon Control Center",
+            "summary": "The administration shell, the workspace directory, the architecture audit and the module registry.",
+            "public": [],
+            "admin": [
+                "admincp/modules/control_center.php",
+                "admincp/modules/architecture_audit.php",
+                "admincp/modules/modules_manager.php",
+                "admincp/modules/plugins.php",
+                "admincp/modules/plugin_install.php",
+                "admincp/modules/navbar.php",
+                "admincp/modules/home.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/ControlCenter/ControlCenter.php",
+                "includes/backend/src/ControlCenter/OverviewSummary.php",
+                "includes/backend/src/ControlCenter/ShellPilot.php",
+                "includes/backend/src/ControlCenter/WorkspaceCatalog.php",
+                "includes/backend/src/Modules/CommerceModule.php",
+                "includes/backend/src/Modules/ContentModule.php",
+                "includes/backend/src/Modules/DiscordLinkModule.php",
+                "includes/backend/src/Modules/DownloadSettingsRoutes.php",
+                "includes/backend/src/Modules/EventsModule.php",
+                "includes/backend/src/Modules/ExampleFutureModule.php",
+                "includes/backend/src/Modules/FamilyChannelGuard.php",
+                "includes/backend/src/Modules/GameModule.php",
+                "includes/backend/src/Modules/LoginRoutes.php",
+                "includes/backend/src/Modules/ModuleInterface.php",
+                "includes/backend/src/Modules/RecoveryRoutes.php",
+                "includes/backend/src/Modules/Registry.php",
+                "includes/backend/src/Modules/SiteModule.php",
+                "includes/backend/src/Modules/SocialSharingModule.php",
+                "includes/backend/src/Modules/StorageModule.php",
+                "includes/backend/src/Modules/SystemModule.php",
+                "includes/backend/src/Kernel.php"
+            ],
+            "views": [
+                "admincp/views/control-center.php",
+                "admincp/css/components/admin-backend.css"
+            ],
+            "unit_suites": [],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/ApplicationContractTest.php",
+                "tests/CommerceCore/Unit/SdkItemCommerceRuntimeTest.php",
+                "tests/CommerceCore/Unit/SdkItemGatewayOwnershipTest.php",
+                "tests/CommerceCore/Unit/SdkItemMechanismOwnershipTest.php",
+                "tests/CommerceCore/Unit/SdkStorageModuleTest.php",
+                "tests/CommerceCore/Unit/SdkSurfaceCompatibilityTest.php",
+                "tests/CommerceCore/Unit/SdkTrustedItemContractsTest.php",
+                "tests/CommerceCore/Unit/UniversalCommandGatewayTest.php",
+                "tests/CommerceCore/Unit/UniversalTaskGatewayTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/admin-backend-ui.js",
+                "dev/tests/backend.php",
+                "dev/tests/admin-navigation.php",
+                "dev/tests/architecture-audit-ui.js"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test admin",
+                "unit": null
+            },
+            "docs": [
+                "docs/OMNIDRAGON_CONTROL_CENTER_ROUTE_AUDIT.md"
+            ]
+        },
+        {
+            "id": "commerce-administration",
+            "title": "Commerce administration",
+            "summary": "The commerce family workspaces: catalogue, products, currencies, transactions, queue, store, rewards and profiles.",
+            "public": [],
+            "admin": [
+                "admincp/modules/commerce_core.php",
+                "admincp/modules/backend_commerce.php",
+                "admincp/modules/commerceconfig.php",
+                "admincp/modules/commerce_core/workspace.php",
+                "admincp/modules/commerce_core/feature.php",
+                "admincp/modules/commerce_core/catalog.php",
+                "admincp/modules/commerce_core/catalog-preview.php",
+                "admincp/modules/commerce_core/currencies.php",
+                "admincp/modules/commerce_core/profiles.php",
+                "admincp/modules/commerce_core/queue.php",
+                "admincp/modules/commerce_core/transactions.php",
+                "admincp/modules/commerce_core/bulk.php",
+                "admincp/modules/commerce_core/context.php",
+                "admincp/modules/mconfig/profiles.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Commerce/Admin/AdminFeatureWorkspace.php",
+                "includes/backend/src/Commerce/Admin/ComponentReadiness.php",
+                "includes/backend/src/Commerce/Admin/ConfigProfilesWorkspace.php",
+                "includes/backend/src/Commerce/Admin/FeatureWorkspace.php",
+                "includes/backend/src/Commerce/Admin/GlobalCatalogWorkspace.php",
+                "includes/backend/src/Commerce/Admin/WebshopWorkspace.php",
+                "includes/backend/src/Commerce/Admin/Workspace.php",
+                "includes/backend/src/Commerce/Setup/GuidedSetup.php"
+            ],
+            "views": [
+                "admincp/css/components/admin-configuration.css"
+            ],
+            "unit_suites": [],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/ApplicationContractTest.php",
+                "tests/CommerceCore/Unit/SdkCommerceSetupRetirementTest.php",
+                "tests/CommerceCore/Unit/SdkGuidedSetupTest.php",
+                "tests/CommerceCore/Unit/SdkMaintenanceOwnershipTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/admin-commerce-family.php",
+                "dev/tests/admin-workspace.php",
+                "dev/tests/commerce-approvals.php",
+                "dev/tests/commerce-form-guard.php",
+                "dev/tests/commerce-setup-retired.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test commerce",
+                "unit": null
+            },
+            "docs": [
+                "docs/SDK_UNIVERSAL_DRAFT_CONSOLE_2026_10_30.md"
+            ]
+        },
+        {
+            "id": "player-administration",
+            "title": "Player administration",
+            "summary": "The OmniDragon Editor: the player directory, the account and character editor, moderation and currency.",
+            "public": [],
+            "admin": [
+                "admincp/modules/players.php",
+                "admincp/inc/player-entry.php",
+                "admincp/inc/omnidragon-editor.php",
+                "admincp/inc/player-services.php",
+                "admincp/inc/character-services-entry.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Admin/PlayerCurrencyAdjustment.php",
+                "includes/backend/src/Admin/PlayerDirectory.php",
+                "includes/backend/src/Admin/PlayerEditor.php",
+                "includes/backend/src/Admin/PlayerModeration.php",
+                "includes/backend/src/Omniversal/PlayerEditor.php",
+                "includes/backend/src/Omniversal/PlayerVisual.php",
+                "includes/backend/src/Omniversal/PlayerStorage.php",
+                "includes/backend/src/Omniversal/PlayerDirectory.php",
+                "includes/backend/src/Omniversal/PlayerModeration.php"
+            ],
+            "views": [
+                "admincp/js/omnidragon-editor.js",
+                "admincp/css/components/admin-omnidragon-editor.css"
+            ],
+            "unit_suites": [],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/OmniversalPlayerDirectoryTest.php",
+                "tests/CommerceCore/Unit/OmniversalPlayerEditorTest.php",
+                "tests/CommerceCore/Unit/SdkSurfaceCompatibilityTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/admin-players.php",
+                "dev/tests/admin-player-storage.php",
+                "dev/tests/admin-player-directory.php",
+                "dev/tests/admin-player-currency.php",
+                "dev/tests/omniversal-player-visual.php",
+                "dev/tests/omniversal-editor-writes.php",
+                "dev/tests/draft-player-editor.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test admin-player",
+                "unit": null
+            },
+            "docs": [
+                "docs/OMNIDRAGON_EDITOR.md"
+            ]
+        },
+        {
+            "id": "content-administration",
+            "title": "Content and site administration",
+            "summary": "The administration of news, guilds, rankings, events, support, social shares and the website settings.",
+            "public": [],
+            "admin": [
+                "admincp/modules/admincp_access.php",
+                "admincp/modules/cachemanager.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Config/FileUpdate.php",
+                "includes/backend/src/Config/LookupRegistry.php",
+                "includes/backend/src/Config/Repository.php",
+                "includes/backend/src/Config/SchemaHandler.php",
+                "includes/backend/src/Config/SchemaRegistry.php",
+                "includes/backend/src/Config/SchemaRenderer.php",
+                "includes/backend/src/Localization/Catalog.php",
+                "includes/backend/src/Localization/CountryLookup.php",
+                "includes/backend/src/Localization/Editor.php",
+                "includes/backend/src/Localization/VisitorLanguage.php",
+                "includes/backend/src/Integrity/CanonicalContent.php"
+            ],
+            "views": [
+                "admincp/css/components/admin-configuration.css"
+            ],
+            "unit_suites": [],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/UniversalSiteSdkTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/admin-cache-bootstrap.php",
+                "dev/tests/cache-manager.php",
+                "dev/tests/admin-config-ux.php",
+                "dev/tests/admin-legacy-actions.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test admin-config",
+                "unit": null
+            },
+            "docs": []
+        },
+        {
+            "id": "tasks-cron",
+            "title": "Automatic tasks",
+            "summary": "The SDK owned scheduler, the task repository and the administration of the automatic tasks.",
+            "public": [],
+            "admin": [
+                "admincp/modules/cronmanager.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Tasks/Scheduler.php",
+                "includes/backend/src/Database/Universal/Tasks/Scheduler.php",
+                "includes/backend/src/Database/Universal/Tasks/TaskRepository.php",
+                "includes/backend/src/Database/Universal/TaskGatewayInterface.php"
+            ],
+            "views": [],
+            "unit_suites": [],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/UniversalTaskGatewayTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/automatic-tasks.php",
+                "dev/tests/automatic-task-integration.php",
+                "dev/tests/scheduler-tasks.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test tasks",
+                "unit": null
+            },
+            "docs": []
+        },
+        {
+            "id": "theme-palettes",
+            "title": "Theme, palettes and the shared frame",
+            "summary": "The nine visitor palettes, the Material colour engine, the semantic CSS variables and the shared frame system.",
+            "public": [],
+            "admin": [],
+            "api": [],
+            "backend": [
+                "includes/backend/src/PublicSite/Palettes.php",
+                "includes/backend/src/PublicSite/Presentation.php",
+                "dev/tools/material-palette.mjs",
+                "dev/tools/material-inspect.mjs"
+            ],
+            "views": [
+                "templates/default/css/palettes.json",
+                "templates/default/css/palette-tokens.json",
+                "templates/default/css/global-blue.css",
+                "templates/default/css/components/containers.css",
+                "templates/default/inc/stylesheets.php"
+            ],
+            "unit_suites": [],
+            "related_unit_suites": [],
+            "offline_fixtures": [
+                "dev/tests/template-frames.php",
+                "dev/tests/material-palette.php",
+                "dev/tests/stylesheets.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test template",
+                "unit": null
+            },
+            "docs": []
+        },
+        {
+            "id": "installer",
+            "title": "Installer and setup",
+            "summary": "The setup wizard, the Kayito native installer and the detection that reads the deployment.",
+            "public": [],
+            "admin": [
+                "install/install.php"
+            ],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Game/DraftCreator.php",
+                "includes/backend/src/Game/KayitoInstallerPlan.php",
+                "includes/backend/src/Game/KayitoAccountSchema.php",
+                "includes/backend/src/Game/KayitoAccountIdentity.php",
+                "install/lib/SetupAutodraft.php"
+            ],
+            "views": [],
+            "unit_suites": [],
+            "related_unit_suites": [],
+            "offline_fixtures": [
+                "dev/tests/setup-detection.php",
+                "dev/tests/kayito-support.php",
+                "dev/tests/setup-wizard.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test setup",
+                "unit": null
+            },
+            "docs": []
+        },
+        {
+            "id": "legacy-classes",
+            "title": "Legacy classes and native bootstrap",
+            "summary": "The bridged legacy domain classes and the native bootstrap that still serves the legacy pages.",
+            "public": [],
+            "admin": [],
+            "api": [],
+            "backend": [
+                "includes/classes/class.account.php",
+                "includes/classes/class.cache.php",
+                "includes/classes/class.castlesiege.php",
+                "includes/classes/class.character.php",
+                "includes/classes/class.characterpanel.php",
+                "includes/classes/class.common.php",
+                "includes/classes/class.connection.php",
+                "includes/classes/class.credits.php",
+                "includes/classes/class.cron.php",
+                "includes/classes/class.database.php",
+                "includes/classes/class.email.php",
+                "includes/classes/class.events.php",
+                "includes/classes/class.guilds.php",
+                "includes/classes/class.guildslanguage.php",
+                "includes/classes/class.handler.php",
+                "includes/classes/class.legalpages.php",
+                "includes/classes/class.login.php",
+                "includes/classes/class.mercadopagowebhook.php",
+                "includes/classes/class.newrankings.php",
+                "includes/classes/class.news.php",
+                "includes/classes/class.plugins.php",
+                "includes/classes/class.profiles.php",
+                "includes/classes/class.sitebranding.php",
+                "includes/classes/class.supporttickets.php",
+                "includes/classes/class.validator.php",
+                "includes/classes/class.vipshop.php",
+                "includes/classes/class.vipshoppaymentwall.php",
+                "includes/classes/class.vipshoptebex.php",
+                "includes/classes/class.vote.php",
+                "includes/classes/class.voteshop.php",
+                "includes/classes/phpmailer/Exception.php",
+                "includes/classes/phpmailer/OAuth.php",
+                "includes/classes/phpmailer/PHPMailer.php",
+                "includes/classes/phpmailer/POP3.php",
+                "includes/classes/phpmailer/SMTP.php",
+                "includes/classes/phpmailer/autoload.php",
+                "includes/classes/recaptcha/ReCaptcha/ReCaptcha.php",
+                "includes/classes/recaptcha/ReCaptcha/RequestMethod.php",
+                "includes/classes/recaptcha/ReCaptcha/RequestMethod/Curl.php",
+                "includes/classes/recaptcha/ReCaptcha/RequestMethod/CurlPost.php",
+                "includes/classes/recaptcha/ReCaptcha/RequestMethod/Post.php",
+                "includes/classes/recaptcha/ReCaptcha/RequestMethod/Socket.php",
+                "includes/classes/recaptcha/ReCaptcha/RequestMethod/SocketPost.php",
+                "includes/classes/recaptcha/ReCaptcha/RequestParameters.php",
+                "includes/classes/recaptcha/ReCaptcha/Response.php",
+                "includes/classes/recaptcha/autoload.php",
+                "native/bootstrap.php",
+                "native/public/index.php",
+                "native/sources.php",
+                "native/views/control-center.php",
+                "includes/backend/src/Native/Application.php",
+                "includes/backend/src/Native/DraftLoginProvider.php",
+                "includes/backend/src/Native/DraftRecoveryProvider.php"
+            ],
+            "views": [],
+            "unit_suites": [],
+            "related_unit_suites": [
+                "tests/CommerceCore/Unit/AdminMaintenanceTest.php",
+                "tests/CommerceCore/Unit/ApplicationContractTest.php",
+                "tests/CommerceCore/Unit/OmniDragonNativeEntryTest.php",
+                "tests/CommerceCore/Unit/OmniversalCurrencyDefinitionsTest.php",
+                "tests/CommerceCore/Unit/SdkEntryPointOwnershipTest.php",
+                "tests/CommerceCore/Unit/SupportTicketsCompatibilityTest.php"
+            ],
+            "offline_fixtures": [
+                "dev/tests/native-recovery-ui.js",
+                "dev/tests/native-entry-browser.py"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test native",
+                "unit": null
+            },
+            "docs": []
+        },
+        {
+            "id": "commercial-licensing",
+            "title": "Commercial licensing",
+            "summary": "The licensed distribution: the key store, the signer and the private build surface.",
+            "public": [],
+            "admin": [],
+            "api": [],
+            "backend": [
+                "includes/backend/src/Licensing/Crypto.php",
+                "includes/backend/src/Licensing/Domain.php",
+                "includes/backend/src/Licensing/LicenseVerifier.php"
+            ],
+            "views": [],
+            "unit_suites": [],
+            "related_unit_suites": [],
+            "offline_fixtures": [
+                "dev/tests/commercial-licensing.php",
+                "dev/tests/commercial-ranking-encoding.php"
+            ],
+            "commands": {
+                "test": "C:\\xampp\\php\\php.exe dev\\fast.php test commercial",
+                "unit": null
+            },
+            "docs": []
+        }
+    ],
+    "workspace_touched_at": "2026-11-21T13:22:14+00:00"
+}

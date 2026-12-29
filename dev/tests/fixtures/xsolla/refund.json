@@ -1,0 +1,37 @@
+{
+  "notification_type": "refund",
+  "settings": {
+    "project_id": 18404,
+    "merchant_id": 2340
+  },
+  "purchase": {
+    "total": {
+      "currency": "USD",
+      "amount": 10
+    }
+  },
+  "transaction": {
+    "id": 200001,
+    "external_id": "fixture-order-0001",
+    "dry_run": 1
+  },
+  "payment_details": {
+    "payment": {
+      "currency": "USD",
+      "amount": 10
+    }
+  },
+  "user": {
+    "id": "fixtureuser",
+    "country": "US"
+  },
+  "custom_parameters": {
+    "local_order_id": "fixture-order-0001"
+  },
+  "refund_details": {
+    "code": 9,
+    "reason": "Cancellation by the user request",
+    "author": "API"
+  }
+}
+

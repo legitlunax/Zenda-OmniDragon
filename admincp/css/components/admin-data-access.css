@@ -1,0 +1,29 @@
+/* Native disclosure: keyboard accessible and useful without JavaScript. */
+.od-admin .admin-data-access { margin: 0 0 22px; border: 1px solid var(--od-line); border-radius: 12px; background: var(--od-panel); color: var(--od-text); overflow: hidden; }
+.od-admin .admin-data-access > summary { display: flex; align-items: center; gap: 14px; padding: 15px 20px; cursor: pointer; list-style: none; }
+.od-admin .admin-data-access > summary::-webkit-details-marker { display: none; }
+.od-admin .admin-data-access summary:focus-visible { outline: 2px solid var(--od-cyan); outline-offset: -3px; }
+.od-admin .ada-mark { display: grid; place-items: center; width: 30px; height: 30px; flex-shrink: 0; border: 1px solid var(--od-line); border-radius: 9px; color: var(--od-cyan); font-weight: 700; }
+.od-admin .ada-summary { display: grid; gap: 3px; flex: 1; }
+.od-admin .ada-summary strong { font-size: 14px; }
+.od-admin .ada-summary > span,.od-admin .ada-expand { color: var(--od-muted); font-size: 12px; }
+.od-admin .ada-expand::after { content: ' +'; color: var(--od-cyan); }
+.od-admin .admin-data-access[open] .ada-expand::after { content: ' −'; }
+.od-admin .ada-badge { display: inline-block; padding: 4px 9px; border: 1px solid var(--od-line); border-radius: 6px; background: var(--od-raised); color: var(--od-cyan); font-size: 11px; font-weight: 600; line-height: 1.5; }
+.od-admin .ada-body { padding: 0 20px 20px; border-top: 1px solid var(--od-line); font-size: 13px; line-height: 1.7; }
+.od-admin .ada-intro { padding-top: 16px; color: var(--od-muted); }
+.od-admin .ada-file { margin-top: 16px; padding: 18px; background: var(--od-bg); border: 1px solid var(--od-line); border-radius: 9px; }
+.od-admin .ada-file h2 { margin: 0 0 5px; color: var(--od-text); font-size: 16px; }
+.od-admin .admin-data-access code { color: var(--od-muted); font-size: 11px; overflow-wrap: anywhere; }
+.od-admin .ada-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+.od-admin .ada-explanations { padding-left: 18px; }
+.od-admin .ada-explanations li { margin-bottom: 7px; }
+.od-admin .ada-evidence { border-top: 1px solid var(--od-line); padding-top: 9px; }
+.od-admin .ada-evidence summary { cursor: pointer; color: var(--od-cyan); }
+.od-admin .ada-evidence li > span { color: var(--od-muted); margin-right: 8px; }
+.od-admin .ada-related { margin-top: 14px; margin-bottom: 4px; }
+.od-admin .ada-hash { margin: 12px 0 0; font-size: 10px; color: var(--od-muted); }
+.od-admin .ada-note { margin-top: 16px; padding: 12px 15px; border-left: 2px solid var(--od-cyan); background: var(--od-raised); color: var(--od-muted); }
+.od-admin .ada-note p { margin-bottom: 0; }
+@media (max-width: 600px) { .od-admin .admin-data-access > summary { flex-wrap: wrap; padding: 12px; gap: 9px; } .od-admin .ada-body { padding: 0 12px 12px; } .od-admin .ada-file { padding: 12px; } }
+@media print { .od-admin .admin-data-access { break-inside: avoid; } }

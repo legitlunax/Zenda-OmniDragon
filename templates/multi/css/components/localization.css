@@ -1,0 +1,4 @@
+html[lang="zh-Hans"] body,html[lang="zh-Hans"] button,html[lang="zh-Hans"] input,html[lang="zh-Hans"] textarea{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+html[lang="ja"] body,html[lang="ja"] button,html[lang="ja"] input,html[lang="ja"] textarea{font-family:"Yu Gothic","Meiryo",sans-serif}
+html[lang="hi"] body,html[lang="hi"] button,html[lang="hi"] input,html[lang="hi"] textarea{font-family:"Nirmala UI","Mangal",sans-serif}
+html[lang="hi"] h1,html[lang="hi"] h2,html[lang="hi"] h3{letter-spacing:normal;line-height:1.65}

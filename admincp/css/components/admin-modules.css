@@ -1,0 +1,31 @@
+.module-settings-hero{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:8px 0 22px;padding:27px 30px;border:1px solid #8296b2;border-radius:12px;background:linear-gradient(120deg,#1b3048,#15263a);color:#fff}
+.module-settings-eyebrow,.module-settings-section-label{display:block;color:#8fc9ff;font-size:9px;font-weight:800;letter-spacing:1.5px}
+.module-settings-eyebrow i,.module-settings-section-label i{margin-right:6px}
+.admincp-compact .module-settings-hero h1{margin:8px 0 6px;color:#fff;font-size:29px;font-weight:700;letter-spacing:-.8px}
+.module-settings-hero p{max-width:620px;margin:0;color:#c8d8e8;font-size:12px;line-height:1.7}
+.module-settings-hero-icon{display:grid;place-items:center;width:58px;height:58px;border:1px solid #587aa5;border-radius:14px;background:#213d58;color:#8fc9ff;font-size:25px}
+.module-settings-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:18px}
+.module-settings-stats>div{position:relative;padding:17px 20px;border:1px solid #8296b2;border-radius:9px;background:var(--admin-surface)}
+.module-settings-stats span{display:block;color:#fff;font-size:10px}
+.module-settings-stats strong{display:block;margin-top:7px;color:#fff;font-size:23px;line-height:1.2}
+.module-settings-stats i{position:absolute;top:18px;right:20px;color:#8fc9ff;font-size:18px}
+.module-settings-picker{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:22px;padding:20px 22px;border:1px solid #8296b2;border-radius:10px;background:var(--admin-surface)}
+.module-settings-picker-copy{flex:1;min-width:230px}.module-settings-picker-copy h2,.module-settings-tools h2{margin:7px 0 4px;color:#fff;font-size:17px;font-weight:700}
+.module-settings-picker-copy p,.module-settings-tools p{margin:0;color:#c8d8e8;font-size:11px;line-height:1.6}
+.module-settings-picker form{display:flex;align-items:flex-end;gap:10px;min-width:420px}.module-settings-picker-controls{display:flex;align-items:flex-end;gap:10px;width:100%}
+.module-settings-picker .admin-config-field{flex:1;margin:0}.module-settings-picker .admin-config-field>label{display:block;margin-bottom:6px;color:#fff;font-size:10px}
+.module-settings-picker .setting-description{display:none}.module-settings-picker .form-control,.module-settings-picker .form-select{min-height:37px}
+.module-settings-open{height:37px;white-space:nowrap}.module-settings-open i{margin-right:5px}
+.module-settings-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:26px}
+.module-settings-card{display:flex;align-items:center;gap:12px;min-width:0;padding:16px;border:1px solid #8296b2;border-radius:9px;background:var(--admin-surface);color:#fff;text-decoration:none;transition:transform .15s,border-color .15s,background .15s}
+.module-settings-card:hover{transform:translateY(-2px);border-color:#8fc9ff;background:#203850;color:#fff;text-decoration:none}.module-settings-card:focus-visible{outline:2px solid #8fc9ff;outline-offset:2px}
+.module-settings-card-icon{display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border-radius:9px;background:#203850;color:#8fc9ff;font-size:15px}
+.module-settings-card-icon .admin-category-icon{width:auto;min-width:0;font-size:15px}
+.module-settings-card-body{display:block;min-width:0;flex:1}.module-settings-card-kicker{display:flex;align-items:center;justify-content:space-between;gap:7px;color:#8fa8c0;font-size:8px;font-weight:700;letter-spacing:.8px}
+.module-settings-card-body>strong{display:block;margin-top:5px;color:#fff;font-size:13px;overflow-wrap:anywhere}.module-settings-card-body>small{display:block;margin-top:4px;color:#c8d8e8;font-size:10px;line-height:1.5;overflow-wrap:anywhere}
+.module-settings-status{padding:3px 6px;border-radius:4px;font-size:8px;font-weight:700;letter-spacing:0;text-transform:none;white-space:nowrap}.module-settings-status i{margin-right:3px}.module-settings-status.is-enabled{background:#176b46;color:#d8ffe9}.module-settings-status.is-disabled{background:#5b3944;color:#ffdbe3}.module-settings-status.is-configured{background:#304867;color:#c8ddf0}
+.module-settings-card-arrow{flex:0 0 auto;color:#7fa4c8;font-size:11px}.module-settings-tools{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:4px 0 26px;padding:20px 22px;border:1px solid #8296b2;border-radius:10px;background:var(--admin-inset)}
+.module-settings-tool-list{display:grid;grid-template-columns:repeat(2,minmax(190px,1fr));gap:8px;min-width:470px}.module-settings-tool-list a{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid #8296b2;border-radius:7px;color:#fff;text-decoration:none}.module-settings-tool-list a:hover{border-color:#8fc9ff;background:var(--admin-surface);color:#fff}.module-settings-tool-list a>i:first-child{width:18px;text-align:center;color:#8fc9ff}.module-settings-tool-list span{flex:1;min-width:0}.module-settings-tool-list strong,.module-settings-tool-list small{display:block}.module-settings-tool-list strong{font-size:11px}.module-settings-tool-list small{margin-top:3px;color:#c8d8e8;font-size:9px;line-height:1.4}.module-settings-tool-list a>i:last-child{font-size:9px;color:#7fa4c8}
+.module-settings-selected{margin-top:10px;padding-top:22px;border-top:1px solid #8296b2}.module-settings-selected-heading{margin-bottom:18px}.admincp-compact .module-settings-selected-heading h2{margin:7px 0 0;color:#fff;font-size:21px;font-weight:700}
+@media(max-width:1000px){.module-settings-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.module-settings-picker,.module-settings-tools{align-items:stretch;flex-direction:column}.module-settings-picker form,.module-settings-tool-list{min-width:0;width:100%}}
+@media(max-width:600px){.module-settings-hero{padding:21px}.module-settings-hero-icon{display:none}.module-settings-stats{gap:8px}.module-settings-stats>div{padding:13px 12px}.module-settings-stats i{right:12px}.module-settings-grid{grid-template-columns:minmax(0,1fr)}.module-settings-picker{padding:16px}.module-settings-picker form,.module-settings-picker-controls{align-items:stretch;flex-direction:column}.module-settings-open{width:100%}.module-settings-tools{padding:16px}.module-settings-tool-list{grid-template-columns:minmax(0,1fr)}}

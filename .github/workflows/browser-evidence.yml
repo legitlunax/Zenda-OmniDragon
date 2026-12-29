@@ -1,0 +1,62 @@
+# The bounded browser suite.
+#
+# It runs the platform's own source, rendered offline, in a real browser. It
+# never reaches an installed site, a provider or a payment endpoint, so the job
+# needs no secret and no deployment: it needs the platform and a browser.
+name: browser-evidence
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: browser-evidence-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  bounded-browser-suite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      # The suite serves a page rendered from the platform source; it never
+      # contacts the installed site.
+      OMNIDRAGON_PHP: php
+    steps:
+      - name: Check out the platform
+        uses: actions/checkout@v4
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          coverage: none
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install the browser runner
+        run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Run the bounded browser suite
+        run: npx playwright test --reporter=list,html
+
+      - name: Keep the sanitized report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-evidence-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7
+          if-no-files-found: ignore

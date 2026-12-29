@@ -1,0 +1,9 @@
+Options -Indexes
+RewriteEngine On
+# Administration controllers are included only through the authenticated front controller.
+RewriteRule ^(?:inc|modules)(?:/|$) - [F,L,NC]
+RewriteRule ^(?!index\.php$|styles\.php$|(?:css|js|img|fonts)/index\.php$).*\.(?:php[0-9]?|phtml|phar)$ - [F,L,NC]
+# Keep compatibility URLs used by bundled admin assets local to AdminCP.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^((?:css|img|fonts|assets)/.+)$ styles.php?asset=$1 [B,QSA,L]

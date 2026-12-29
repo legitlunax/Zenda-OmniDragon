@@ -1,0 +1,16 @@
+/* Template-owned styles extracted from usercp-marketpj. */
+
+.mu-usercp-marketpj-style-001:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:var(--mu-color); }
+.mu-usercp-marketpj-style-002:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { padding:10px; }
+.mu-usercp-marketpj-style-003:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { width:100%; height:100%; }
+.mu-usercp-marketpj-style-004:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { margin-bottom:15px; }
+.mu-usercp-marketpj-style-005:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { width:var(--mu-width); min-width:40%; max-width:100%; }
+.mu-usercp-marketpj-style-006:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { height:20px; font-family:'Dosis', sans-serif; font-size:15px !important; }
+.mu-usercp-marketpj-style-007:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { width:var(--mu-width); }
+.mu-usercp-marketpj-style-008:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { width:var(--mu-width); min-width:40%; }
+.mu-usercp-marketpj-style-009:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { background-color:var(--mu-background-color); }
+.mu-usercp-marketpj-style-010:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:green; font-weight:600; }
+.mu-usercp-marketpj-style-011:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:red; font-weight:600; }
+.mu-usercp-marketpj-style-012:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { border-color:var(--mu-border-color); background-color:var(--mu-background-color); }
+.mu-usercp-marketpj-style-013:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:var(--mu-color); border-left:unset; }
+.mu-usercp-marketpj-style-014:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:var(--mu-color); border-right:unset; }

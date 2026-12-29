@@ -1,0 +1,12 @@
+{
+    "logo.png": {
+        "webp": "logo.webp",
+        "original_bytes": 1834134,
+        "optimized_bytes": 292408
+    },
+    "zenda-guilds-hero.png": {
+        "webp": "zenda-guilds-hero.webp",
+        "original_bytes": 2617971,
+        "optimized_bytes": 245880
+    }
+}

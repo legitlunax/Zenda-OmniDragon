@@ -1,0 +1,79 @@
+/* OmniDragon host skin. UI Kit spacing/radii/focus primitives, Audit brand palette.
+   No demo runtime, global :root tokens, replacement handlers or rarity overrides. */
+body.admincp-compact.od-admin {
+    color-scheme: dark;
+    --od-bg: #0b0f17;
+    --od-panel: #111722;
+    --od-raised: #182130;
+    --od-line: #253041;
+    --od-text: #edf2fa;
+    --od-muted: #9caabe;
+    --od-cyan: #00f0ff;
+    --od-crimson: #ff3366;
+    --admin-page: var(--od-bg);
+    --admin-surface: var(--od-panel);
+    --admin-inset: var(--od-raised);
+    --admin-input: var(--od-bg);
+    --game-border: var(--od-line);
+    --overview-border: var(--od-line);
+    --overview-muted: var(--od-muted);
+    background: var(--od-bg);
+    color: var(--od-text);
+    font-family: 'Lexend', Inter, 'Segoe UI', system-ui, sans-serif;
+}
+.od-admin #main-wrapper,.od-admin .page-wrapper { background: var(--od-bg); }
+.od-admin .page-wrapper { min-height: 100vh; }
+.od-admin .container-fluid { max-width: 1800px; padding: 28px clamp(16px,3vw,42px); }
+.od-admin .admin-shell-header { background: linear-gradient(120deg,#111722,#0d121c); border-bottom: 1px solid var(--od-line); box-shadow: 0 10px 28px #0003; }
+.od-admin .admin-shell-topline { padding: 20px clamp(16px,3vw,42px); gap: 20px; }
+.od-admin .admin-shell-brand { display: flex; align-items: center; gap: 12px; color: var(--od-text); }
+.od-admin .admin-shell-brand img { flex-shrink: 0; filter: drop-shadow(0 0 10px #ff336633); }
+.od-admin .admin-shell-brand b { letter-spacing: .04em; }
+.od-admin .od-admin-brand-detail { color: var(--od-muted); font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; }
+.od-admin .admin-shell-role { background: #00f0ff0d; color: var(--od-cyan); border: 1px solid #00f0ff33; border-radius: 7px; }
+.od-admin .admin-shell-account { gap: 16px; flex-wrap: wrap; }
+.od-admin .admin-shell-account a { color: var(--od-muted); }
+.od-admin .admin-config-lock button { background: var(--od-panel); color: var(--od-text); border: 1px solid var(--od-line); border-radius: 7px; min-height: 40px; }
+.od-admin .admin-shell-nav { padding: 8px clamp(16px,3vw,42px); background: #0b0f1780; gap: 6px; }
+.od-admin .admin-shell-nav .admin-nav-link { color: var(--od-muted); border: 1px solid transparent; border-radius: 7px; padding: 11px 14px; }
+.od-admin .admin-shell-nav .admin-nav-link:hover { color: var(--od-text); background: var(--od-raised); }
+.od-admin .admin-shell-nav .admin-nav-link.is-active { background: #ff336612; color: var(--od-text); border-color: #ff336644; box-shadow: inset 0 -2px var(--od-crimson); }
+.od-admin .admin-backend-tabs { background: var(--od-panel); border-color: var(--od-line); padding: 12px clamp(16px,3vw,42px); gap: 8px; }
+.od-admin .admin-backend-tabs a { color: var(--od-muted); border-color: var(--od-line); border-radius: 7px; }
+.od-admin .admin-backend-tabs a[aria-current] { color: var(--od-cyan); background: #00f0ff0a; border-color: #00f0ff33; }
+.od-admin .admin-backend-tabs-label { color: var(--od-muted); }
+.od-admin .card,.od-admin .admin-backend-card,.od-admin .overview-metric { background: var(--od-panel); color: var(--od-text); border: 1px solid var(--od-line); border-radius: 12px; box-shadow: 0 12px 32px #0002; }
+.od-admin .card-header,.od-admin .card-footer { background: #ffffff02; border-color: var(--od-line); }
+.od-admin .form-control,.od-admin .form-select,.od-admin select.form-control { background-color: var(--od-bg); color: var(--od-text); border-color: var(--od-line); border-radius: 7px; }
+.od-admin .form-control::placeholder { color: var(--od-muted); opacity: 1; }
+.od-admin .form-control:focus,.od-admin .form-select:focus { border-color: var(--od-cyan); box-shadow: 0 0 0 3px #00f0ff15; }
+.od-admin .btn-primary { background: var(--od-crimson); border-color: var(--od-crimson); color: #fff; }
+.od-admin .btn-primary:hover { background: #d91e4d; border-color: #d91e4d; }
+.od-admin .btn-info,.od-admin .btn-outline-info { color: var(--od-cyan); background: #00f0ff0a; border-color: #00f0ff44; }
+.od-admin .table { --bs-table-bg: var(--od-panel); --bs-table-color: var(--od-text); --bs-table-striped-bg: #151d2a; --bs-table-striped-color: var(--od-text); --bs-table-hover-bg: #1b2636; --bs-table-hover-color: var(--od-text); color: var(--od-text); border-color: var(--od-line); }
+.od-admin .table-striped tbody tr:nth-of-type(odd) { background-color: #151d2a; }
+.od-admin .table-hover tbody tr:hover { background-color: #1b2636; }
+.od-admin :focus-visible { outline: 2px solid var(--od-cyan); outline-offset: 4px; }
+.od-admin [hidden] { display: none!important; }
+.od-admin-skip { position: absolute; top: -100px; left: 20px; z-index: 200; background: #111722; color: #00f0ff; padding: 12px 18px; border: 1px solid #00f0ff; border-radius: 7px; }
+.od-admin-skip:focus { top: 12px; }
+.od-admin .od-admin-directory { border-top: 1px solid var(--od-line); padding: 0 clamp(16px,3vw,42px); }
+.od-admin-directory>summary { padding: 14px 0; cursor: pointer; color: var(--od-text); }
+.od-admin-directory>summary small { margin-left: 16px; font: 10px Consolas,monospace; color: var(--od-muted); letter-spacing: .1em; }
+.od-admin-directory-body { padding: 8px 0 24px; }
+.od-admin-directory-body>label { font-size: 12px; color: var(--od-text); }
+.od-admin .od-admin-directory-body>input { max-width: 480px; min-height: 44px; }
+.od-admin-directory-note { margin: 12px 0 20px; color: var(--od-muted); font-size: 12px; }
+.od-admin-directory-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px; }
+.od-admin-directory-grid>section { min-width: 0; padding: 20px; background: var(--od-panel); border: 1px solid var(--od-line); border-radius: 12px; }
+.od-admin .od-admin-directory-grid h2 { color: var(--od-text); font-size: 15px; margin: 0 0 12px; }
+.od-admin-directory-grid ul { list-style: none; padding: 0; margin: 0; }
+.od-admin-directory-grid a { display: block; padding: 7px 0; color: var(--od-muted); font-size: 12px; overflow-wrap: anywhere; }
+.od-admin-directory-grid a:hover { color: var(--od-cyan); }
+/* Compatibility landing uses the same shell; no alternate administration. */
+.od-admin .od-workspace-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
+.od-admin .od-workspace-card { padding: 20px; border: 1px solid var(--od-line); border-radius: 12px; background: var(--od-panel); }
+.od-admin .admin-backend-card { padding: 24px; margin-bottom: 24px; }
+@media(max-width:1000px) { .od-admin-directory-grid,.od-admin .od-workspace-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width:600px) { .od-admin .admin-shell-topline { flex-direction: column; align-items: flex-start; }.od-admin .admin-shell-account { gap: 10px; }.od-admin-directory-grid,.od-admin .od-workspace-grid { grid-template-columns: minmax(0,1fr); }.od-admin-directory>summary small { display: block; margin: 6px 0 0; }.od-admin .admin-shell-nav { flex-wrap: wrap; }.od-admin .admin-backend-tabs { flex-wrap: wrap; }.od-admin .container-fluid { padding: 20px 12px; } }
+@media(prefers-reduced-motion:reduce) { .od-admin .admin-shell-header * { animation: none!important; transition: none!important; scroll-behavior: auto!important; } }

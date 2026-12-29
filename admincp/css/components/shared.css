@@ -1,0 +1,20 @@
+/* Template-owned styles extracted from shared. */
+
+.mu-shared-style-001:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { text-align:center; border-bottom:1px solid #aa0000; padding:15px; background:var(--theme-color-000000ff,#000); color:#ff0000; font-size:12pt; }
+
+/* Serialized item tooltip and equipment styles. */
+.mu-item-style-1:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:var(--item-color-socket-opt); }
+.mu-item-style-2:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { background:var(--item-color-anc); }
+.mu-item-style-3:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:var(--item-color-anc-setopt); }
+.mu-item-style-4:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:var(--item-color-fenrir-gold); }
+.mu-item-style-5:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:var(--item-color-errtel1); }
+.mu-item-style-6:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:var(--item-color-errtel2); }
+.mu-item-style-7:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:var(--item-color-errtel3); }
+.mu-item-style-8:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:var(--item-color-errtel4); }
+.mu-item-style-9:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:var(--item-color-errtel5); }
+.mu-item-style-10:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:var(--item-color-errtel-title); }
+.mu-item-style-11:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:var(--item-color-errtel-opt); }
+.mu-item-style-15:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { background:var(--mu-image) no-repeat center center; }
+.mu-item-style-16:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { height:465px; background:var(--mu-image) no-repeat center top; }
+
+.mu-item-trigger{color:var(--mu-color);background-color:var(--mu-background-color,transparent);padding:2px;cursor:pointer}.mu-item-background{background-color:var(--mu-background-color,transparent)}.mu-item-text{color:var(--mu-color)}

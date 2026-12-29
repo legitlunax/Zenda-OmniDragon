@@ -1,0 +1,47 @@
+# Tooling artifacts (not part of the deployed site)
+.playwright-mcp/
+
+# Runtime state produced by the running site
+includes/cache/
+includes/logs/
+dev/logs/
+*.lock
+
+# Secrets: provisioned per environment, never committed
+.env
+.env.*
+!.env.example
+includes/config/private/
+includes/config/setup-backups/
+license/
+
+# Editor / OS / scratch noise
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.bak
+_dbg*.php
+
+# Source publication: private installation and excluded server distributions
+/MuUpdate97D/
+/ZendaUpdateS6/
+/dev/db/
+/dev/private/
+/dev/artifacts/
+/dev/workspace/
+/includes/config/setup-access.json
+!includes/config/private/
+includes/config/private/*
+!includes/config/private/.htaccess
+!includes/config/private/*.example.json
+
+# Browser evidence tooling: installed runner and its artifacts are never published
+/node_modules/
+/test-results/
+/playwright-report/
+/dev/tests/e2e/.report/
+
+# Python bytecode cache
+__pycache__/
+*.pyc

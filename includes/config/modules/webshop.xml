@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<settings>
+	<active>1</active>
+	<usercp_active>1</usercp_active>
+	<shop_title>Webshop</shop_title>
+	<shop_banner_text>Welcome to the Webshop! Customize your gear with genuine Season options and fast vault delivery.</shop_banner_text>
+	<items_per_page>24</items_per_page>
+	<enable_catalog>1</enable_catalog>
+	<enable_packages>1</enable_packages>
+	<enable_custom_maker>1</enable_custom_maker>
+	<delivery_vault_mode>smart_auto</delivery_vault_mode>
+	<require_offline>0</require_offline>
+	<disconnect_grace_seconds>60</disconnect_grace_seconds>
+	<max_orders_per_hour>20</max_orders_per_hour>
+	<idempotency_ttl_minutes>15</idempotency_ttl_minutes>
+	<global_discount_percent>0</global_discount_percent>
+	<discount_announcement></discount_announcement>
+	<highlight_featured>1</highlight_featured>
+	<maker_max_level>0</maker_max_level>
+	<maker_base_price>100</maker_base_price>
+	<maker_currency_code>WCOIN</maker_currency_code>
+	<maker_max_additional>28</maker_max_additional>
+	<maker_allow_skill>1</maker_allow_skill>
+	<maker_allow_luck>1</maker_allow_luck>
+	<maker_max_exc>2</maker_max_exc>
+	<maker_allow_ancient>0</maker_allow_ancient>
+	<maker_allow_harmony>0</maker_allow_harmony>
+	<maker_allow_option380>0</maker_allow_option380>
+	<maker_max_sockets>0</maker_max_sockets>
+	<maker_pricing_level>15</maker_pricing_level>
+	<maker_pricing_additional>20</maker_pricing_additional>
+	<maker_pricing_skill>50</maker_pricing_skill>
+	<maker_pricing_luck>75</maker_pricing_luck>
+	<maker_pricing_exc>100</maker_pricing_exc>
+	<maker_pricing_ancient_tier1>200</maker_pricing_ancient_tier1>
+	<maker_pricing_ancient_tier2>350</maker_pricing_ancient_tier2>
+	<maker_pricing_harmony>150</maker_pricing_harmony>
+	<maker_pricing_option380>180</maker_pricing_option380>
+	<maker_pricing_socket>120</maker_pricing_socket>
+</settings>

@@ -1,0 +1,91 @@
+[
+  {
+    "name": "The Webshop projection stops carrying the product constraint",
+    "file": "includes/commerce-core/Domain/Webshop/WebshopListings.php",
+    "search": [
+      "                p.class_mask, p.min_level, p.max_level, p.max_additional, p.min_exc_options, p.max_exc_options,",
+      "                p.allowed_exc_mask, p.allow_skill, p.allow_luck, p.allow_ancient, p.allow_harmony,"
+    ],
+    "replace": [
+      "                p.class_mask, p.max_additional, p.allow_skill, p.allow_luck, p.allow_ancient, p.allow_harmony,"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "The Webshop projection carries p.min_level"
+  },
+  {
+    "name": "The checkout stops enforcing the product item level window",
+    "file": "includes/commerce-core/Domain/Items/ItemCompatibilityValidator.php",
+    "search": [
+      "        if ($level < $minLevel || $level > $maxLevel) {",
+      "            $errors[] = 'Item level (+' . $level . ') must be between +' . $minLevel . ' and +' . $maxLevel . '.';",
+      "        }"
+    ],
+    "replace": [
+      "        if (false) {",
+      "            $errors[] = 'Item level (+' . $level . ') must be between +' . $minLevel . ' and +' . $maxLevel . '.';",
+      "        }"
+    ],
+    "test": "dev/tests/webshop-multiwarehouse.php",
+    "expect": "A checkout above the product item level window is refused inside the money path"
+  },
+  {
+    "name": "The checkout stops enforcing the minimum excellent count",
+    "file": "includes/commerce-core/Domain/Items/ItemCompatibilityValidator.php",
+    "search": [
+      "        if ($excCount < $minExc) {",
+      "            $errors[] = 'At least ' . $minExc . ' Excellent option(s) must be selected.';",
+      "        }"
+    ],
+    "replace": [
+      "        if (false) {",
+      "            $errors[] = 'At least ' . $minExc . ' Excellent option(s) must be selected.';",
+      "        }"
+    ],
+    "test": "dev/tests/webshop-multiwarehouse.php",
+    "expect": "A checkout that skips the required excellent options is refused inside the money path"
+  },
+  {
+    "name": "The checkout stops enforcing the allowed excellent mask",
+    "file": "includes/commerce-core/Domain/Items/ItemCompatibilityValidator.php",
+    "search": [
+      "        } elseif (($excMask & ~$allowedExcMask) !== 0) {",
+      "            $errors[] = 'One or more selected Excellent options are disallowed for this item.';",
+      "        }"
+    ],
+    "replace": [
+      "        } elseif (false) {",
+      "            $errors[] = 'One or more selected Excellent options are disallowed for this item.';",
+      "        }"
+    ],
+    "test": "dev/tests/webshop-multiwarehouse.php",
+    "expect": "A checkout that selects an excellent option the product forbids is refused inside the money path"
+  },
+  {
+    "name": "The shop page stops offering the product allowance",
+    "file": "includes/commerce-core/Domain/Webshop/WebshopCatalogService.php",
+    "search": [
+      "                'min_exc_options' => (int)($row['min_exc_options'] ?? 0),",
+      "                'max_exc_options' => $maxExc,",
+      "                'allowed_exc_mask' => $allowedExcMask,"
+    ],
+    "replace": [
+      "                'min_exc_options' => 0,",
+      "                'max_exc_options' => 6,",
+      "                'allowed_exc_mask' => 63,"
+    ],
+    "test": "dev/tests/webshop-multiwarehouse.php",
+    "expect": "The shop page offers the constrained product its own level window and its own excellent allowance"
+  },
+  {
+    "name": "The checkout stops picking allowed excellent options for a single click",
+    "file": "includes/commerce-core/Domain/Webshop/WebshopService.php",
+    "search": [
+      "                if ($orderType === 'SINGLE' && !isset($optionsInput['excellent']) && (int)($itemRow['min_exc_options'] ?? 0) > 0) {"
+    ],
+    "replace": [
+      "                if (false && $orderType === 'SINGLE' && !isset($optionsInput['excellent']) && (int)($itemRow['min_exc_options'] ?? 0) > 0) {"
+    ],
+    "test": "dev/tests/webshop-multiwarehouse.php",
+    "expect": "A single-click checkout of a constrained product is completed"
+  }
+]

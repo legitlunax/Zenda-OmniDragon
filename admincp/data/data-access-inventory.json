@@ -1,0 +1,4081 @@
+{
+    "version": 1,
+    "method": "Offline lexical inventory; not a transitive execution audit",
+    "files": {
+        "admincp/inc/actions.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "9c108063de6d1ab805fe268e217cb555a38e701cff2d20d1b4e0516fb676a496",
+            "related": []
+        },
+        "admincp/inc/asset-options.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "fec5387bf3fdf07524f5db0f21db6361311f262732d8befe13b4be2da28543f9",
+            "related": []
+        },
+        "admincp/inc/autodraft.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 7,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 10,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 13,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 13,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 20,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 25,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 31,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 31,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 32,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 36,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 45,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 46,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 49,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 49,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 49,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 52,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 52,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 73,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 77,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 77,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 84,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 85,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 85,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 87,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 87,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 119,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 123,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 123,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 138,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 138,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 151,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 152,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 152,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 172,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 173,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 197,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 200,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 200,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 215,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 221,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 229,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 235,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 236,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 236,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 249,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 253,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 259,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 260,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 260,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 267,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "41827d78fdff2808d4cd722f2b34a3a8bc7f33895664a9a6a8ecc74ea728963a",
+            "related": []
+        },
+        "admincp/inc/backend-api.php": {
+            "categories": [
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 33,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 34,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 34,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                }
+            ],
+            "sha256": "f207e40f54c77657b21da9e203b356fec1e8209f7d371107b83f67d9b69e80b6",
+            "related": []
+        },
+        "admincp/inc/character-market-settings.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "84363c2cdc871611f1b788b8e26c19e4a9bd024e282fd43a0311bcf8b96b5ff2",
+            "related": []
+        },
+        "admincp/inc/character-services-entry.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 10,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "fc8d5b3a6a0338649fdfc2fbbaaa82747368ccd3ff5ce467bff61c5265eb6f90",
+            "related": [
+                "admincp/inc/actions.php",
+                "admincp/inc/player-services.php"
+            ]
+        },
+        "admincp/inc/check.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "99787817e57d967a13cbf14684e10fa1a553085eb0500353a91a0e131dc75203",
+            "related": []
+        },
+        "admincp/inc/configuration.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "DirectSQL"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 34,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 34,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 170,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 170,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 170,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 172,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 172,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 185,
+                    "reason": "Database execution call: query_fetch() (receiver needs review)"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 185,
+                    "reason": "SQL-shaped string; execution/ownership requires caller review"
+                },
+                {
+                    "category": "Direct",
+                    "line": 216,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 222,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 223,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 232,
+                    "reason": "SQL-shaped string; execution/ownership requires caller review"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 234,
+                    "reason": "Database execution call: query_fetch() (receiver needs review)"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 332,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 332,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 339,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 339,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 340,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "1369566bb33433771f999502abd62202c5b38fb54c341a0115762f4b4ddb27a3",
+            "related": []
+        },
+        "admincp/inc/functions.php": {
+            "categories": [
+                "Direct",
+                "DirectSQL"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 23,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 63,
+                    "reason": "Database execution call: query_fetch_single() (receiver needs review)"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 63,
+                    "reason": "SQL-shaped string; execution/ownership requires caller review"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 101,
+                    "reason": "Database execution call: query_fetch() (receiver needs review)"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 101,
+                    "reason": "SQL-shaped string; execution/ownership requires caller review"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 115,
+                    "reason": "Database execution call: query() (receiver needs review)"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 115,
+                    "reason": "SQL-shaped string; execution/ownership requires caller review"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 132,
+                    "reason": "Database execution call: query() (receiver needs review)"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 142,
+                    "reason": "Database execution call: query() (receiver needs review)"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 142,
+                    "reason": "SQL-shaped string; execution/ownership requires caller review"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 151,
+                    "reason": "Database execution call: query_fetch() (receiver needs review)"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 151,
+                    "reason": "SQL-shaped string; execution/ownership requires caller review"
+                }
+            ],
+            "sha256": "867d3c822a8c6f71ced939f74abd77b343e2202dc5462954d59c4721b8282cfd",
+            "related": [
+                "admincp/inc/actions.php",
+                "admincp/inc/configuration.php"
+            ]
+        },
+        "admincp/inc/lottery.php": {
+            "categories": [
+                "Direct",
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 22,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 22,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "ac178571ed4baa61be77d96882dcdab58365aa28a4950071e508cf76eb7abcc7",
+            "related": []
+        },
+        "admincp/inc/menu-workspace.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 12,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "325e30acc37b50d9e014556302e0b2a2e1563ca166c06664975e84864a5441c4",
+            "related": [
+                "admincp/inc/configuration.php"
+            ]
+        },
+        "admincp/inc/module-config.php": {
+            "categories": [
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 80,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 80,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 109,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 109,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 141,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 141,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                }
+            ],
+            "sha256": "bd5ff580f6d02da5085be213638ca8c3547cdd9a0e5dfd50933b065ec406d39c",
+            "related": [
+                "admincp/inc/actions.php",
+                "admincp/inc/configuration.php"
+            ]
+        },
+        "admincp/inc/module-workspace.php": {
+            "categories": [
+                "Direct",
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 81,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 81,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 85,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 85,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 95,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 95,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 95,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 95,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 133,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 133,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "425602f76d9c2bded7f4dbd49fb921a585b1e130091911ae9a021e24c0b54177",
+            "related": [
+                "admincp/inc/configuration.php"
+            ]
+        },
+        "admincp/inc/navigation.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 65,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 104,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 160,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "8121e88f0a2dc25d99ccf16002557d8af8e8a2e568113e031598109fd8e8531a",
+            "related": [
+                "admincp/inc/workspace-directory.php"
+            ]
+        },
+        "admincp/inc/news-editor.php": {
+            "categories": [
+                "Direct",
+                "LegacySDK"
+            ],
+            "evidence": [
+                {
+                    "category": "LegacySDK",
+                    "line": 13,
+                    "reason": "Legacy class construction: News (may delegate inward)"
+                },
+                {
+                    "category": "Direct",
+                    "line": 13,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 32,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 40,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "f49c6d206492f74cfad60bd17cd928604301f8d92c73aa2728725e142de89060",
+            "related": []
+        },
+        "admincp/inc/news-library.php": {
+            "categories": [
+                "LegacySDK"
+            ],
+            "evidence": [
+                {
+                    "category": "LegacySDK",
+                    "line": 18,
+                    "reason": "Legacy class construction: News (may delegate inward)"
+                }
+            ],
+            "sha256": "d21efd470de2886097bbe4e1bdd54a13a5fda09db9d7adf6ae8b3659d1f5623b",
+            "related": []
+        },
+        "admincp/inc/news-ui.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 28,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "b01a78386adce0ae0057967fd38f3edf4c8c0e3f16974e120487b79abe26eda7",
+            "related": [
+                "admincp/inc/actions.php",
+                "admincp/inc/configuration.php",
+                "admincp/inc/news-editor.php",
+                "admincp/inc/news-library.php",
+                "admincp/modules/mconfig/news.php"
+            ]
+        },
+        "admincp/inc/omnidragon-editor.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 43,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 73,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 75,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 75,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                }
+            ],
+            "sha256": "6f4bbef4a5054d8f44b85603ea07cd6bfcd5faabfad485f25a5006ae58a45ab7",
+            "related": []
+        },
+        "admincp/inc/omnidragon.php": {
+            "categories": [
+                "Direct",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Omniversal SDK",
+                    "line": 10,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 34,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "79e944069d27e4dc6d2b8327cbfc79ea1001b64e0de2c2e78255d09389e7d43e",
+            "related": []
+        },
+        "admincp/inc/player-entry.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 9,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "dde87c6051342ac831d99daa48ce2b1ecc4ec7865786a5f8260792155e5e38f8",
+            "related": [
+                "admincp/inc/actions.php",
+                "admincp/inc/omnidragon-editor.php"
+            ]
+        },
+        "admincp/inc/player-services.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 8,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 10,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 14,
+                    "reason": "Configuration or filesystem call: loadConfig()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 15,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 15,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 17,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 17,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 39,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 39,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 70,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 70,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 72,
+                    "reason": "Configuration or filesystem call: rename()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 74,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 74,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 75,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 75,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 77,
+                    "reason": "Configuration or filesystem call: unlink()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 81,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 81,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "de53c568444f835c91576f7f299cdcaa2a9926076045017413eb3babbb0084f8",
+            "related": [
+                "admincp/inc/character-market-settings.php",
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/inc/public-site-settings.php": {
+            "categories": [
+                "Direct",
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 6,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 7,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 15,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 15,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "d1d851a9d67b3a986fb416eb5e87f713c5d064f273e75c6cd197b9bfdf15a0d9",
+            "related": []
+        },
+        "admincp/inc/ranking-hall-settings.php": {
+            "categories": [
+                "Direct",
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 8,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 8,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 17,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 17,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "83ef2b0a0b6316b47f0814b8c8dc14e413eb55a66a595610997e5afbedad45d0",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/inc/ranking-settings.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 27,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 33,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 34,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 34,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 65,
+                    "reason": "Configuration or filesystem call: file_put_contents()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 67,
+                    "reason": "Configuration or filesystem call: rename()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 70,
+                    "reason": "Configuration or filesystem call: unlink()"
+                }
+            ],
+            "sha256": "1eab038a17d9fd1132f8e0c672ff71b42234450ce4957e2a9d755d984505deb0",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/inc/scripts.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "a53a702c94a5747798eb0ad5cb9b0c500188d4a3352066f6b231975f134489aa",
+            "related": [
+                "admincp/inc/asset-options.php"
+            ]
+        },
+        "admincp/inc/security.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "LegacySDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 11,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 20,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "LegacySDK",
+                    "line": 24,
+                    "reason": "Legacy class construction: common (may delegate inward)"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 26,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 36,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                }
+            ],
+            "sha256": "d1d91481f95b2df610eaa2b1855f61abb912d459ed45407d0fae84db6b93809d",
+            "related": []
+        },
+        "admincp/inc/server-mode.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 8,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 14,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 23,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 26,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 39,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 47,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 53,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 62,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 68,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 69,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 72,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 81,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 87,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 90,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 93,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 98,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 397,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 410,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 430,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 482,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 499,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 502,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 502,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 630,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 645,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "6cac290b9b5ff44fa5d32c20d9df2f37cba68f18594ca2c4e931f8e8afd2f43e",
+            "related": []
+        },
+        "admincp/inc/skill-tree-settings.php": {
+            "categories": [
+                "Direct",
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 8,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 8,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 28,
+                    "reason": "Configuration or filesystem call: file_put_contents()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 31,
+                    "reason": "Configuration or filesystem call: rename()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 34,
+                    "reason": "Configuration or filesystem call: unlink()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 37,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 37,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 44,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 44,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 50,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 53,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 53,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "e44421dd82d1353bd493fdf66ad49d131b69f911d21a31542c5a620594b8086b",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/inc/stylesheets.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "9750d88a60d582ca563514f526d2fa75974335a7d4de1c419ff249575a01fb8a",
+            "related": [
+                "admincp/inc/asset-options.php"
+            ]
+        },
+        "admincp/inc/support-tickets-view.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "4a591b739ef1de8c593085114709a75fe48f852ada35ab447ace196cbfe8e258",
+            "related": []
+        },
+        "admincp/inc/unlock.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "195302175ab7c6064339be0e49369738365ed2bb25e38748d3c2d4c13231c6ae",
+            "related": []
+        },
+        "admincp/inc/vipshop-products.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "2e932cff189c825d9e5972e19a617256810ef06d61b83505430b230075c668cc",
+            "related": []
+        },
+        "admincp/inc/vipshop-workspace.php": {
+            "categories": [
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 10,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 169,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 203,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 231,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                }
+            ],
+            "sha256": "7340612d90ac025adaeba31d3e170e0f28f2becd1e47a5c954c78c38400f9bc5",
+            "related": [
+                "admincp/inc/vipshop.paymentwall.php",
+                "admincp/inc/vipshop.stripe.php",
+                "admincp/inc/vipshop.tebex.php",
+                "admincp/inc/vipshop.xsolla.php"
+            ]
+        },
+        "admincp/inc/vipshop.paymentwall.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "d9cd8f6eb6f8d0209dbf5500b75b251b2b9e38818a2561119550b2b46ca2c4ca",
+            "related": []
+        },
+        "admincp/inc/vipshop.stripe.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "92c0b0ac5e6cd7068e9d4af96caa17bb5f3c11b9ec5123ae18366155ce8fd21f",
+            "related": []
+        },
+        "admincp/inc/vipshop.tebex.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "4349670974a9af319c2a256e482164b649ea6961ed07dd89244feaafa9c9ccd1",
+            "related": []
+        },
+        "admincp/inc/vipshop.xsolla.php": {
+            "categories": [
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 10,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 15,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 20,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                }
+            ],
+            "sha256": "2f87c754dba8532ec8f1c7b8edb5fa5ebc07766327d2fcd76af7cf345a637896",
+            "related": []
+        },
+        "admincp/inc/workspace-directory.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 5,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "661a48464455b6376d1ba9c49341e25c7af022c0d36e9901e3a82002366396fd",
+            "related": []
+        },
+        "admincp/modules/accountservices.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 4,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "e49531dd6e9a94eabd879cbeaa78bad5a0344a276815b0ffb90d7e009284db91",
+            "related": [
+                "admincp/modules/modules_manager.php"
+            ]
+        },
+        "admincp/modules/addnews.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "658f595dea856773f434dea0480da4da243dd18839925cc44bac778d403753b5",
+            "related": [
+                "admincp/inc/news-ui.php"
+            ]
+        },
+        "admincp/modules/addnewstranslation.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "efebe8d8ee6f0421cbda0f2632755135cd2a72b47523328e3d96c1584a33c023",
+            "related": [
+                "admincp/inc/news-ui.php"
+            ]
+        },
+        "admincp/modules/admincp_access.php": {
+            "categories": [
+                "Direct",
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 5,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 5,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 11,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 11,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 15,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 15,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "ec9ca12236b97f3d003e5c7c5a8d19b12021b720b4a2186b0d8ffa20d3d4da0c",
+            "related": [
+                "admincp/inc/configuration.php"
+            ]
+        },
+        "admincp/modules/architecture_audit.php": {
+            "categories": [
+                "Hardcoded"
+            ],
+            "evidence": [
+                {
+                    "category": "Hardcoded",
+                    "line": 5,
+                    "reason": "Illustrative audit scores and planning content, not measured telemetry"
+                }
+            ],
+            "sha256": "c8e755aa95b696bd2a1925cd1c98839f8ae2990ffd85ed3a99d751069a3deb7f",
+            "related": []
+        },
+        "admincp/modules/backend.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 34,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 43,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 55,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 58,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 58,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 64,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 64,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 64,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 99,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 100,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 100,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 102,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 104,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 105,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 108,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 109,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 119,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 122,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 123,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 124,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 124,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 124,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 124,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 124,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 127,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 128,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 160,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 161,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 161,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 189,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 189,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 208,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 208,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 208,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 225,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 225,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 245,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 267,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 388,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 389,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 389,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 402,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 402,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 422,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 439,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 439,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 440,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 440,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 478,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 481,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 482,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 483,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 484,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 484,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 484,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 484,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 484,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 505,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 505,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                }
+            ],
+            "sha256": "7e5222b2273e86c00988db7d5a67b957ecd56f121ed120513c23269f24c7b54e",
+            "related": [
+                "admincp/inc/actions.php",
+                "admincp/inc/autodraft.php",
+                "admincp/inc/backend-api.php",
+                "admincp/inc/configuration.php",
+                "admincp/inc/omnidragon.php",
+                "admincp/inc/server-mode.php"
+            ]
+        },
+        "admincp/modules/backend_commerce.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "984bdb7351004006803eef9b9c98db1e283118da3b47feb67fc805713a2cf77e",
+            "related": [
+                "admincp/modules/commerce_core.php"
+            ]
+        },
+        "admincp/modules/battlepass.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "88b708ca4074749148d901b53f24cef0a68c2a3bd172d998e1c74f2744b80d4a",
+            "related": [
+                "admincp/inc/configuration.php"
+            ]
+        },
+        "admincp/modules/cachemanager.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "cb33082bd3f3528981d9d6dfecbaf9b14da36a3e67e03be48acd03b0930058cf",
+            "related": [
+                "admincp/inc/actions.php"
+            ]
+        },
+        "admincp/modules/character.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "2a6f44fa624fcfd368fe4426a96a900104bd1b0db1a2eb2eca9b2a7f253ca05b",
+            "related": [
+                "admincp/inc/character-services-entry.php"
+            ]
+        },
+        "admincp/modules/commerce_core.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 10,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 11,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 37,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 43,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 92,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 130,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                }
+            ],
+            "sha256": "35eadc5eefaae8a5b836da6839c3a001f5f70540e66ef22ee09d16a493d8b37e",
+            "related": [
+                "admincp/inc/configuration.php",
+                "admincp/inc/module-workspace.php",
+                "admincp/modules/commerce_core/catalog-preview.php",
+                "admincp/modules/commerce_core/workspace.php"
+            ]
+        },
+        "admincp/modules/commerce_core/battlepass.php": {
+            "categories": [
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 23,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                }
+            ],
+            "sha256": "729729054177027e2e50d3acf8b6a559491de446e11d4495c2525763a170892c",
+            "related": []
+        },
+        "admincp/modules/commerce_core/bulk.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "7d0ddaf2b7cc9c19478e263326558c7548d1dad3d190e5f0fe148d8256ad2c0d",
+            "related": []
+        },
+        "admincp/modules/commerce_core/catalog-preview.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "46847fe5b385567c68d322c7da68c1d4bd4c117d09fc190eb0db7638eaa9f7ab",
+            "related": []
+        },
+        "admincp/modules/commerce_core/catalog.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "7bbae12af0757eebd6302754d15b797bc4816bf54b3c1a442442bf6955834953",
+            "related": []
+        },
+        "admincp/modules/commerce_core/context.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 35,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 37,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 49,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 54,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                }
+            ],
+            "sha256": "575aee006aae66ad01bd50103adff57feb9a2b7374281c8a1fbd57f456ee7eda",
+            "related": []
+        },
+        "admincp/modules/commerce_core/currencies.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "27edbe0146d8422316693127a96ba6f2017563aba24c154a73a027994f443d54",
+            "related": []
+        },
+        "admincp/modules/commerce_core/feature.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "5a4782cd88a730cda63de3633c2b8225f97b8f8a59f050bffe6e9583c18f8f02",
+            "related": []
+        },
+        "admincp/modules/commerce_core/feature/launcher.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "e05091d803a4983bbcbdb86e8064646b376c238e74ef99ddb1218bdf0e4f7533",
+            "related": []
+        },
+        "admincp/modules/commerce_core/feature/products.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "fb8f99500d91a8fe95da4e3dedfc3f24d45b54f03654f823bcd578c46c4d1f1f",
+            "related": []
+        },
+        "admincp/modules/commerce_core/market.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "b1765d7ae5d6aeed1a3ce1b1a49f47983d3eb08409f0483bb37d9cc395a4d2fc",
+            "related": []
+        },
+        "admincp/modules/commerce_core/profiles.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "f08ecd07851644dab6e5e9518544fdbbcc0b6c8113990b1a3ea726a8d2d90a41",
+            "related": []
+        },
+        "admincp/modules/commerce_core/queue.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "cf075ea4177cfac956be9c399cadca332fe293c642477310b9ff8f0aef53791f",
+            "related": []
+        },
+        "admincp/modules/commerce_core/recipes.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "52d3e394929a4a346e323ad8185bc3e82967856fb05ad67bf38610dc2f9e3419",
+            "related": []
+        },
+        "admincp/modules/commerce_core/transactions.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "9fd5325b51732a11bdf58867d6c43f140854e4ae4440c92115b7463ac1f5f520",
+            "related": []
+        },
+        "admincp/modules/commerce_core/webshop.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "f4a3d16da7fe5f5c75f68b4de5874be4603f147170fb7dd12f31cfff82c7c262",
+            "related": []
+        },
+        "admincp/modules/commerce_core/workspace.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "f5d0b0c619c49b5fc0defb4f14786429c0ffcf6a244ea7a2c32556961f4bdc7f",
+            "related": [
+                "admincp/modules/commerce_core/bulk.php",
+                "admincp/modules/commerce_core/catalog.php",
+                "admincp/modules/commerce_core/currencies.php",
+                "admincp/modules/commerce_core/feature.php",
+                "admincp/modules/commerce_core/market.php",
+                "admincp/modules/commerce_core/queue.php",
+                "admincp/modules/commerce_core/recipes.php",
+                "admincp/modules/commerce_core/transactions.php"
+            ]
+        },
+        "admincp/modules/commerceconfig.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "16be7334057c1ffc1ee3e42713f90beddbc7fa7db7225e2cf32760e197f0002b",
+            "related": [
+                "admincp/inc/configuration.php"
+            ]
+        },
+        "admincp/modules/connection_settings.php": {
+            "categories": [
+                "Direct",
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 5,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 8,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 8,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 44,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 44,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 44,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 44,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 44,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                }
+            ],
+            "sha256": "859859785e25891e31f9f8afc57b778a469d67525c8215160d1ec7f252f661d8",
+            "related": [
+                "admincp/inc/configuration.php",
+                "admincp/modules/backend.php"
+            ]
+        },
+        "admincp/modules/control_center.php": {
+            "categories": [
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 4,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                }
+            ],
+            "sha256": "447bb1592629b533a4179632573e2fb5f8637ca29987038a6251f724612c7a04",
+            "related": []
+        },
+        "admincp/modules/creditsconfigs.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 3,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 6,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 6,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 13,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 13,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 38,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 38,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 48,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 48,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                }
+            ],
+            "sha256": "aa33057024e7f67488c1841b17071bf45cb2056c734e3b6e1b4953aa06a192c5",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/cronmanager.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "6adfaf0bd1af5e394f535fe94e318c1fc96c1853f3b1e9b248b731229acc4600",
+            "related": [
+                "admincp/inc/actions.php"
+            ]
+        },
+        "admincp/modules/discordlink.php": {
+            "categories": [
+                "Direct",
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 11,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 11,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 27,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 27,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 33,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 36,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 43,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                }
+            ],
+            "sha256": "b5a62232958e617f1db23466ff64291632af0beb03b85cc816ec37469d7c6fc1",
+            "related": [
+                "admincp/inc/actions.php",
+                "admincp/inc/configuration.php",
+                "admincp/inc/module-workspace.php"
+            ]
+        },
+        "admincp/modules/editnews.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "1611e9af59725520ab080cd4c7acd9f9651da962fbb492ec6c90f3873065f3b2",
+            "related": [
+                "admincp/inc/news-ui.php"
+            ]
+        },
+        "admincp/modules/editnewstranslation.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "9bdb75d4f5b88013aa95700ed118d76987129cce60d0bee549daf81813117f04",
+            "related": [
+                "admincp/inc/news-ui.php"
+            ]
+        },
+        "admincp/modules/emaildelivery.php": {
+            "categories": [
+                "Direct",
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 4,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 4,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "8dcfb9d10fc5cfc189d4fe4371c0deae544b5c30b6560dd98e9a5131a1619e4f",
+            "related": [
+                "admincp/inc/configuration.php",
+                "admincp/modules/mconfig/email.php"
+            ]
+        },
+        "admincp/modules/events.php": {
+            "categories": [
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 8,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 8,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                }
+            ],
+            "sha256": "1545ffdd435f5a7209bc64caf262f211ab03f74a560680d3cf51896d67d8fd24",
+            "related": [
+                "admincp/inc/module-config.php",
+                "admincp/inc/module-workspace.php"
+            ]
+        },
+        "admincp/modules/giftcodes.php": {
+            "categories": [
+                "Direct",
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 4,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 11,
+                    "reason": "Configuration or filesystem call: loadConfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 19,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 38,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 38,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "b92c086c6eba5b2054e63b4a718f691ba92e596977936a67fdceba77efb86396",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/grandreset.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "80a1557a9e0bf3c85a164b6ef25a6d3886fa052cf6f066724536ee408102a493",
+            "related": []
+        },
+        "admincp/modules/guilds.php": {
+            "categories": [
+                "Direct",
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 8,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 8,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 30,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 30,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "c453c260fa6a88714b5aea6ce0b697eb71299611998c7f3d623a7df5b29c1f6a",
+            "related": [
+                "admincp/inc/module-config.php",
+                "admincp/inc/module-workspace.php"
+            ]
+        },
+        "admincp/modules/home.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 12,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 17,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 17,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 21,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 25,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 28,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 28,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 99,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 99,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "dbe6288d041164cb2a45bf6012a67caad6c0d8f189923b317a72c3edf218e77a",
+            "related": []
+        },
+        "admincp/modules/lottery.php": {
+            "categories": [
+                "Direct",
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 6,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 13,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 44,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 44,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "7a2d801a531405bc1db89a5bd75d5850be3628725b527f1087ac14433f03ccf5",
+            "related": [
+                "admincp/inc/lottery.php",
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/managenews.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "3d7616bfb1f27c69d011aaa858022d88624b2dce60a6f80fc7118576af2afd25",
+            "related": [
+                "admincp/inc/news-ui.php"
+            ]
+        },
+        "admincp/modules/marketchar.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "e9c431d1fce79aa49fac5d7de5e3abe29b5ea3c7c88e6486bb4d6657797ad6b1",
+            "related": [
+                "admincp/inc/character-services-entry.php"
+            ]
+        },
+        "admincp/modules/mconfig/addstats.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 70,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 79,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 85,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 91,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 97,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 103,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 109,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 116,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 122,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                }
+            ],
+            "sha256": "0751beaf36abba39021cdcd5f13eccd708cb802fdb0af932e383d7eb3f0980fa",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/mconfig/buyzen.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 42,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 57,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 63,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 69,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 75,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                }
+            ],
+            "sha256": "03b96abcd65ea34d01bfa9814a6156ca125eb8e2d9186886baa2ef671d5d87c9",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/mconfig/castlesiege.php": {
+            "categories": [
+                "Direct",
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 9,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 17,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                }
+            ],
+            "sha256": "a6219cd7e8b6d406f8e4a5a48e3798856cde0c6912958b662494d083a26dd54b",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/mconfig/clearpk.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 53,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 62,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 68,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 74,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 80,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                }
+            ],
+            "sha256": "8ebd06abdfb6546d25b290e067a7151349b0b92879a0426dd4585006de80a4a5",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/mconfig/clearskilltree.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "bd0ba08d045d81d34cbb3fb52f84c8cc070d88c336fb367e2dd5e2dc91709c73",
+            "related": [
+                "admincp/modules/character.php"
+            ]
+        },
+        "admincp/modules/mconfig/contact.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 42,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 56,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 62,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                }
+            ],
+            "sha256": "d2ed09bbdd6d38ecbdf3d47fe04dc35de3143c18f2c5fbd3dd60d6147edfd6a5",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/mconfig/downloads.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 17,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 23,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 24,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 24,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 37,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 38,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 38,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 38,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 64,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 66,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 68,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 68,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 75,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 76,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                }
+            ],
+            "sha256": "b5efcd29f86c85f8b4f21786f25369fbcd5d9b08ac59eadad258115ad9c3acfe",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/mconfig/email.php": {
+            "categories": [
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 29,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 35,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 36,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 36,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 81,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 83,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 83,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                }
+            ],
+            "sha256": "b869ea63f5f9ebedaea47a0fa6cbf3472da1683a6ce67e4826b372838f394903",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/mconfig/forgotpassword.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 41,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 55,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                }
+            ],
+            "sha256": "423bda003bfb594d3e387bc65d473ae8014df9b940e8c33af0a166e56a281ed6",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/mconfig/halloffame.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "23a8c61e11f5220e873fcb0fd653bfd8b158127025ae1ff3db4541128353beba",
+            "related": [
+                "admincp/inc/ranking-hall-settings.php"
+            ]
+        },
+        "admincp/modules/mconfig/hallofhonor.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "094f71471d3f6fdb3a6b756d06da7e0d1ee81a4fd1a2f8a2b25db238e7e60e4c",
+            "related": [
+                "admincp/inc/ranking-hall-settings.php"
+            ]
+        },
+        "admincp/modules/mconfig/login.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 44,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 64,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 69,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 74,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 80,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                }
+            ],
+            "sha256": "a0fd8fc0417925aa0b5ab9683cafdaa6da53b92da63e1bdc09d8fb3afb9c1197",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/mconfig/myaccount.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 45,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 53,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 63,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 69,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 75,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 85,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 91,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 97,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                }
+            ],
+            "sha256": "ee3d6be62f2e03792886b9d4e02e908f2b131f4fcdcac07349aef3925f3aa2b0",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/mconfig/myemail.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 40,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                }
+            ],
+            "sha256": "fb7ae15132934ff520267e12d04ee56abfc369c3e55f28aaac72a0698a05a4e1",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/mconfig/mypassword.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 41,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 61,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                }
+            ],
+            "sha256": "bcb1f3d8d6fef389d1c9a01cc36b5f5ebeed09d1772b3bbb8e4a75420bbe8d46",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/mconfig/newrankings.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 3,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 5,
+                    "reason": "Configuration or filesystem call: loadConfig()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 6,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 17,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 17,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 21,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 23,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 25,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 25,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 28,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 34,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                }
+            ],
+            "sha256": "170df5c949d6b2b5788c8625c3139e5bcaafb7a942d29166c11856db51fb0ea6",
+            "related": [
+                "admincp/inc/ranking-settings.php"
+            ]
+        },
+        "admincp/modules/mconfig/news.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 20,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 32,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 37,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 38,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 38,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 48,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 48,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 48,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 59,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 60,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 60,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 61,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 61,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 61,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 63,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                }
+            ],
+            "sha256": "7734bd10491b414bd1f4ee07783e44c9301505479a7c786e1bb23fe53fbebe8f",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/mconfig/profiles.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 42,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                }
+            ],
+            "sha256": "2d78993f9bcdc08adc5befb4a9f891ed2800705c33755b00a11ec1348ae79dbb",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/mconfig/rankings.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "14ca7509616fd6ac3e9d992e2a051b2afaac820333a40dcecc61baf8d4c4b849",
+            "related": [
+                "admincp/modules/mconfig/newrankings.php"
+            ]
+        },
+        "admincp/modules/mconfig/register.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 46,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 54,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 60,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 66,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 72,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 79,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 85,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 91,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 97,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                }
+            ],
+            "sha256": "0419d73121bb6b45812a0aab82f099534c828080aecc1e3978b353d4e5af220d",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/mconfig/reset.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 108,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 119,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 125,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 131,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 137,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 143,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 153,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 159,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 165,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 171,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 181,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 187,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 193,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 199,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                }
+            ],
+            "sha256": "baaee17d4952ceade605849d537711c817c21720107a72c7bc8a82cfbf4847f3",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/mconfig/resetstats.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 53,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 62,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 68,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 74,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 80,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                }
+            ],
+            "sha256": "45aab374f98721474e59f88bfa1067ef86ac9adf6c418597b56241ea9660b9e3",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/mconfig/unstick.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 53,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 62,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 68,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 74,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 80,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                }
+            ],
+            "sha256": "e91a3ae6a68998236be83c8b8f2325c4173d3f45a54c61b607c3b43f3f281c76",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/mconfig/vote.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 24,
+                    "reason": "Configuration or filesystem call: loadModuleConfigs()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 29,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 30,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 31,
+                    "reason": "Configuration or filesystem call: mconfig()"
+                }
+            ],
+            "sha256": "9a657caede616e129d4cac712155f57b39d0bc22474e5c2d67da2a8fed868b21",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/modules_manager.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 4,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 8,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "87115f0cf518702a3524bce0fdbb5f140f7aedd307e938ba1812601f873ee84c",
+            "related": [
+                "admincp/inc/configuration.php",
+                "admincp/inc/module-workspace.php",
+                "admincp/modules/emaildelivery.php",
+                "admincp/modules/newssettings.php",
+                "admincp/modules/vipshop.php"
+            ]
+        },
+        "admincp/modules/navbar.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "b6e18f117dde3d2ad176713f34a1a2ab27da408940758fcd6b5a98c3dfec7912",
+            "related": [
+                "admincp/inc/menu-workspace.php"
+            ]
+        },
+        "admincp/modules/newrankings_manager.php": {
+            "categories": [
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 8,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 20,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 104,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                }
+            ],
+            "sha256": "1d806bde29d9ffe52af9276a63fb5c86727a5cec99de6f16eb3df410df7be9cf",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/newregistrations.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "DirectSQL"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 5,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 9,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 10,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 23,
+                    "reason": "Database execution call: query_fetch() (receiver needs review)"
+                }
+            ],
+            "sha256": "a823aa438da77c59697603b76211fe7f7ea3adb687fcb5c38cb7ef9ff016472c",
+            "related": [
+                "admincp/inc/configuration.php"
+            ]
+        },
+        "admincp/modules/newssettings.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "6621c4c6870b3f67b978b1a32c715223c20933df1220f3454255d1e60d55379c",
+            "related": [
+                "admincp/inc/news-ui.php"
+            ]
+        },
+        "admincp/modules/phrases.php": {
+            "categories": [
+                "Direct",
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 7,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 10,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                }
+            ],
+            "sha256": "73a544677a6244a6f46bc4078c3b4c8f2aa435e407f80befaf31b40b59b57561",
+            "related": [
+                "admincp/inc/configuration.php"
+            ]
+        },
+        "admincp/modules/playermarket.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "15998d52c4f6395e7ad720cc549fe163b21686f75b5227eeefde4304a1c8a321",
+            "related": [
+                "admincp/inc/configuration.php"
+            ]
+        },
+        "admincp/modules/players.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "7fbf566576044a7f663ca9e952ad244dff62c76d766271a9b80f32f0b42d41c0",
+            "related": [
+                "admincp/inc/player-entry.php"
+            ]
+        },
+        "admincp/modules/plugin_install.php": {
+            "categories": [
+                "Direct",
+                "LegacySDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 17,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "LegacySDK",
+                    "line": 26,
+                    "reason": "Legacy class construction: Plugins (may delegate inward)"
+                }
+            ],
+            "sha256": "6edd9e54067ea577604c27447e9243ffcb798b7fe76ba7a1eea087660a2e01e2",
+            "related": [
+                "admincp/inc/actions.php"
+            ]
+        },
+        "admincp/modules/plugins.php": {
+            "categories": [
+                "Direct",
+                "LegacySDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 17,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "LegacySDK",
+                    "line": 22,
+                    "reason": "Legacy class construction: Plugins (may delegate inward)"
+                }
+            ],
+            "sha256": "b3b7403122bbfaeed8cbc95e9092d54066d79f013a2168c6b1dda03471da82c5",
+            "related": [
+                "admincp/inc/actions.php"
+            ]
+        },
+        "admincp/modules/publiccontent.php": {
+            "categories": [
+                "Direct"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 4,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "ec61d32d3baf3d092679eb6bf5ad93ce1da8047b405232e706e654522ebab42e",
+            "related": [
+                "admincp/inc/configuration.php",
+                "admincp/inc/module-workspace.php",
+                "admincp/inc/public-site-settings.php"
+            ]
+        },
+        "admincp/modules/rankings_manager.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "2537b6668d39152b1764a6432dbd51132b65b7c56dd1e27f14de04e8ec48064d",
+            "related": [
+                "admincp/modules/newrankings_manager.php"
+            ]
+        },
+        "admincp/modules/socialshares.php": {
+            "categories": [
+                "Direct",
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 7,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 7,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 29,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 29,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 30,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 36,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                }
+            ],
+            "sha256": "f9c70d6fb7650ca2e83de1d3e0d431d6eca29e11901ffbd6f95faed79f5ed298",
+            "related": [
+                "admincp/inc/module-config.php",
+                "admincp/inc/module-workspace.php"
+            ]
+        },
+        "admincp/modules/supporttickets.php": {
+            "categories": [
+                "Direct",
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 6,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 16,
+                    "reason": "Configuration or filesystem call: loadConfig()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 31,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 31,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 40,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 80,
+                    "reason": "Configuration or filesystem call: loadConfig()"
+                }
+            ],
+            "sha256": "10c9832b94f3ef1c98d62eb620414fe64c369db7b98b503115c048d92aecb8c5",
+            "related": [
+                "admincp/inc/actions.php",
+                "admincp/inc/configuration.php",
+                "admincp/inc/support-tickets-view.php"
+            ]
+        },
+        "admincp/modules/topvotes.php": {
+            "categories": [
+                "Direct",
+                "DirectSQL"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 5,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 7,
+                    "reason": "SQL-shaped string; execution/ownership requires caller review"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 8,
+                    "reason": "Database execution call: query_fetch() (receiver needs review)"
+                }
+            ],
+            "sha256": "1d5c09042891f207ec20800f8680f10db9301c85f7615f5fe08c30013b820353",
+            "related": [
+                "admincp/inc/configuration.php"
+            ]
+        },
+        "admincp/modules/usercp.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "22affbf931cbfa03502ba667482b41e7472afc5a4b10e4a73211926b758df56c",
+            "related": [
+                "admincp/inc/menu-workspace.php"
+            ]
+        },
+        "admincp/modules/vipconfigs.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 4,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 5,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 5,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 20,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                }
+            ],
+            "sha256": "dddc357c90470f716a320bb18cf7ac8560c3f523e7fd45f86050f0685dc04421",
+            "related": [
+                "admincp/inc/module-config.php"
+            ]
+        },
+        "admincp/modules/vipshop.php": {
+            "categories": [
+                "Direct",
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 14,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 17,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 35,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 52,
+                    "reason": "Configuration or filesystem call: loadConfig()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 167,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 167,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 176,
+                    "reason": "Configuration or filesystem call: loadConfig()"
+                }
+            ],
+            "sha256": "98f36a59deb1eed5f8729c254f250eadc86438accb68ecf809564b4fd4bd249e",
+            "related": [
+                "admincp/inc/module-config.php",
+                "admincp/inc/vipshop-products.php",
+                "admincp/inc/vipshop-workspace.php"
+            ]
+        },
+        "admincp/modules/voteshop.php": {
+            "categories": [
+                "Direct",
+                "Direct service"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct",
+                    "line": 15,
+                    "reason": "Configuration or filesystem call: loadConfig()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 83,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 83,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 91,
+                    "reason": "Configuration or filesystem call: loadConfig()"
+                },
+                {
+                    "category": "Direct",
+                    "line": 199,
+                    "reason": "Configuration or filesystem call: loadConfig()"
+                }
+            ],
+            "sha256": "2fefe6bab57d3b6dd399b1d3f4d5cf2d6c2778051c19d5d1feda4e36ba6abe5d",
+            "related": [
+                "admincp/inc/module-config.php",
+                "admincp/inc/module-workspace.php"
+            ]
+        },
+        "admincp/modules/webshop.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "d500b4189eebd1acbf8b1f411ce868dd6eba92bd6f1e0c5cdc849291fe4288d3",
+            "related": [
+                "admincp/inc/configuration.php"
+            ]
+        },
+        "admincp/modules/website_branding.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "DirectSQL"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 10,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 10,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 11,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 11,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 13,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 13,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 22,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 22,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "DirectSQL",
+                    "line": 25,
+                    "reason": "Database execution call: prepare() (receiver needs review)"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 31,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 31,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 32,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 32,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 34,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                }
+            ],
+            "sha256": "fc4e844d344779791a662d588db4ebe3262658a7487ac522ab73981deafb9f20",
+            "related": []
+        },
+        "admincp/modules/website_settings.php": {
+            "categories": [
+                "Direct",
+                "Direct service",
+                "Omniversal SDK"
+            ],
+            "evidence": [
+                {
+                    "category": "Direct service",
+                    "line": 7,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 9,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 9,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 12,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 12,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 17,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 17,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 78,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 85,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 86,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Omniversal SDK",
+                    "line": 86,
+                    "reason": "Typed SDK entry point: omniversalSdk()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 91,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 91,
+                    "reason": "Configuration or filesystem call: config()"
+                },
+                {
+                    "category": "Direct service",
+                    "line": 93,
+                    "reason": "Host backend() composition; not proof of SDK ownership"
+                },
+                {
+                    "category": "Direct",
+                    "line": 93,
+                    "reason": "Configuration or filesystem call: config()"
+                }
+            ],
+            "sha256": "8f29160d758655058d7a83fea5941e17706dcbe6ffde3ab594ae98fe8ec536d0",
+            "related": [
+                "admincp/inc/configuration.php",
+                "admincp/modules/website_branding.php"
+            ]
+        },
+        "admincp/modules/workshop.php": {
+            "categories": [
+                "NoSDK detected"
+            ],
+            "evidence": [],
+            "sha256": "90819e24bfceec4bde40291e0607931961dcd0ac6a32a0019ea97fc7dbef1f7c",
+            "related": [
+                "admincp/inc/configuration.php"
+            ]
+        }
+    }
+}

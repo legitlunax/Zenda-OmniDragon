@@ -1,0 +1,155 @@
+[
+  {
+    "name": "GlobalItemCatalog::productInput bounds the level constraint at +15",
+    "file": "includes/commerce-core/Domain/Catalog/GlobalItemCatalog.php",
+    "search": [
+      "            'min_level' => self::bounded($data['min_level'] ?? null, 0, 'minimum item level', 0, 15),",
+      "            'max_level' => self::bounded($data['max_level'] ?? null, 15, 'maximum item level', 0, 15),"
+    ],
+    "replace": [
+      "            'min_level' => self::small($data['min_level'] ?? 0, 'minimum level'),",
+      "            'max_level' => self::small($data['max_level'] ?? 255, 'maximum level'),"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "An item level bound above +15 is refused"
+  },
+  {
+    "name": "GlobalItemCatalog::productInput refuses an inverted level constraint",
+    "file": "includes/commerce-core/Domain/Catalog/GlobalItemCatalog.php",
+    "search": [
+      "        if ($values['min_level'] > $values['max_level']) {",
+      "            throw new \\DomainException('The minimum item level cannot be above the maximum item level.');",
+      "        }"
+    ],
+    "replace": [],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "A minimum item level above the maximum is refused"
+  },
+  {
+    "name": "GlobalItemCatalog::productInput stores the excellent options constraint",
+    "file": "includes/commerce-core/Domain/Catalog/GlobalItemCatalog.php",
+    "search": [
+      "            'min_exc_options' => self::bounded($data['min_exc_options'] ?? null, 0, 'minimum excellent options', 0, 6),",
+      "            'max_exc_options' => self::bounded($data['max_exc_options'] ?? null, 6, 'maximum excellent options', 0, 6),",
+      "            'allowed_exc_mask' => is_array($data['allowed_exc_bits'] ?? null)",
+      "                ? self::excMask($data['allowed_exc_bits'])",
+      "                : self::bounded($data['allowed_exc_mask'] ?? null, 63, 'allowed excellent options', 0, 63),"
+    ],
+    "replace": [
+      "            'min_exc_options' => 0,",
+      "            'max_exc_options' => 6,",
+      "            'allowed_exc_mask' => 63,"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "A product keeps the excellent options constraint"
+  },
+  {
+    "name": "GlobalItemCatalog::productInput refuses more excellent options than the format carries",
+    "file": "includes/commerce-core/Domain/Catalog/GlobalItemCatalog.php",
+    "search": [
+      "        if ($values['min_exc_options'] > $values['max_exc_options']) {",
+      "            throw new \\DomainException('The minimum excellent options cannot be above the maximum excellent options.');",
+      "        }"
+    ],
+    "replace": [],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "A minimum excellent count above the maximum is refused"
+  },
+  {
+    "name": "GlobalItemCatalog::excMask assembles the allowed excellent options",
+    "file": "includes/commerce-core/Domain/Catalog/GlobalItemCatalog.php",
+    "search": [
+      "            'allowed_exc_mask' => is_array($data['allowed_exc_bits'] ?? null)",
+      "                ? self::excMask($data['allowed_exc_bits'])",
+      "                : self::bounded($data['allowed_exc_mask'] ?? null, 63, 'allowed excellent options', 0, 63),"
+    ],
+    "replace": [
+      "            'allowed_exc_mask' => self::bounded($data['allowed_exc_mask'] ?? null, 63, 'allowed excellent options', 0, 63),"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "The form assembles the allowed excellent options into the mask"
+  },
+  {
+    "name": "GlobalItemCatalog::ready refuses a catalogue without the constraint columns",
+    "file": "includes/commerce-core/Domain/Catalog/GlobalItemCatalog.php",
+    "search": [
+      "        if (!$this->constraintsReady()) {",
+      "            throw new \\DomainException(",
+      "                'The global item catalog is missing the excellent options constraint. '",
+      "                . 'Apply the Commerce Core migration 005 before using the catalogue.'",
+      "            );",
+      "        }"
+    ],
+    "replace": [],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "A catalogue without the excellent options columns refuses to work"
+  },
+  {
+    "name": "GlobalCatalogWorkspace::productInput hands the chosen excellent options to the catalogue",
+    "file": "includes/commerce-core/Admin/GlobalCatalogWorkspace.php",
+    "search": [
+      "        if (array_key_exists('allowed_exc_bits', $input)) {",
+      "            $values['allowed_exc_bits'] = is_array($input['allowed_exc_bits']) ? $input['allowed_exc_bits'] : [];",
+      "        }"
+    ],
+    "replace": [],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "The form assembles the allowed excellent options into the mask"
+  },
+  {
+    "name": "The product editor names the level constraint an item level",
+    "file": "admincp/modules/commerce_core/feature/products.php",
+    "search": [
+      "                                $catalogField('max_level', 'Maximum item level', $catalogBoundedNumber($catalogDraftValue($catalogEdit, 'max_level', '15'), 0, 15, 15), 'number',",
+      "                                    'The highest item upgrade level this product may be sold at (+0 to +15).', 'cf_max_level', ['min' => 0, 'max' => 15]);"
+    ],
+    "replace": [
+      "                                $catalogField('max_level', 'Maximum character level', $catalogDraftValue($catalogEdit, 'max_level', '255'), 'number',",
+      "                                    'The highest character level that may buy this product.', 'cf_max_level', ['min' => 0, 'max' => 255]);"
+    ],
+    "test": "dev/tests/admin-workspace.php",
+    "expect": "The level constraint is capped at the highest item level"
+  },
+  {
+    "name": "The product editor offers the excellent options constraint",
+    "file": "admincp/modules/commerce_core/feature/products.php",
+    "search": [
+      "                                $catalogField('min_exc_options', 'Minimum excellent options', $catalogDraftValue($catalogEdit, 'min_exc_options', '0'), 'number',",
+      "                                    'How many excellent options a buyer must choose (0 to 6).', 'cf_min_exc_options', ['min' => 0, 'max' => 6]);",
+      "                                $catalogField('max_exc_options', 'Maximum excellent options', $catalogDraftValue($catalogEdit, 'max_exc_options', '6'), 'number',",
+      "                                    'How many excellent options a buyer may choose (0 to 6).', 'cf_max_exc_options', ['min' => 0, 'max' => 6]);"
+    ],
+    "replace": [],
+    "test": "dev/tests/admin-workspace.php",
+    "expect": "exposes min_exc_options"
+  },
+  {
+    "name": "The product editor offers the allowed excellent options",
+    "file": "admincp/modules/commerce_core/feature/products.php",
+    "search": [
+      "                                <input type=\"hidden\" name=\"allowed_exc_bits[]\" value=\"0\">",
+      "                                <?php foreach ($catalogExcOptions as $catalogExcBit => $catalogExcLabel): ?>",
+      "                                <label class=\"commerce-catalog-check\">",
+      "                                    <input type=\"checkbox\" name=\"allowed_exc_bits[]\" value=\"<?php echo (int)$catalogExcBit; ?>\"",
+      "                                        <?php echo in_array((int)$catalogExcBit, $catalogCheckedExcBits, true) ? 'checked' : ''; ?>>",
+      "                                    <?php echo admincfg_escape($catalogExcLabel); ?>",
+      "                                </label>",
+      "                                <?php endforeach; ?>"
+    ],
+    "replace": [],
+    "test": "dev/tests/admin-workspace.php",
+    "expect": "offers the excellent options the item format carries"
+  },
+  {
+    "name": "Migrator::plan carries the global constraint version",
+    "file": "includes/commerce-core/Migrations/Migrator.php",
+    "search": [
+      "        foreach (['001_core.sql', '002_item_market.sql', '003_webshop.sql', '004_global_catalog.sql', '005_global_catalog_constraints.sql', '006_webshop_catalog_unification.sql'] as $file) {"
+    ],
+    "replace": [
+      "        foreach (['001_core.sql', '002_item_market.sql', '003_webshop.sql', '004_global_catalog.sql', '006_webshop_catalog_unification.sql'] as $file) {"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "Migration plan includes the ordered core, market, webshop, global catalog"
+  }
+]

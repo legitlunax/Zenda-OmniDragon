@@ -1,0 +1,8 @@
+/* Commerce asset behavior only. Containers retain their context-specific sizes. */
+img[data-commerce-image]{object-fit:contain;object-position:center;max-width:100%}
+img[data-commerce-image][hidden]{display:none!important}
+/* Tooltip artwork must stay bounded even outside the market stylesheet. */
+.mu-tt-img[data-commerce-image]{display:block;width:64px;height:64px;max-height:64px;margin:0 auto 8px;object-fit:contain}
+.ws-inline-tooltip{min-width:0;box-sizing:border-box}
+.ws-inline-tooltip .mu-item-tooltip{box-sizing:border-box;min-width:0;overflow-wrap:anywhere}
+.mu-floating-tooltip{box-sizing:border-box;max-width:calc(100vw - 24px);max-height:calc(100vh - 24px);overflow:auto}

@@ -1,0 +1,167 @@
+[
+  {
+    "name": "GlobalItemCatalog::productInput stores the ancient type",
+    "file": "includes/commerce-core/Domain/Catalog/GlobalItemCatalog.php",
+    "search": ["            'item_ancient' => AncientType::normalize($data['item_ancient'] ?? 0),"],
+    "replace": ["            'item_ancient' => self::flag($data['item_ancient'] ?? 0),"],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "AncientTypeTest.php"
+  },
+  {
+    "name": "GlobalItemCatalog::hydrateProduct reads the ancient option as a number",
+    "file": "includes/commerce-core/Domain/Catalog/GlobalItemCatalog.php",
+    "search": [
+      "        foreach (['id', 'item_group', 'item_index', 'item_level', 'item_additional', 'item_excellent',",
+      "                  'item_harmony', 'min_level', 'max_level', 'max_sockets', 'item_ancient',",
+      "                  'min_exc_options', 'max_exc_options', 'allowed_exc_mask', 'max_additional'] as $key) {",
+      "            if (array_key_exists($key, $row)) $row[$key] = (int)$row[$key];",
+      "        }"
+    ],
+    "replace": [
+      "        foreach (['id', 'item_group', 'item_index', 'item_level', 'item_additional', 'item_excellent',",
+      "                  'item_harmony', 'min_level', 'max_level', 'max_sockets',",
+      "                  'min_exc_options', 'max_exc_options', 'allowed_exc_mask', 'max_additional'] as $key) {",
+      "            if (array_key_exists($key, $row)) $row[$key] = (int)$row[$key];",
+      "        }",
+      "        foreach (['item_ancient'] as $key) {",
+      "            if (array_key_exists($key, $row)) $row[$key] = (bool)$row[$key];",
+      "        }"
+    ],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "AncientTypeTest.php"
+  },
+  {
+    "name": "GlobalItemCatalog::normaliseMembers stores the member ancient type",
+    "file": "includes/commerce-core/Domain/Catalog/GlobalItemCatalog.php",
+    "search": ["                'item_ancient' => AncientType::normalize($item['ancient'] ?? $item['item_ancient'] ?? 0),"],
+    "replace": ["                'item_ancient' => self::flag($item['ancient'] ?? $item['item_ancient'] ?? 0),"],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "AncientTypeTest.php"
+  },
+  {
+    "name": "GlobalCatalogWorkspace::productInput keeps the chosen ancient type",
+    "file": "includes/commerce-core/Admin/GlobalCatalogWorkspace.php",
+    "search": ["        $values['item_ancient'] = AncientType::normalize($input['item_ancient'] ?? null);"],
+    "replace": ["        $values['item_ancient'] = $this->enabledFlag($input['item_ancient'] ?? null, false);"],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "AncientTypeTest.php"
+  },
+  {
+    "name": "GlobalCatalogWorkspace::memberInput keeps the chosen member ancient type",
+    "file": "includes/commerce-core/Admin/GlobalCatalogWorkspace.php",
+    "search": ["                'ancient' => AncientType::normalize($member['ancient'] ?? null),"],
+    "replace": ["                'ancient' => $this->enabledFlag($member['ancient'] ?? null, false),"],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "AncientTypeTest.php"
+  },
+  {
+    "name": "ItemTooltipService::resolveAncientInfo names the ancient type",
+    "file": "includes/commerce-core/Domain/Items/ItemTooltipService.php",
+    "search": ["            'tier_label' => 'Ancient Set Option (' . AncientType::label($ancient) . ')',"],
+    "replace": ["            'tier_label' => 'Ancient Set Option (' . (($ancient >= 2 || $ancient === 10 || $ancient === 6) ? '+10 Stamina' : '+5 Stamina') . ')',"],
+    "test": "tests/CommerceCore/run.php",
+    "expect": "AncientTypeTest.php"
+  },
+  {
+    "name": "ItemCompatibilityValidator refuses an unknown ancient value",
+    "file": "includes/commerce-core/Domain/Items/ItemCompatibilityValidator.php",
+    "search": [
+      "        if ($ancient > 0 && !AncientType::isSupported($ancient)) {",
+      "            // The ancient option is a type, so a request for a byte the",
+      "            // platform does not know is refused rather than written.",
+      "            $errors[] = 'Choose an ancient option: none, type 5 or type 6.';",
+      "        }"
+    ],
+    "replace": [],
+    "test": "dev/tests/webshop-multiwarehouse.php",
+    "expect": "ancient value the platform does not know"
+  },
+  {
+    "name": "ItemCompatibilityValidator keeps only a known ancient type",
+    "file": "includes/commerce-core/Domain/Items/ItemCompatibilityValidator.php",
+    "search": ["            'ancient' => AncientType::isSupported($ancient) ? max(0, $ancient) : 0,"],
+    "replace": ["            'ancient' => max(0, min(255, $ancient)),"],
+    "test": "dev/tests/webshop-multiwarehouse.php",
+    "expect": "normalises to no ancient option"
+  },
+  {
+    "name": "WebshopApplication::customOverrides bounds the ancient type",
+    "file": "includes/commerce-core/Application/WebshopApplication.php",
+    "search": [
+      "            $ancient = (int)$input['ancient'];",
+      "            $overrides['ancient'] = !empty($limits['allow_ancient']) && AncientType::isSupported($ancient)",
+      "                ? $ancient",
+      "                : 0;"
+    ],
+    "replace": [
+      "            $overrides['ancient'] = !empty($limits['allow_ancient']) ? max(0, min(255, (int)$input['ancient'])) : 0;"
+    ],
+    "test": "dev/tests/webshop-multiwarehouse.php",
+    "expect": "refuses an ancient value the platform does not know"
+  },
+  {
+    "name": "ItemPackageService::hydratePackage keeps the component ancient type",
+    "file": "includes/commerce-core/Domain/Webshop/ItemPackageService.php",
+    "search": ["            $anc = (int)($ir['item_ancient'] ?? 0);"],
+    "replace": ["            $anc = 0;"],
+    "test": "dev/tests/webshop-multiwarehouse.php",
+    "expect": "A package component keeps the ancient type"
+  },
+  {
+    "name": "WebshopCatalogService::formatCatalogRow carries the ancient type",
+    "file": "includes/commerce-core/Domain/Webshop/WebshopCatalogService.php",
+    "search": ["            'ancient' => $allowAncient ? AncientType::HIGHEST : 0,"],
+    "replace": ["            'ancient' => $allowAncient ? 10 : 0,"],
+    "test": "dev/tests/webshop-multiwarehouse.php",
+    "expect": "carries the ancient type the platform names"
+  },
+  {
+    "name": "AdminCP product editor offers the ancient types",
+    "file": "admincp/modules/commerce_core/feature/products.php",
+    "search": [
+      "                                $catalogSelect('item_ancient', 'Ancient type',",
+      "                                    \\ZendaMod\\CommerceCore\\Domain\\Items\\AncientType::choicesFor($catalogDraftValue($catalogEdit, 'item_ancient', '0')),",
+      "                                    (string)$catalogDraftValue($catalogEdit, 'item_ancient', '0'),",
+      "                                    in_array('ancient', $catalogSupported, true)",
+      "                                        ? 'The ancient option is a type. An ancient item carries type 5 or type 6.'",
+      "                                        : 'This deployment does not support the ancient option.');"
+    ],
+    "replace": [
+      "                                $catalogSwitch('item_ancient', 'Ancient set', $catalogDraftValue($catalogEdit, 'item_ancient') === '1',",
+      "                                    in_array('ancient', $catalogSupported, true) ? '' : 'This deployment does not support the ancient option.');"
+    ],
+    "test": "dev/tests/admin-workspace.php",
+    "expect": "three ancient options"
+  },
+  {
+    "name": "AdminCP package member editor offers the ancient types",
+    "file": "admincp/modules/commerce_core/feature/products.php",
+    "search": [
+      "                                            $catalogSelect('members[' . $catalogKey . '][ancient]', 'Ancient type',",
+      "                                                \\ZendaMod\\CommerceCore\\Domain\\Items\\AncientType::choicesFor($catalogDraftValue($catalogMember, 'ancient', '0')),",
+      "                                                (string)$catalogDraftValue($catalogMember, 'ancient', '0'),",
+      "                                                '', 'cf_member_ancient_' . $catalogKey);"
+    ],
+    "replace": [
+      "                                            $catalogSwitch('members[' . $catalogKey . '][ancient]', 'Ancient', $catalogDraftValue($catalogMember, 'ancient') === '1', '', 'cf_member_ancient_' . $catalogKey);"
+    ],
+    "test": "dev/tests/admin-workspace.php",
+    "expect": "same ancient options"
+  },
+  {
+    "name": "Player maker offers the shared ancient choices",
+    "file": "templates/default/inc/webshop.php",
+    "search": ["<?php foreach (\\ZendaMod\\CommerceCore\\Domain\\Items\\AncientType::choices() as $wsAncientValue => $wsAncientLabel): ?>"],
+    "replace": ["<?php foreach ([0 => 'None', 5 => 'Tier I (+5 Stamina)', 10 => 'Tier II (+10 Stamina)'] as $wsAncientValue => $wsAncientLabel): ?>"],
+    "test": "dev/tests/webshop-multiwarehouse.php",
+    "expect": "ancient types the platform knows"
+  },
+  {
+    "name": "AdminCP maker offers the shared ancient choices",
+    "file": "admincp/modules/commerce_core/webshop.php",
+    "search": ["admincfg_select('ancient', \\ZendaMod\\CommerceCore\\Domain\\Items\\AncientType::choices(), (string)$makerAncient, false)"],
+    "replace": ["admincfg_select('ancient', ['0' => 'None', '1' => 'Tier I (+5 Stamina)', '2' => 'Tier II (+10 Stamina)'], (string)$makerAncient, false)"],
+    "test": "dev/tests/webshop-multiwarehouse.php",
+    "expect": "ancient types the platform knows"
+  }
+]

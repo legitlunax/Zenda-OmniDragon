@@ -1,0 +1,53 @@
+/* Template-owned styles extracted from profile-player. */
+
+.mu-profile-player-style-001:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { margin:0; font-size:12px; color:var(--theme-color-64748bff,#64748b); font-weight:500; }
+.mu-profile-player-style-002:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { font-size:24px; color:var(--theme-color-475569ff,#475569); margin-bottom:10px; }
+.mu-profile-player-style-003:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { background:var(--theme-color-ffffff3,rgba(255,255,255,0.01)); border:1px dashed var(--theme-color-ffffffd,rgba(255,255,255,0.05)); padding:30px; text-align:center; border-radius:8px; }
+.mu-profile-player-style-004:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { width:var(--mu-width); background:linear-gradient(90deg, var(--theme-color-7e22ceff,#7e22ce) 0%, var(--theme-color-a855f7ff,#a855f7) 100%) !important; box-shadow:0 0 8px var(--theme-color-a855f766,rgba(168, 85, 247, 0.4)); border-radius:10px; }
+.mu-profile-player-style-005:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { height:8px; background:var(--theme-color-090d16ff,#090d16); margin-bottom:0; border-radius:10px; overflow:hidden; }
+.mu-profile-player-style-006:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { font-size:9px; color:var(--theme-color-64748bff,#64748b); font-weight:normal; }
+.mu-profile-player-style-007:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { font-family:'Lexend', 'Orbitron', sans-serif; font-weight:700; color:var(--theme-color-a855f7ff,#a855f7); }
+.mu-profile-player-style-008:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { width:16px; color:var(--theme-color-a855f7ff,#a855f7); margin-right:4px; }
+.mu-profile-player-style-009:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { font-weight:700; color:var(--theme-color-ffffffff,#fff); }
+.mu-profile-player-style-010:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { display:flex; justify-content:space-between; margin-bottom:6px; font-size:12.5px; }
+.mu-profile-player-style-011:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { width:var(--mu-width); background:linear-gradient(90deg, var(--theme-color-1d4ed8ff,#1d4ed8) 0%, var(--theme-color-3b82f6ff,#3b82f6) 100%) !important; box-shadow:0 0 8px var(--theme-color-3b82f666,rgba(59, 130, 246, 0.4)); border-radius:10px; }
+.mu-profile-player-style-012:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { font-family:'Lexend', 'Orbitron', sans-serif; font-weight:700; color:var(--theme-color-3b82f6ff,#3b82f6); }
+.mu-profile-player-style-013:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { width:16px; color:var(--theme-color-3b82f6ff,#3b82f6); margin-right:4px; }
+.mu-profile-player-style-014:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { width:var(--mu-width); background:linear-gradient(90deg, #be123c 0%, #f43f5e 100%) !important; box-shadow:0 0 8px rgba(244, 63, 94, 0.4); border-radius:10px; }
+.mu-profile-player-style-015:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { font-family:'Lexend', 'Orbitron', sans-serif; font-weight:700; color:#f43f5e; }
+.mu-profile-player-style-016:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { width:16px; color:#f43f5e; margin-right:4px; }
+.mu-profile-player-style-017:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { width:var(--mu-width); background:linear-gradient(90deg, #047857 0%, #10b981 100%) !important; box-shadow:0 0 8px rgba(16, 185, 129, 0.4); border-radius:10px; }
+.mu-profile-player-style-018:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { font-family:'Lexend', 'Orbitron', sans-serif; font-weight:700; color:#10b981; }
+.mu-profile-player-style-019:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { width:16px; color:#10b981; margin-right:4px; }
+.mu-profile-player-style-020:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { width:var(--mu-width); background:linear-gradient(90deg, #b91c1c 0%, #ef4444 100%) !important; box-shadow:0 0 8px rgba(239, 68, 68, 0.4); border-radius:10px; }
+.mu-profile-player-style-021:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { font-family:'Lexend', 'Orbitron', sans-serif; font-weight:700; color:#ef4444; }
+.mu-profile-player-style-022:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { width:16px; color:#ef4444; margin-right:4px; }
+.mu-profile-player-style-023:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { display:flex; flex-direction:column; gap:20px; }
+.mu-profile-player-style-024:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:var(--theme-color-2489caff,#2489ca); }
+.mu-profile-player-style-025:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:var(--theme-color-ffffffff,#ffffff); text-transform:uppercase; font-size:14px; font-weight:800; margin-top:0; margin-bottom:20px; border-bottom:1px solid var(--theme-color-ffffff14,rgba(255,255,255,0.08)); padding-bottom:12px; display:flex; align-items:center; gap:8px; }
+.mu-profile-player-style-026:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { padding:25px; }
+.mu-profile-player-style-027:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { font-weight:700; color:var(--theme-color-ffffffff,#ffffff); }
+.mu-profile-player-style-028:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { margin-right:6px; color:var(--theme-color-2489caff,#2489ca); }
+.mu-profile-player-style-029:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:var(--theme-color-64748bff,#64748b); font-weight:600; }
+.mu-profile-player-style-030:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { display:flex; justify-content:space-between; margin-bottom:8px; font-size:12px; }
+.mu-profile-player-style-031:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:var(--theme-color-cbd5e1ff,#cbd5e1); font-weight:700; font-family:'Lexend', 'Orbitron', sans-serif; }
+.mu-profile-player-style-032:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { text-align:left; padding:0 10px; }
+.mu-profile-player-style-033:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { font-family:'Lexend', 'Orbitron', sans-serif; font-size:18px; font-weight:800; color:#ef4444; }
+.mu-profile-player-style-034:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { font-size:9.5px; color:var(--theme-color-64748bff,#64748b); text-transform:uppercase; font-weight:700; display:block; letter-spacing:0.5px; }
+.mu-profile-player-style-035:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { padding-top:5px; }
+.mu-profile-player-style-036:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { font-family:'Lexend', 'Orbitron', sans-serif; font-size:18px; font-weight:800; color:#eab308; }
+.mu-profile-player-style-037:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { border-right:1px solid var(--theme-color-ffffffd,rgba(255,255,255,0.05)); padding-top:5px; }
+.mu-profile-player-style-038:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { font-family:'Lexend', 'Orbitron', sans-serif; font-size:18px; font-weight:800; color:#10b981; }
+.mu-profile-player-style-039:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { margin-bottom:10px; }
+.mu-profile-player-style-040:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { font-family:'Lexend', 'Orbitron', sans-serif; font-size:18px; font-weight:800; color:var(--theme-color-ffffffff,#fff); }
+.mu-profile-player-style-041:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { border-right:1px solid var(--theme-color-ffffffd,rgba(255,255,255,0.05)); margin-bottom:10px; }
+.mu-profile-player-style-042:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { background:var(--theme-color-00000040,rgba(0,0,0,0.25)); border-radius:8px; border:1px solid var(--theme-color-ffffff5,rgba(255,255,255,0.02)); padding:15px 10px; margin:0 5px 20px 5px; }
+.mu-profile-player-style-043:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { font-family:'Lexend', 'Montserrat', sans-serif; font-size:12px; font-weight:700; color:var(--theme-color-3b82f6ff,#3b82f6); text-transform:uppercase; letter-spacing:2px; margin-bottom:25px; }
+.mu-profile-player-style-044:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { font-family:'Lexend', 'Cinzel', serif; font-size:26px; font-weight:800; color:var(--theme-color-ffffffff,#ffffff); margin:0 0 5px 0; letter-spacing:1px; }
+.mu-profile-player-style-045:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { width:100%; height:100%; object-fit:cover; }
+.mu-profile-player-style-046:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { width:120px; height:120px; border-radius:50%; overflow:hidden; border:3px solid var(--theme-color-2489caff,#2489ca); box-shadow:0 0 20px var(--theme-color-2489ca66,rgba(36, 137, 202, 0.4)); background:var(--theme-color-00000080,rgba(0,0,0,0.5)); }
+.mu-profile-player-style-047:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { margin-top:15px; margin-bottom:20px; display:inline-block; position:relative; }
+.mu-profile-player-style-048:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { position:absolute; top:15px; right:15px; }
+.mu-profile-player-style-049:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { position:relative; }
+.mu-profile-player-style-050:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { margin-bottom:20px; }
+.mu-profile-player-style-051:not(#mu-inline-reserved-1):not(#mu-inline-reserved-2) { color:var(--theme-color-2489caff,#2489ca); margin-right:10px; }

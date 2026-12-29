@@ -1,0 +1,137 @@
+{
+    "points_credit_config": "credit:5",
+    "points_name": "Community Point",
+    "active": true,
+    "shop_title": "Community Rewards",
+    "coins_max_multiplier": 10,
+    "default_cooldown_hours": 12,
+    "vip_durations": [
+        1,
+        3,
+        7,
+        15
+    ],
+    "vote_sites": [
+        {
+            "active": true,
+            "title": "TuServerMu",
+            "url": "https://top.tuservermu.com.ve/vote/1003",
+            "points": 1,
+            "cooldown_hours": 12
+        },
+        {
+            "active": true,
+            "title": "GTop100",
+            "url": "https://gtop100.com/mu-online-private-servers/server-106278",
+            "points": 1,
+            "cooldown_hours": 12
+        },
+        {
+            "active": true,
+            "title": "TopG",
+            "url": "https://topg.org/es/servidores-de-mu-privados/server-683520#vote",
+            "points": 1,
+            "cooldown_hours": 12
+        },
+        {
+            "active": true,
+            "title": "Top100Arena",
+            "url": "https://www.top100arena.com/listing/100203/vote",
+            "points": 1,
+            "cooldown_hours": 12
+        },
+        {
+            "active": true,
+            "title": "XtremeTop100",
+            "url": "https://www.xtremetop100.com/in.php?site=1132379245",
+            "points": 1,
+            "cooldown_hours": 12
+        },
+        {
+            "active": true,
+            "title": "MuTop100",
+            "url": "https://www.mutop100.com/muonline/zendamu-com-334",
+            "points": 1,
+            "cooldown_hours": 12
+        },
+        {
+            "active": false,
+            "title": "",
+            "url": "",
+            "points": 1,
+            "cooldown_hours": 24
+        },
+        {
+            "active": false,
+            "title": "",
+            "url": "",
+            "points": 1,
+            "cooldown_hours": 24
+        },
+        {
+            "active": false,
+            "title": "",
+            "url": "",
+            "points": 1,
+            "cooldown_hours": 24
+        },
+        {
+            "active": false,
+            "title": "",
+            "url": "",
+            "points": 1,
+            "cooldown_hours": 24
+        },
+        {
+            "active": false,
+            "title": "",
+            "url": "",
+            "points": 1,
+            "cooldown_hours": 24
+        },
+        {
+            "active": false,
+            "title": "",
+            "url": "",
+            "points": 1,
+            "cooldown_hours": 24
+        }
+    ],
+    "vip_rewards": [
+        {
+            "code": "vip_bronze",
+            "level": 1,
+            "active": true,
+            "name": "VIP Bronze",
+            "base_days": 1,
+            "base_cost": 3
+        },
+        {
+            "code": "vip_silver",
+            "level": 2,
+            "active": true,
+            "name": "VIP Silver",
+            "base_days": 1,
+            "base_cost": 6
+        },
+        {
+            "code": "vip_gold",
+            "level": 3,
+            "active": true,
+            "name": "VIP Gold",
+            "base_days": 1,
+            "base_cost": 9
+        }
+    ],
+    "coin_rewards": [
+        {
+            "active": true,
+            "code": "reward_1_5a14d088",
+            "credit_type": "credit:1",
+            "name": "WCoinC",
+            "amount": 10,
+            "cost": 10,
+            "order": 1
+        }
+    ]
+}

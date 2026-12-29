@@ -1,0 +1,131 @@
+{
+    "version": 1,
+    "full_width_pages": [
+        "character",
+        "character-market",
+        "rankings",
+        "events",
+        "info",
+        "downloads",
+        "profile",
+        "tos",
+        "privacy",
+        "refunds",
+        "rules",
+        "usercp",
+        "login",
+        "register",
+        "news",
+        "market",
+        "webshop",
+        "lottery",
+        "battlepass"
+    ],
+    "journey_steps": {
+        "guest": [
+            {
+                "key": "download",
+                "icon": "fa-download",
+                "route": "downloads/"
+            },
+            {
+                "key": "register",
+                "icon": "fa-user-plus",
+                "route": "register/"
+            },
+            {
+                "key": "login",
+                "icon": "fa-right-from-bracket",
+                "route": "login/"
+            }
+        ],
+        "member": [
+            {
+                "key": "download",
+                "icon": "fa-download",
+                "route": "downloads/"
+            },
+            {
+                "key": "account",
+                "icon": "fa-user-shield",
+                "route": "usercp/myaccount/"
+            }
+        ]
+    },
+    "ticker_tones": [
+        "blue",
+        "violet",
+        "teal",
+        "rose",
+        "lime",
+        "orange",
+        "sky",
+        "indigo",
+        "coral",
+        "mint"
+    ],
+    "hub_sections": [
+        {
+            "key": "news",
+            "id": "gm-realm-news",
+            "icon": "fa-newspaper"
+        },
+        {
+            "key": "events",
+            "id": "gm-realm-events",
+            "icon": "fa-bolt"
+        },
+        {
+            "key": "systems",
+            "id": "gm-realm-systems",
+            "icon": "fa-compass"
+        },
+        {
+            "key": "community",
+            "id": "gm-realm-community",
+            "icon": "fa-users"
+        }
+    ],
+    "account_routes": {
+        "password": "",
+        "email": "",
+        "shop": "usercp/vipshop/",
+        "vote": "usercp/voteshop/",
+        "support": "usercp/supporttickets/",
+        "characters": "usercp/myaccount/",
+        "logout": "logout/"
+    },
+    "account_actions": {
+        "password": [],
+        "email": [],
+        "logout": {
+            "label": "logout",
+            "hint": "logoutHint",
+            "icon": "fa-right-from-bracket"
+        }
+    },
+    "usercp_modules": {
+        "myaccount": "fa-user-shield",
+        "character": "fa-user-ninja",
+        "warehouse": "fa-boxes-stacked",
+        "workshop": "fa-hammer",
+        "itemmarket": "fa-store",
+        "webshop": "fa-cart-shopping",
+        "supporttickets": "fa-headset",
+        "guilds": "fa-people-group",
+        "voteshop": "fa-check-to-slot",
+        "vipshop": "fa-crown"
+    },
+    "usercp_module_order": [
+        "myaccount",
+        "character",
+        "warehouse",
+        "workshop",
+        "itemmarket",
+        "webshop",
+        "supporttickets",
+        "guilds",
+        "voteshop",
+        "vipshop"
+    ]
+}

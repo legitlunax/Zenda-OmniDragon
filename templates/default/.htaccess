@@ -1,0 +1,22 @@
+# Only static assets may be shared in browser caches. Account HTML/API policies
+# remain owned by PHP. Keep this short enough for unversioned artwork refreshes.
+<IfModule mod_setenvif.c>
+    # Stylesheets, scripts and fonts carry their revision in the query string,
+    # so a new revision is a new address and may be kept for a year.
+    SetEnvIfExpr "%{QUERY_STRING} =~ /(?:^|&)v=[0-9]+(?:&|$)/" asset_revisioned
+</IfModule>
+<IfModule mod_headers.c>
+    <FilesMatch "\.(?:css|js|woff2?|ttf)$">
+        Header set Cache-Control "public, max-age=31536000, immutable" env=asset_revisioned
+        Header set Cache-Control "public, max-age=3600" env=!asset_revisioned
+        Header set X-Content-Type-Options "nosniff"
+    </FilesMatch>
+    <FilesMatch "\.(?:png|jpe?g|gif|webp|svg|ico)$">
+        Header set Cache-Control "public, max-age=31536000, immutable" env=asset_revisioned
+        Header set Cache-Control "public, max-age=3600" env=!asset_revisioned
+        Header set X-Content-Type-Options "nosniff"
+    </FilesMatch>
+</IfModule>
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/css application/javascript text/javascript text/html text/plain image/svg+xml application/json application/xml
+</IfModule>

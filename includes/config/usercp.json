@@ -1,0 +1,96 @@
+{
+    "0": {
+        "active": true,
+        "type": "internal",
+        "phrase": "usercp_menu_txt_1",
+        "link": "usercp/myaccount",
+        "icon": "account.png",
+        "visibility": "user",
+        "newtab": false,
+        "order": 10
+    },
+    "20": {
+        "active": true,
+        "type": "internal",
+        "phrase": "usercp_menu_txt_29",
+        "link": "usercp/warehouse",
+        "icon": "extra_icon_02.png",
+        "visibility": "user",
+        "newtab": false,
+        "order": 102
+    },
+    "21": {
+        "active": true,
+        "type": "internal",
+        "phrase": "usercp_menu_txt_30",
+        "link": "usercp/workshop",
+        "icon": "extra_icon_03.png",
+        "visibility": "user",
+        "newtab": false,
+        "order": 103
+    },
+    "22": {
+        "active": true,
+        "type": "internal",
+        "phrase": "usercp_menu_txt_24",
+        "link": "usercp/webshop",
+        "icon": "extra_icon_04.png",
+        "visibility": "user",
+        "newtab": false,
+        "order": 104
+    },
+    "19": {
+        "active": true,
+        "type": "internal",
+        "phrase": "usercp_menu_txt_28",
+        "link": "usercp/itemmarket",
+        "icon": "extra_icon_05.png",
+        "visibility": "user",
+        "newtab": false,
+        "order": 105
+    },
+    "15": {
+        "active": true,
+        "type": "internal",
+        "phrase": "usercp_menu_txt_25",
+        "link": "usercp/vipshop",
+        "icon": "vip.png",
+        "visibility": "user",
+        "newtab": false,
+        "order": 106
+    },
+    "16": {
+        "active": true,
+        "type": "internal",
+        "phrase": "usercp_menu_txt_26",
+        "link": "usercp/voteshop",
+        "icon": "vote.png",
+        "visibility": "user",
+        "newtab": false,
+        "order": 107
+    },
+    "17": {
+        "active": true,
+        "type": "internal",
+        "phrase": "usercp_menu_txt_27",
+        "link": "usercp/supporttickets",
+        "icon": "extra_icon_10.png",
+        "visibility": "user",
+        "newtab": false,
+        "order": 108,
+        "group": "main",
+        "glow": ""
+    },
+    "18": {
+        "active": true,
+        "type": "internal",
+        "phrase": "guilds_menu_title",
+        "link": "usercp/guilds",
+        "icon": "extra_icon_01.png",
+        "visibility": "user",
+        "newtab": false,
+        "order": 109,
+        "group": "main",
+        "glow": ""
+    }
+}
