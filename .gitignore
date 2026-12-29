@@ -2,8 +2,10 @@
 .playwright-mcp/
 
 # Runtime state produced by the running site
-includes/cache/
-includes/logs/
+includes/cache/*
+!includes/cache/.gitkeep
+includes/logs/*
+!includes/logs/.gitkeep
 dev/logs/
 *.lock
 

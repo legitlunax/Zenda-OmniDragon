@@ -73,6 +73,9 @@ function setupRequirements($root)
     foreach (array('pdo','json','openssl','curl','SimpleXML','mbstring') as $extension) $checks[$extension.' extension'] = extension_loaded($extension);
     $checks['SHA-256 algorithm support'] = in_array('sha256', hash_algos(), true);
     $checks['Microsoft SQL PDO driver'] = extension_loaded('pdo') && count(array_intersect(PDO::getAvailableDrivers(), array('sqlsrv','odbc','dblib'))) > 0;
+    foreach (array('includes/cache','includes/logs') as $path) {
+        if (!is_dir($root.'/'.$path)) @mkdir($root.'/'.$path, 0755, true);
+    }
     foreach (array('includes/config','includes/cache','includes/logs') as $path) $checks[$path.' is writable'] = is_dir($root.'/'.$path) && is_writable($root.'/'.$path);
     $checks['Private setup session directory is writable'] = is_dir($root.'/includes/cache/setup-sessions') && is_writable($root.'/includes/cache/setup-sessions');
     $checks['Private includes directory has an access-denial rule'] = is_file($root.'/includes/.htaccess') && (bool)preg_match('/deny\s+from\s+all|Require\s+all\s+denied/i', file_get_contents($root.'/includes/.htaccess'));
